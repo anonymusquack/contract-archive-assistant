@@ -3,7 +3,7 @@
 Run with `uv run python -m archive_assistant.ingest` (add `--force` to create a new split). It writes:
   data/processed/contracts.jsonl   one record per contract (509 after dropping one exact copy)
   data/processed/spans.jsonl       one record per labelled CUAD span
-  data/company_meta.json           simulated Halcyon metadata (doc_id, date, department, owner)
+  data/company_meta.json           simulated Halcyon metadata (doc_id, date, department, owner, counterparty, parties)
   data/processed/split.json        contract-level train/val/test split (written once; later runs only load and verify it, `--force` rewrites)
   data/processed/chunks.jsonl      section-aware chunks (see chunking.py)
   results/phase1_data_stats.json   every statistic printed during the run
@@ -286,6 +286,50 @@ def build_metadata(records: list[Record], seed: int = SEED) -> list[Record]:
     return records
 
 
+# Counterparty names. The CUAD title holds the SEC *filer*, who is often not even a party, so a
+# question about a contract should use a name from the "Parties" spans instead: that is what a
+# Halcyon employee would say ("our agreement with Certegy"). Heuristic, not ground truth.
+ROLE_WORDS = {
+    "company", "licensee", "licensor", "distributor", "supplier", "seller", "purchaser", "buyer",
+    "customer", "client", "agent", "manager", "sponsor", "shipper", "carrier", "transporter",
+    "affiliate", "individual", "consultant", "contractor", "franchisee", "franchisor", "partner",
+    "provider", "party", "parties", "party a", "party b", "you", "we", "us", "trust", "fund",
+    "publisher", "reseller", "vendor", "manufacturer", "member", "owner", "lender", "borrower",
+}
+LEGAL_SUFFIX = re.compile(
+    r"\b(inc|incorporated|corp|corporation|llc|l\.l\.c|ltd|limited|plc|gmbh|s\.a|sa|n\.v|nv|ag|co|"
+    r"company|lp|l\.p|b\.v|a/s|ab)\b\.?$", re.IGNORECASE)
+NOT_A_NAME = re.compile(r"referred|hereinafter|individually|collectively|together|each |signature|\"|\(", re.IGNORECASE)
+MAX_PARTIES = 4
+
+
+def clean_party(text: str) -> str | None:
+    """One Parties span -> an organization-like name, or None. See the rules in the comments."""
+    name = re.sub(r"\s+", " ", text).strip()
+    name = re.split(r", (?:a|an) |, d/b/a| d/b/a", name)[0]  # "Foo Inc, a Delaware corporation" -> "Foo Inc"
+    name = name.strip(" \t,;:\"'\u201c\u201d\u2018\u2019")
+    if name.endswith(".") and not LEGAL_SUFFIX.search(name):  # keep the dot of "Inc." / "Co."
+        name = name.rstrip(".")
+    if not 2 <= len(name) <= 60 or not (name[0].isupper() or name[0].isdigit()):
+        return None
+    if name.lower() in ROLE_WORDS or name.lower().removeprefix("the ") in ROLE_WORDS:
+        return None
+    if NOT_A_NAME.search(name):
+        return None
+    # A bare capitalized word ("Tripath") is allowed but ranks below suffixed names.
+    return name
+
+
+def counterparty_names(spans: list[Record]) -> list[str]:
+    """Cleaned party names, best first: legal-suffixed names, then the longest. Max MAX_PARTIES."""
+    seen: dict[str, str] = {}
+    for sp in spans:
+        if sp["category"] == "Parties" and (n := clean_party(sp["text"])):
+            seen.setdefault(n.lower(), n)
+    ranked = sorted(seen.values(), key=lambda n: (not LEGAL_SUFFIX.search(n), -len(n), n))
+    return ranked[:MAX_PARTIES]
+
+
 # ---------------------------------------------------------------- 3. contract-level split
 
 
@@ -454,6 +498,13 @@ def build_contracts(stats: Record) -> list[Record]:
                                          "owner", "date", "date_source")}
         for r in records
     }
+    for r in records:
+        parties = counterparty_names(r["spans"])
+        meta[r["doc_id"]]["counterparty"] = parties[0] if parties else None
+        meta[r["doc_id"]]["parties"] = parties
+    n_cp = sum(m["counterparty"] is not None for m in meta.values())
+    stats["counterparty_coverage"] = round(n_cp / len(meta), 3)
+    print(f"counterparty found for {n_cp}/{len(meta)} contracts")
     META_PATH.write_text(json.dumps({"seed": SEED, "docs": meta}, indent=1, ensure_ascii=False))
     stats["date_source_counts"] = dict(Counter(r["date_source"] for r in records))
     stats["department_counts"] = dict(Counter(r["department"] for r in records))

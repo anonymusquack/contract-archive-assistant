@@ -1,0 +1,207 @@
+{
+  "seed": 42,
+  "splits": {
+    "test": {
+      "n": 127,
+      "n_archive_docs": 110,
+      "by_type": {
+        "qa": 35,
+        "unanswerable": 47,
+        "obligations": 20,
+        "filter": 20,
+        "brief": 5
+      },
+      "by_unanswerable_kind": {
+        "absent_clause": 18,
+        "outside_taxonomy": 2,
+        "near_miss": 10,
+        "unknown_contract": 6,
+        "empty_filter": 5,
+        "off_topic": 6
+      },
+      "by_category": {
+        "Anti-Assignment": 3,
+        "Audit Rights": 4,
+        "Cap On Liability": 3,
+        "Change Of Control": 4,
+        "Covenant Not To Sue": 5,
+        "Exclusivity": 4,
+        "Expiration Date": 6,
+        "Governing Law": 4,
+        "Insurance": 4,
+        "Ip Ownership Assignment": 5,
+        "License Grant": 4,
+        "Liquidated Damages": 6,
+        "Minimum Commitment": 6,
+        "Most Favored Nation": 1,
+        "No-Solicit Of Customers": 1,
+        "No-Solicit Of Employees": 2,
+        "Non-Compete": 4,
+        "Non-Transferable License": 4,
+        "Notice Period To Terminate Renewal": 7,
+        "Post-Termination Services": 5,
+        "Renewal Term": 7,
+        "Revenue/Profit Sharing": 4,
+        "Rofr/Rofo/Rofn": 7,
+        "Source Code Escrow": 1,
+        "Termination For Convenience": 4,
+        "Uncapped Liability": 6,
+        "Warranty Duration": 3
+      },
+      "by_doc_ref_style": {
+        "doc_id": 75,
+        "company": 21
+      },
+      "guard_rejected": {
+        "absent_clause": {
+          "Audit Rights": 12,
+          "Cap On Liability": 7,
+          "Change Of Control": 6,
+          "Covenant Not To Sue": 2,
+          "Exclusivity": 26,
+          "Governing Law": 1,
+          "Insurance": 4,
+          "Ip Ownership Assignment": 31,
+          "License Grant": 4,
+          "Liquidated Damages": 1,
+          "Minimum Commitment": 3,
+          "Non-Compete": 7,
+          "Non-Transferable License": 1,
+          "Post-Termination Services": 3,
+          "Revenue/Profit Sharing": 2,
+          "Rofr/Rofo/Rofn": 2,
+          "Termination For Convenience": 25,
+          "Uncapped Liability": 6,
+          "Warranty Duration": 4
+        },
+        "outside_taxonomy": 58,
+        "near_miss": {
+          "Liquidated Damages": 1,
+          "Most Favored Nation": 1,
+          "No-Solicit Of Customers": 8,
+          "No-Solicit Of Employees": 5,
+          "Rofr/Rofo/Rofn": 1,
+          "Source Code Escrow": 1,
+          "Termination For Convenience": 21,
+          "Uncapped Liability": 6
+        }
+      },
+      "filter_candidates_rejected_by_size": 126,
+      "filter_gold_sizes": [
+        2,
+        2,
+        2,
+        6,
+        6,
+        7,
+        8,
+        9,
+        10,
+        12,
+        12,
+        13,
+        13,
+        15,
+        17,
+        18,
+        19,
+        23,
+        23,
+        24
+      ]
+    },
+    "val": {
+      "n": 77,
+      "n_archive_docs": 43,
+      "by_type": {
+        "qa": 21,
+        "unanswerable": 29,
+        "obligations": 12,
+        "filter": 12,
+        "brief": 3
+      },
+      "by_unanswerable_kind": {
+        "absent_clause": 11,
+        "outside_taxonomy": 1,
+        "near_miss": 6,
+        "unknown_contract": 4,
+        "empty_filter": 3,
+        "off_topic": 4
+      },
+      "by_category": {
+        "Anti-Assignment": 2,
+        "Audit Rights": 1,
+        "Cap On Liability": 2,
+        "Change Of Control": 3,
+        "Covenant Not To Sue": 4,
+        "Exclusivity": 1,
+        "Expiration Date": 4,
+        "Governing Law": 3,
+        "Insurance": 4,
+        "Ip Ownership Assignment": 3,
+        "License Grant": 3,
+        "Liquidated Damages": 3,
+        "Minimum Commitment": 3,
+        "Most Favored Nation": 1,
+        "No-Solicit Of Customers": 1,
+        "No-Solicit Of Employees": 1,
+        "Non-Compete": 2,
+        "Non-Transferable License": 4,
+        "Notice Period To Terminate Renewal": 4,
+        "Post-Termination Services": 1,
+        "Renewal Term": 4,
+        "Revenue/Profit Sharing": 2,
+        "Rofr/Rofo/Rofn": 4,
+        "Source Code Escrow": 1,
+        "Termination For Convenience": 3,
+        "Uncapped Liability": 1,
+        "Warranty Duration": 4
+      },
+      "by_doc_ref_style": {
+        "doc_id": 40,
+        "company": 18
+      },
+      "guard_rejected": {
+        "absent_clause": {
+          "Audit Rights": 3,
+          "Cap On Liability": 1,
+          "Change Of Control": 4,
+          "Exclusivity": 12,
+          "Governing Law": 1,
+          "Ip Ownership Assignment": 15,
+          "License Grant": 1,
+          "Non-Compete": 1,
+          "Non-Transferable License": 1,
+          "Post-Termination Services": 1,
+          "Revenue/Profit Sharing": 1,
+          "Rofr/Rofo/Rofn": 1,
+          "Termination For Convenience": 5,
+          "Uncapped Liability": 2
+        },
+        "outside_taxonomy": 16,
+        "near_miss": {
+          "No-Solicit Of Customers": 4,
+          "No-Solicit Of Employees": 2,
+          "Rofr/Rofo/Rofn": 1,
+          "Termination For Convenience": 5,
+          "Uncapped Liability": 1
+        }
+      },
+      "filter_candidates_rejected_by_size": 163,
+      "filter_gold_sizes": [
+        3,
+        3,
+        5,
+        5,
+        5,
+        5,
+        9,
+        10,
+        11,
+        17,
+        19,
+        25
+      ]
+    }
+  }
+}

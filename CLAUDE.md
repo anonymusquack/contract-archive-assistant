@@ -28,6 +28,8 @@ Models: Qwen/Qwen3.5-0.8B (main), Qwen3.5-2B (Kaggle QLoRA), Qwen3-0.6B (fallbac
 ## Product rules
 - Evidence or silence: every claim cites doc + section + exact quote, checked by code
   against the source text. No evidence means "not found in the archive".
+- TOP PRIORITY: abstain rather than hallucinate. Hallucination rate and abstention accuracy are the
+  headline metrics; when in doubt, the system says "not found in the archive".
 
 ## Reporting
 - Report numbers honestly, including bad ones. Include errors and failures verbatim.

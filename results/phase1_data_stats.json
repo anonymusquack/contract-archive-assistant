@@ -22,6 +22,7 @@
   "Franchise": 15
  },
  "n_spans": 13807,
+ "counterparty_coverage": 0.986,
  "date_source_counts": {
   "agreement_date": 389,
   "filing_year": 94,

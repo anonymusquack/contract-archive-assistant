@@ -1,0 +1,13 @@
+{
+  "note": "pins the CURRENT eval question set (sha256 of sorted-key JSON rows, one per line); regenerated deliberately when the generator changes",
+  "splits": {
+    "test": {
+      "n": 127,
+      "sha256": "75310fa0ca799e0b20b3364c22aad8235f9e52cc4cb88d841a0ae0c71681a97d"
+    },
+    "val": {
+      "n": 77,
+      "sha256": "41befa8a578123280fc8da4c4af5889c58d8151d6fb109f3af4d61f9d95e97f5"
+    }
+  }
+}
