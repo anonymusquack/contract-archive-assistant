@@ -1,0 +1,387 @@
+{
+ "split": "val",
+ "config": {
+  "RRF_K": 60,
+  "CANDIDATES": 50,
+  "NO_EVIDENCE_THRESHOLD": 0.0011,
+  "EMBED_MODEL": "BAAI/bge-small-en-v1.5",
+  "RERANK_MODEL": "BAAI/bge-reranker-base",
+  "tuning_val_hit@5_hybrid_rerank": {
+   "10": 0.7222,
+   "30": 0.7222,
+   "60": 0.7222
+  }
+ },
+ "router": {
+  "n": 77,
+  "kind_accuracy": 0.974025974025974,
+  "doc_id_accuracy": 1.0,
+  "n_doc": 54,
+  "filter_accuracy": 1.0,
+  "n_filter": 15,
+  "confusion": {
+   "qa": {
+    "qa": 20,
+    "obligations": 1
+   },
+   "qa/obligations": {
+    "qa": 18
+   },
+   "obligations": {
+    "obligations": 12
+   },
+   "filter": {
+    "filter": 15
+   },
+   "brief": {
+    "brief": 3
+   },
+   "unknown_contract": {
+    "unknown_contract": 4
+   },
+   "off_topic": {
+    "obligations": 1,
+    "off_topic": 3
+   }
+  },
+  "failures": [
+   {
+    "qid": "val-qa-019",
+    "question": "What must a party do after HAL-2019-0026 (our marketing agreement) is terminated or expires?",
+    "expected": "qa",
+    "got": "obligations",
+    "doc_ids": [
+     "HAL-2019-0026"
+    ],
+    "filters": {},
+    "reason": "doc id HAL-2019-0026"
+   },
+   {
+    "qid": "val-unanswerable-025",
+    "question": "What is the standard notice period for terminating a commercial lease in California?",
+    "expected": "off_topic",
+    "got": "obligations",
+    "doc_ids": [],
+    "filters": {},
+    "reason": "no contract named; searching whole archive"
+   }
+  ]
+ },
+ "retrieval": {
+  "rrf_k": 60,
+  "span_overall": {
+   "bm25": {
+    "hit@1": 0.25,
+    "hit@5": 0.6389,
+    "hit@20": 0.9444,
+    "span_recall@5": 0.5518,
+    "span_recall@20": 0.8997,
+    "mrr": 0.4058
+   },
+   "dense": {
+    "hit@1": 0.25,
+    "hit@5": 0.6389,
+    "hit@20": 0.9722,
+    "span_recall@5": 0.5462,
+    "span_recall@20": 0.9522,
+    "mrr": 0.4512
+   },
+   "hybrid": {
+    "hit@1": 0.2778,
+    "hit@5": 0.7222,
+    "hit@20": 0.9444,
+    "span_recall@5": 0.6477,
+    "span_recall@20": 0.9151,
+    "mrr": 0.4688
+   },
+   "hybrid+rerank": {
+    "hit@1": 0.3889,
+    "hit@5": 0.7222,
+    "hit@20": 0.9444,
+    "span_recall@5": 0.6219,
+    "span_recall@20": 0.8887,
+    "mrr": 0.5454
+   }
+  },
+  "span_by_type": {
+   "qa": {
+    "n": 21,
+    "bm25": {
+     "hit@1": 0.2381,
+     "hit@5": 0.5238,
+     "hit@20": 0.9048,
+     "span_recall@5": 0.4308,
+     "span_recall@20": 0.8452,
+     "mrr": 0.3546
+    },
+    "dense": {
+     "hit@1": 0.2381,
+     "hit@5": 0.5714,
+     "hit@20": 0.9524,
+     "span_recall@5": 0.4768,
+     "span_recall@20": 0.9325,
+     "mrr": 0.4169
+    },
+    "hybrid": {
+     "hit@1": 0.1905,
+     "hit@5": 0.5714,
+     "hit@20": 0.9048,
+     "span_recall@5": 0.504,
+     "span_recall@20": 0.877,
+     "mrr": 0.3874
+    },
+    "hybrid+rerank": {
+     "hit@1": 0.4286,
+     "hit@5": 0.6667,
+     "hit@20": 0.9048,
+     "span_recall@5": 0.5737,
+     "span_recall@20": 0.8475,
+     "mrr": 0.5563
+    }
+   },
+   "obligations": {
+    "n": 12,
+    "bm25": {
+     "hit@1": 0.25,
+     "hit@5": 0.75,
+     "hit@20": 1.0,
+     "span_recall@5": 0.75,
+     "span_recall@20": 1.0,
+     "mrr": 0.465
+    },
+    "dense": {
+     "hit@1": 0.1667,
+     "hit@5": 0.6667,
+     "hit@20": 1.0,
+     "span_recall@5": 0.6667,
+     "span_recall@20": 1.0,
+     "mrr": 0.4157
+    },
+    "hybrid": {
+     "hit@1": 0.25,
+     "hit@5": 0.9167,
+     "hit@20": 1.0,
+     "span_recall@5": 0.9167,
+     "span_recall@20": 1.0,
+     "mrr": 0.4786
+    },
+    "hybrid+rerank": {
+     "hit@1": 0.4167,
+     "hit@5": 0.8333,
+     "hit@20": 1.0,
+     "span_recall@5": 0.8333,
+     "span_recall@20": 1.0,
+     "mrr": 0.5925
+    }
+   },
+   "brief": {
+    "n": 3,
+    "bm25": {
+     "hit@1": 0.3333,
+     "hit@5": 1.0,
+     "hit@20": 1.0,
+     "span_recall@5": 0.6061,
+     "span_recall@20": 0.8796,
+     "mrr": 0.5278
+    },
+    "dense": {
+     "hit@1": 0.6667,
+     "hit@5": 1.0,
+     "hit@20": 1.0,
+     "span_recall@5": 0.5505,
+     "span_recall@20": 0.8981,
+     "mrr": 0.8333
+    },
+    "hybrid": {
+     "hit@1": 1.0,
+     "hit@5": 1.0,
+     "hit@20": 1.0,
+     "span_recall@5": 0.5783,
+     "span_recall@20": 0.8426,
+     "mrr": 1.0
+    },
+    "hybrid+rerank": {
+     "hit@1": 0.0,
+     "hit@5": 0.6667,
+     "hit@20": 1.0,
+     "span_recall@5": 0.1136,
+     "span_recall@20": 0.7315,
+     "mrr": 0.281
+    }
+   }
+  },
+  "filter": {
+   "n": 12,
+   "bm25": {
+    "doc_recall@20": 0.6654,
+    "doc_precision": 0.5809
+   },
+   "dense": {
+    "doc_recall@20": 0.5788,
+    "doc_precision": 0.525
+   },
+   "hybrid": {
+    "doc_recall@20": 0.5926,
+    "doc_precision": 0.5681
+   },
+   "hybrid+rerank": {
+    "doc_recall@20": 0.6268,
+    "doc_precision": 0.5582
+   }
+  },
+  "latency_seconds": {
+   "bm25": {
+    "median": 0.0058,
+    "p95": 0.0109,
+    "n": 69
+   },
+   "dense": {
+    "median": 0.02,
+    "p95": 0.0369,
+    "n": 69
+   },
+   "hybrid": {
+    "median": 0.027,
+    "p95": 0.044,
+    "n": 69
+   },
+   "hybrid+rerank": {
+    "median": 15.0759,
+    "p95": 19.4658,
+    "n": 69
+   }
+  },
+  "top1_rerank_prob": {
+   "answerable": [
+    0.012160217141176093,
+    0.0049703415638343495,
+    0.9861657545992596,
+    0.9981228123274499,
+    0.9391547852017762,
+    0.6568900448107563,
+    0.018263705509239326,
+    0.5034405586223114,
+    0.007906131979402143,
+    0.0009165420457993646,
+    0.46243152949561406,
+    0.004407312938824875,
+    0.9909180743867677,
+    0.24006775054285787,
+    0.0011220729065146843,
+    0.8721760444500005,
+    0.09789321017488758,
+    0.0076213002912440255,
+    0.024545968671654973,
+    0.0778403596384161,
+    0.7136099573775515,
+    0.03970571989450079,
+    0.998944183064359,
+    0.0422569283747022,
+    0.15897104029481213,
+    0.004795956773807486,
+    0.0035858712114897047,
+    0.24969285279288927,
+    0.008253795798585534,
+    0.015344045272704573,
+    0.029287859858234816,
+    0.006573525238267256,
+    0.15425812794734778,
+    0.023603535881821066,
+    0.16913085408365242,
+    0.012747492490721287
+   ],
+   "absent_clause": [
+    0.0056901544532260715,
+    0.0029377731723256033,
+    0.00043622916154960177,
+    0.0059817134079692726,
+    0.6308734204005297,
+    0.8815618905056504,
+    0.5767160790535676,
+    0.0020555866025042525,
+    0.8846431969526536,
+    4.2494498382978716e-05,
+    0.9930453918972665
+   ],
+   "outside_taxonomy": [
+    0.004526626548299888
+   ],
+   "near_miss": [
+    0.0012711139214852051,
+    0.9628855792147883,
+    0.002008996532266299,
+    0.00043885431653202777,
+    0.9601651731372481,
+    0.0025777624582841237
+   ],
+   "empty_filter": [
+    0.001678589991932286,
+    0.1008343215960789,
+    0.002870099258463839
+   ]
+  },
+  "router_abstained_on_answerable": 0
+ },
+ "abstention": {
+  "mean_top1_prob": {
+   "answerable": 0.2649,
+   "absent_clause": 0.3622,
+   "outside_taxonomy": 0.0045,
+   "near_miss": 0.3216,
+   "empty_filter": 0.0351
+  },
+  "n": {
+   "answerable": 36,
+   "absent_clause": 11,
+   "outside_taxonomy": 1,
+   "near_miss": 6,
+   "empty_filter": 3
+  },
+  "auroc_answerable_vs_unanswerable": 0.6265,
+  "auroc_per_kind": {
+   "absent_clause": 0.5758,
+   "outside_taxonomy": 0.8889,
+   "near_miss": 0.6759
+  },
+  "at_answerable_recall": {
+   "0.9": {
+    "threshold": 0.0044,
+    "answerable_pass": 0.9167,
+    "caught": {
+     "absent_clause": 0.3636,
+     "outside_taxonomy": 0.0,
+     "near_miss": 0.6667,
+     "empty_filter": 0.6667
+    },
+    "caught_doc_unanswerable_all": 0.4444
+   },
+   "0.95": {
+    "threshold": 0.0011,
+    "answerable_pass": 0.9722,
+    "caught": {
+     "absent_clause": 0.1818,
+     "outside_taxonomy": 0.0,
+     "near_miss": 0.1667,
+     "empty_filter": 0.0
+    },
+    "caught_doc_unanswerable_all": 0.1667
+   }
+  },
+  "at_chosen_threshold": {
+   "threshold": 0.0011,
+   "answerable_pass": 0.9722,
+   "caught": {
+    "absent_clause": 0.1818,
+    "outside_taxonomy": 0.0,
+    "near_miss": 0.1667,
+    "empty_filter": 0.0
+   },
+   "caught_doc_unanswerable_all": 0.1667
+  },
+  "router_abstention": {
+   "unknown_contract": "4/4",
+   "off_topic": "3/4"
+  },
+  "router_false_abstentions_on_answerable": 0
+ }
+}
