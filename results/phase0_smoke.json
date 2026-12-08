@@ -1,0 +1,224 @@
+{
+  "transformers": "5.27.0",
+  "torch": "2.15.0+cpu",
+  "cuda_available": false,
+  "thread_sweep_candidates": [
+    8,
+    12,
+    16
+  ],
+  "thread_note": "6 P + 10 E cores, 22 logical; fp32 swept, bf16 run at 16",
+  "prompt": "In one sentence, what is a termination clause in a contract?",
+  "note": "each (model, dtype) runs in its own process; LoRA step casts the model to fp32",
+  "runs": [
+    {
+      "model": "Qwen/Qwen3.5-0.8B",
+      "dtype": "torch.bfloat16",
+      "auto_class": "AutoModelForCausalLM -> Qwen3_5ForCausalLM",
+      "load_time_s": 0.26,
+      "n_params": 752393024,
+      "enable_thinking_false": true,
+      "rendered_prompt_tail": "nation clause in a contract?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+      "prompt_tokens": 25,
+      "bf16_run": {
+        "repeats": 1,
+        "prefill_tokens_per_s_median": 14.5,
+        "prefill_tokens_per_s_all": [
+          14.5
+        ],
+        "decode_tokens_per_s_median": 0.79,
+        "decode_tokens_per_s_all": [
+          0.79
+        ],
+        "e2e_tokens_per_s_median": 0.78,
+        "e2e_tokens_per_s_all": [
+          0.78
+        ],
+        "new_tokens": 30
+      },
+      "note": "bf16 has no fast path on this CPU (~9x slower), so local runs use fp32",
+      "generated_text": "A termination clause is a specific provision within a contract that legally allows one party to end the relationship or the agreement with the other party.\n",
+      "rss_after_generate_mb": 2043.8,
+      "lora": {
+        "linear_module_names": [
+          "down_proj",
+          "gate_proj",
+          "in_proj_a",
+          "in_proj_b",
+          "in_proj_qkv",
+          "in_proj_z",
+          "k_proj",
+          "lm_head",
+          "o_proj",
+          "out_proj",
+          "q_proj",
+          "up_proj",
+          "v_proj"
+        ],
+        "target_modules": [
+          "q_proj",
+          "k_proj",
+          "v_proj",
+          "o_proj",
+          "gate_proj",
+          "up_proj",
+          "down_proj"
+        ],
+        "trainable_params": 6389760,
+        "total_params": 758782784,
+        "trainable_pct": 0.8421,
+        "seq_len": 23,
+        "batch_size": 2,
+        "lora_fwd_bwd_first_call_s": 1.065,
+        "lora_fwd_bwd_s": 1.245,
+        "lora_fwd_bwd_all_s": [
+          1.161,
+          1.366,
+          1.245
+        ],
+        "loss": 2.6996524333953857,
+        "lora_grad_nonzero": true,
+        "ok": true
+      },
+      "rss_after_lora_mb": 4879.1,
+      "peak_rss_mb": 4879.1
+    },
+    {
+      "model": "Qwen/Qwen3.5-0.8B",
+      "dtype": "torch.float32",
+      "auto_class": "AutoModelForCausalLM -> Qwen3_5ForCausalLM",
+      "load_time_s": 0.35,
+      "n_params": 752393024,
+      "enable_thinking_false": true,
+      "rendered_prompt_tail": "nation clause in a contract?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+      "prompt_tokens": 25,
+      "thread_sweep": {
+        "8": {
+          "repeats": 3,
+          "prefill_tokens_per_s_median": 90.7,
+          "prefill_tokens_per_s_all": [
+            88.0,
+            95.5,
+            90.7
+          ],
+          "decode_tokens_per_s_median": 14.27,
+          "decode_tokens_per_s_all": [
+            14.27,
+            13.86,
+            15.43
+          ],
+          "e2e_tokens_per_s_median": 12.95,
+          "e2e_tokens_per_s_all": [
+            12.95,
+            12.75,
+            13.92
+          ],
+          "new_tokens": 30
+        },
+        "12": {
+          "repeats": 3,
+          "prefill_tokens_per_s_median": 107.7,
+          "prefill_tokens_per_s_all": [
+            114.9,
+            107.2,
+            107.7
+          ],
+          "decode_tokens_per_s_median": 13.15,
+          "decode_tokens_per_s_all": [
+            13.12,
+            13.21,
+            13.15
+          ],
+          "e2e_tokens_per_s_median": 12.36,
+          "e2e_tokens_per_s_all": [
+            12.36,
+            12.36,
+            12.31
+          ],
+          "new_tokens": 30
+        },
+        "16": {
+          "repeats": 3,
+          "prefill_tokens_per_s_median": 63.2,
+          "prefill_tokens_per_s_all": [
+            109.4,
+            43.4,
+            63.2
+          ],
+          "decode_tokens_per_s_median": 7.13,
+          "decode_tokens_per_s_all": [
+            6.85,
+            7.13,
+            12.09
+          ],
+          "e2e_tokens_per_s_median": 6.72,
+          "e2e_tokens_per_s_all": [
+            6.72,
+            6.46,
+            10.74
+          ],
+          "new_tokens": 30
+        }
+      },
+      "recommended_threads": 8,
+      "generated_text": "A termination clause is a specific provision within a contract that legally allows one party to end the relationship or the agreement with the other party.\n",
+      "rss_after_generate_mb": 4939.7,
+      "long_prompt": {
+        "threads": 8,
+        "prompt_tokens": 2000,
+        "prefill_s_median": 18.121,
+        "prefill_tokens_per_s_median": 110.4,
+        "time_to_first_token_s_median": 14.553,
+        "time_to_first_token_s_all": [
+          14.553,
+          14.706,
+          13.776
+        ]
+      },
+      "rss_after_long_prefill_mb": 7016.0,
+      "lora": {
+        "linear_module_names": [
+          "down_proj",
+          "gate_proj",
+          "in_proj_a",
+          "in_proj_b",
+          "in_proj_qkv",
+          "in_proj_z",
+          "k_proj",
+          "lm_head",
+          "o_proj",
+          "out_proj",
+          "q_proj",
+          "up_proj",
+          "v_proj"
+        ],
+        "target_modules": [
+          "q_proj",
+          "k_proj",
+          "v_proj",
+          "o_proj",
+          "gate_proj",
+          "up_proj",
+          "down_proj"
+        ],
+        "trainable_params": 6389760,
+        "total_params": 758782784,
+        "trainable_pct": 0.8421,
+        "seq_len": 23,
+        "batch_size": 2,
+        "lora_fwd_bwd_first_call_s": 1.048,
+        "lora_fwd_bwd_s": 1.142,
+        "lora_fwd_bwd_all_s": [
+          1.091,
+          1.142,
+          1.166
+        ],
+        "loss": 2.7002451419830322,
+        "lora_grad_nonzero": true,
+        "ok": true
+      },
+      "rss_after_lora_mb": 7016.0,
+      "peak_rss_mb": 7016.0
+    }
+  ]
+}

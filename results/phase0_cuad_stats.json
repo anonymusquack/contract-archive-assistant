@@ -1,0 +1,286 @@
+{
+  "source": {
+    "sha256": "ed0b77d85bdf4014d7495800e8e4a70565b48ee6f8a2e5dca9cf8655dbf10eae",
+    "repo": "theatticusproject/cuad",
+    "revision": "a3c393f5d103fd0c516374e4fdff676c8176dcb1",
+    "file": "CUAD_v1/CUAD_v1.json",
+    "json_version": "aok_v1.0"
+  },
+  "tokenizer": "Qwen/Qwen3.5-0.8B",
+  "n_contracts": 510,
+  "n_categories": 41,
+  "categories": [
+    "Document Name",
+    "Parties",
+    "Agreement Date",
+    "Effective Date",
+    "Expiration Date",
+    "Renewal Term",
+    "Notice Period To Terminate Renewal",
+    "Governing Law",
+    "Most Favored Nation",
+    "Non-Compete",
+    "Exclusivity",
+    "No-Solicit Of Customers",
+    "Competitive Restriction Exception",
+    "No-Solicit Of Employees",
+    "Non-Disparagement",
+    "Termination For Convenience",
+    "Rofr/Rofo/Rofn",
+    "Change Of Control",
+    "Anti-Assignment",
+    "Revenue/Profit Sharing",
+    "Price Restrictions",
+    "Minimum Commitment",
+    "Volume Restriction",
+    "Ip Ownership Assignment",
+    "Joint Ip Ownership",
+    "License Grant",
+    "Non-Transferable License",
+    "Affiliate License-Licensor",
+    "Affiliate License-Licensee",
+    "Unlimited/All-You-Can-Eat-License",
+    "Irrevocable Or Perpetual License",
+    "Source Code Escrow",
+    "Post-Termination Services",
+    "Audit Rights",
+    "Uncapped Liability",
+    "Cap On Liability",
+    "Liquidated Damages",
+    "Warranty Duration",
+    "Insurance",
+    "Covenant Not To Sue",
+    "Third Party Beneficiary"
+  ],
+  "qas_per_contract_histogram": {
+    "41": 510
+  },
+  "chars": {
+    "mean": 52563.0,
+    "median": 33143.0,
+    "min": 645,
+    "max": 338211
+  },
+  "qwen_tokens": {
+    "mean": 11165.9,
+    "median": 6889.5,
+    "min": 200,
+    "max": 82908
+  },
+  "total_tokens": 5694594,
+  "contracts_over_32k_tokens": 35,
+  "contracts_over_8k_tokens": 225,
+  "total_labeled_spans": 13823,
+  "total_contract_category_pairs": 20910,
+  "pairs_with_no_answer": 14208,
+  "share_pairs_no_answer": 0.6795,
+  "contracts_with_span_per_category": {
+    "Document Name": 510,
+    "Parties": 509,
+    "Agreement Date": 470,
+    "Governing Law": 437,
+    "Expiration Date": 413,
+    "Effective Date": 390,
+    "Anti-Assignment": 374,
+    "Cap On Liability": 275,
+    "License Grant": 255,
+    "Audit Rights": 214,
+    "Termination For Convenience": 183,
+    "Post-Termination Services": 182,
+    "Exclusivity": 180,
+    "Renewal Term": 176,
+    "Insurance": 166,
+    "Revenue/Profit Sharing": 166,
+    "Minimum Commitment": 165,
+    "Non-Transferable License": 138,
+    "Ip Ownership Assignment": 124,
+    "Change Of Control": 121,
+    "Non-Compete": 119,
+    "Notice Period To Terminate Renewal": 111,
+    "Uncapped Liability": 111,
+    "Covenant Not To Sue": 100,
+    "Rofr/Rofo/Rofn": 85,
+    "Volume Restriction": 82,
+    "Competitive Restriction Exception": 76,
+    "Warranty Duration": 75,
+    "Irrevocable Or Perpetual License": 70,
+    "Liquidated Damages": 61,
+    "Affiliate License-Licensee": 59,
+    "No-Solicit Of Employees": 59,
+    "Joint Ip Ownership": 46,
+    "Non-Disparagement": 38,
+    "No-Solicit Of Customers": 34,
+    "Third Party Beneficiary": 32,
+    "Most Favored Nation": 28,
+    "Affiliate License-Licensor": 23,
+    "Unlimited/All-You-Can-Eat-License": 17,
+    "Price Restrictions": 15,
+    "Source Code Escrow": 13
+  },
+  "top10_categories": [
+    [
+      "Document Name",
+      510
+    ],
+    [
+      "Parties",
+      509
+    ],
+    [
+      "Agreement Date",
+      470
+    ],
+    [
+      "Governing Law",
+      437
+    ],
+    [
+      "Expiration Date",
+      413
+    ],
+    [
+      "Effective Date",
+      390
+    ],
+    [
+      "Anti-Assignment",
+      374
+    ],
+    [
+      "Cap On Liability",
+      275
+    ],
+    [
+      "License Grant",
+      255
+    ],
+    [
+      "Audit Rights",
+      214
+    ]
+  ],
+  "bottom10_categories": [
+    [
+      "No-Solicit Of Employees",
+      59
+    ],
+    [
+      "Joint Ip Ownership",
+      46
+    ],
+    [
+      "Non-Disparagement",
+      38
+    ],
+    [
+      "No-Solicit Of Customers",
+      34
+    ],
+    [
+      "Third Party Beneficiary",
+      32
+    ],
+    [
+      "Most Favored Nation",
+      28
+    ],
+    [
+      "Affiliate License-Licensor",
+      23
+    ],
+    [
+      "Unlimited/All-You-Can-Eat-License",
+      17
+    ],
+    [
+      "Price Restrictions",
+      15
+    ],
+    [
+      "Source Code Escrow",
+      13
+    ]
+  ],
+  "spans_per_category": {
+    "Document Name": 521,
+    "Parties": 2554,
+    "Agreement Date": 476,
+    "Effective Date": 447,
+    "Expiration Date": 467,
+    "Renewal Term": 210,
+    "Notice Period To Terminate Renewal": 122,
+    "Governing Law": 464,
+    "Most Favored Nation": 38,
+    "Non-Compete": 259,
+    "Exclusivity": 410,
+    "No-Solicit Of Customers": 58,
+    "Competitive Restriction Exception": 125,
+    "No-Solicit Of Employees": 91,
+    "Non-Disparagement": 65,
+    "Termination For Convenience": 246,
+    "Rofr/Rofo/Rofn": 367,
+    "Change Of Control": 253,
+    "Anti-Assignment": 654,
+    "Revenue/Profit Sharing": 418,
+    "Price Restrictions": 27,
+    "Minimum Commitment": 424,
+    "Volume Restriction": 171,
+    "Ip Ownership Assignment": 318,
+    "Joint Ip Ownership": 115,
+    "License Grant": 777,
+    "Non-Transferable License": 298,
+    "Affiliate License-Licensor": 69,
+    "Affiliate License-Licensee": 115,
+    "Unlimited/All-You-Can-Eat-License": 32,
+    "Irrevocable Or Perpetual License": 165,
+    "Source Code Escrow": 66,
+    "Post-Termination Services": 450,
+    "Audit Rights": 643,
+    "Uncapped Liability": 167,
+    "Cap On Liability": 672,
+    "Liquidated Damages": 121,
+    "Warranty Duration": 176,
+    "Insurance": 560,
+    "Covenant Not To Sue": 173,
+    "Third Party Beneficiary": 39
+  },
+  "duplicate_titles": {},
+  "duplicate_texts_groups": [
+    [
+      "ADUROBIOTECH,INC_06_02_2020-EX-10.7-CONSULTING AGREEMENT(1)",
+      "ADUROBIOTECH,INC_06_02_2020-EX-10.7-CONSULTING AGREEMENT"
+    ]
+  ],
+  "n_duplicate_text_groups": 1,
+  "titles_sharing_filing_stem": {
+    "PfHospitalityGroupInc_20150923_10": 2,
+    "AlliedEsportsEntertainmentInc_20190815_8": 2,
+    "FEDERATEDGOVERNMENTINCOMESECURITIESINC_04_28_2020": 4,
+    "AzulSa_20170303_F": 2,
+    "PelicanDeliversInc_20200211_S": 2,
+    "GridironBionutrientsInc_20171206_8": 2,
+    "NETGEAR,INC_04_21_2003": 3,
+    "NEONSYSTEMSINC_03_01_1999": 2,
+    "HEALTHGATEDATACORP_11_24_1999": 2,
+    "CardlyticsInc_20180112_S": 4,
+    "ScansourceInc_20190822_10": 3,
+    "GpaqAcquisitionHoldingsInc_20200123_S": 2,
+    "KUBIENT,INC_07_02_2020": 2,
+    "BIOAMBERINC_04_10_2013": 2,
+    "WOMENSGOLFUNLIMITEDINC_03_29_2000": 2,
+    "SoupmanInc_20150814_8": 4,
+    "OLDAPIWIND": 2,
+    "LejuHoldingsLtd_20140121_DRS (on F": 2,
+    "ADUROBIOTECH,INC_06_02_2020": 2,
+    "BellringBrandsInc_20190920_S": 4,
+    "GluMobileInc_20070319_S": 4,
+    "PlayboyEnterprisesInc_20090220_10": 2,
+    "PcquoteComInc_19990721_S": 3
+  },
+  "plan_comparison": {
+    "plan_contracts": 510,
+    "plan_categories": 41,
+    "contracts_match": true,
+    "categories_match": true
+  }
+}
