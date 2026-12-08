@@ -182,6 +182,7 @@ Split by document, not chunk • retrieval recall caps everything • hybrid sea
 - [x] Skills researched (table above)
 - [x] Green light → Phase 0 (includes installing the skills marked **install**)
 - [x] **Phase 0 done (2026-12-08).** Qwen3.5-0.8B works on CPU (transformers 5.27, fp32, 8 threads: ~14 tok/s decode, ~110 tok/s prefill, ~7 GB RSS with a 2k-token prompt); LoRA attaches (r=16 on q/k/v/o/gate/up/down = 0.84% trainable). CUAD rev a3c393f5: 510 contracts, 41 categories, 13,823 spans, 68% of (contract, category) pairs empty, median 6.9k tokens / contract. 1 exact-duplicate pair + 23 filing-prefix sibling groups → group them in the split. No fallback model needed. Results in `results/phase0_*.json`.
+- [x] **Phase 1 done (2026-12-08).** 509 contracts (1 exact duplicate dropped), 13,807 spans, 10 contract types, Halcyon metadata (date from the Agreement Date label for 389, filing year for 94). Split by groups (same company, char 8-gram near-duplicates ≥0.35, a manual pair): train 356 / val 43 / test 110, 0 groups straddling. Chunker: 25,913 chunks, ~1,140 chars, 97.9% of gold spans inside one chunk; 86% of chunks carry a section label, 76 contracts have no detectable headings (cited by char range). Reviewer: PASS WITH FIXES, all applied. `results/phase1_data_stats.json`.
 
 ## Phase task lists
 
@@ -194,9 +195,19 @@ Split by document, not chunk • retrieval recall caps everything • hybrid sea
 - [x] 0.6 Reviewer pass, fixes, Status update, commit (lead + reviewer)
 
 ### Phase 1: Data
-- [ ] 1.1 `ingest.py`: parse CUAD into one record per contract (`contract_id`, title, full text, contract type) and one per labeled span (category, answer text, char start/end), checking `text[start:end] == answer` for every span → `data/processed/contracts.jsonl`, `spans.jsonl` (data-prep)
-- [ ] 1.2 Simulated Halcyon layer, seeded: department from contract type, fake owner from a fixed name list, archive date (from CUAD "Agreement Date" when parseable, else seeded random), doc ID `HAL-YYYY-NNNN` → `data/company_meta.json` (data-prep)
-- [ ] 1.3 Contract-level split ~400/110 → `data/processed/split.json`. Group by filing/company prefix (title text before the first `-`; 23 prefixes are shared by 2-4 contracts) and by identical text (1 exact-duplicate pair, ADUROBIOTECH consulting), so siblings always land on the same side; stratify roughly by contract type. Also carve a ~40-contract **validation** slice out of train for tuning, so test is touched only for final numbers (data-prep)
-- [ ] 1.4 Section-aware chunker: detect headings (`1.`, `1.2`, `Section 4`, `ARTICLE IV`), ~1,500-char chunks that respect section boundaries, small overlap, each chunk carries `doc_id`, `section`, `start`, `end` with `text[start:end] == chunk` → `data/processed/chunks.jsonl` (data-prep)
-- [ ] 1.5 Tests: offsets round-trip, split disjoint (IDs + text hashes), determinism (same seed → same files) (data-prep)
-- [ ] 1.6 Reviewer: leakage check + chunker correctness; fixes; commit (lead + reviewer)
+> Owner rule (2026-12-08): phases run back to back, but **stop and ask the owner before any actual training run** (Phase 5).
+
+- [x] 1.1 `ingest.py`: parse CUAD into one record per contract (`contract_id`, title, full text, contract type) and one per labeled span (category, answer text, char start/end), checking `text[start:end] == answer` for every span → `data/processed/contracts.jsonl`, `spans.jsonl` (data-prep)
+- [x] 1.2 Simulated Halcyon layer, seeded: department from contract type, fake owner from a fixed name list, archive date (from CUAD "Agreement Date" when parseable, else seeded random), doc ID `HAL-YYYY-NNNN` → `data/company_meta.json` (data-prep)
+- [x] 1.3 Contract-level split ~400/110 → `data/processed/split.json`. Group by filing/company prefix (title text before the first `-`; 23 prefixes are shared by 2-4 contracts) and by identical text (1 exact-duplicate pair, ADUROBIOTECH consulting), so siblings always land on the same side; stratify roughly by contract type. Also carve a ~40-contract **validation** slice out of train for tuning, so test is touched only for final numbers (data-prep)
+- [x] 1.4 Section-aware chunker: detect headings (`1.`, `1.2`, `Section 4`, `ARTICLE IV`), ~1,500-char chunks that respect section boundaries, small overlap, each chunk carries `doc_id`, `section`, `start`, `end` with `text[start:end] == chunk` → `data/processed/chunks.jsonl` (data-prep)
+- [x] 1.5 Tests: offsets round-trip, split disjoint (IDs + text hashes), determinism (same seed → same files) (data-prep)
+- [x] 1.6 Reviewer: leakage check + chunker correctness; fixes; commit (lead + reviewer)
+
+### Phase 2: Eval set
+Design: at eval time the archive that gets searched is the **test contracts only** (~110), so filter questions have a well-defined gold set. The same generator, run on the **val** contracts, gives a separate val question set used for all tuning; test questions are only used for final numbers.
+- [ ] 2.1 `eval_questions.py`: templated questions from CUAD labels, ~100 for test + ~60 for val, seeded. Types: **qa** (~35, one contract + a category that has a span; gold = the CUAD spans), **unanswerable** (~20, one contract + a category with NO span; gold = "not found"), **obligations** (~20, expiration / renewal / notice-to-terminate-renewal on one contract, gold spans), **filter** (~20, archive-wide "which contracts have X", some combined with department/year/type metadata; gold = set of doc_ids), **brief** (~5, judged on citation validity only) (data-prep)
+- [ ] 2.2 Each question: `qid, split, type, question, doc_id|null, category|null, filters|null, gold_spans [{doc_id,start,end,text}], gold_doc_ids, answerable, synthetic_paraphrase:false` → `data/eval/questions_test.jsonl`, `questions_val.jsonl` (data-prep)
+- [ ] 2.3 A few templates per category so wording varies; a small hand-checked sample (10) printed for the lead to read (data-prep)
+- [ ] 2.4 Tests: gold offsets round-trip; every doc_id is in the right split; unanswerable questions really have no span for that (doc, category) (data-prep)
+- [ ] 2.5 Reviewer: leakage, gold correctness, balance; commit (lead + reviewer)

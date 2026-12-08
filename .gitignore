@@ -18,3 +18,5 @@ results/.tmp_*
 *.bin
 wandb/
 .DS_Store
+# Rebuilt in ~22 s by `uv run python -m archive_assistant.ingest`; too big for git (~64 MB)
+data/processed/*.jsonl

@@ -1,0 +1,433 @@
+{
+ "seed": 42,
+ "raw_sha256": "ed0b77d85bdf4014d7495800e8e4a70565b48ee6f8a2e5dca9cf8655dbf10eae",
+ "dropped_duplicates": [
+  {
+   "dropped": "ADUROBIOTECH,INC_06_02_2020-EX-10.7-CONSULTING AGREEMENT(1)",
+   "kept": "ADUROBIOTECH,INC_06_02_2020-EX-10.7-CONSULTING AGREEMENT",
+   "reason": "exact duplicate text (sha256 identical)"
+  }
+ ],
+ "n_contracts": 509,
+ "contract_type_counts": {
+  "Marketing/Reseller/Sponsorship": 139,
+  "Services/Consulting": 96,
+  "Joint Venture/Collaboration": 70,
+  "License": 56,
+  "Distribution": 36,
+  "Supply/Manufacturing": 34,
+  "Development": 28,
+  "Outsourcing": 18,
+  "Other": 17,
+  "Franchise": 15
+ },
+ "n_spans": 13807,
+ "date_source_counts": {
+  "agreement_date": 389,
+  "filing_year": 94,
+  "effective_date": 19,
+  "simulated": 7
+ },
+ "department_counts": {
+  "Sales": 172,
+  "Procurement": 133,
+  "R&D": 139,
+  "Legal": 65
+ },
+ "near_duplicate_pairs": [
+  {
+   "a": "AFSALABANCORPINC_08_01_1996-EX-1.1-AGENCY AGREEMENT",
+   "b": "ALAMOGORDOFINANCIALCORP_12_16_1999-EX-1-AGENCY AGREEMENT",
+   "jaccard": 0.417
+  },
+  {
+   "a": "ALAMOGORDOFINANCIALCORP_12_16_1999-EX-1-AGENCY AGREEMENT",
+   "b": "ATHENSBANCSHARESCORP_11_02_2009-EX-1.2-AGENCY AGREEMENT , 2009",
+   "jaccard": 0.422
+  },
+  {
+   "a": "ALAMOGORDOFINANCIALCORP_12_16_1999-EX-1-AGENCY AGREEMENT",
+   "b": "BLUEHILLSBANCORP,INC_05_20_2014-EX-1.1-AGENCY AGREEMENT",
+   "jaccard": 0.391
+  },
+  {
+   "a": "ARMSTRONGFLOORING,INC_01_07_2019-EX-10.2-INTELLECTUAL PROPERTY AGREEMENT",
+   "b": "ArmstrongFlooringInc_20190107_8-K_EX-10.2_11471795_EX-10.2_Intellectual Property Agreement",
+   "jaccard": 0.969
+  },
+  {
+   "a": "ATHENSBANCSHARESCORP_11_02_2009-EX-1.2-AGENCY AGREEMENT , 2009",
+   "b": "BLUEHILLSBANCORP,INC_05_20_2014-EX-1.1-AGENCY AGREEMENT",
+   "jaccard": 0.51
+  },
+  {
+   "a": "BLUEFLYINC_03_27_2002-EX-10.27-e-business Hosting Agreement",
+   "b": "QuantumGroupIncFl_20090120_8-K_EX-99.2_3672910_EX-99.2_Hosting Agreement",
+   "jaccard": 0.397
+  },
+  {
+   "a": "BellringBrandsInc_20190920_S-1_EX-10.12_11817081_EX-10.12_Manufacturing Agreement2",
+   "b": "BellringBrandsInc_20190920_S-1_EX-10.12_11817081_EX-10.12_Manufacturing Agreement4",
+   "jaccard": 0.614
+  },
+  {
+   "a": "CHANGEPOINTCORP_03_08_2000-EX-10.6-LICENSE AND HOSTING AGREEMENT",
+   "b": "CORIOINC_07_20_2000-EX-10.5-LICENSE AND HOSTING AGREEMENT",
+   "jaccard": 0.354
+  },
+  {
+   "a": "CerenceInc_20191002_8-K_EX-10.4_11827494_EX-10.4_Intellectual Property Agreement",
+   "b": "GarrettMotionInc_20181001_8-K_EX-2.4_11364532_EX-2.4_Intellectual Property Agreement",
+   "jaccard": 0.423
+  },
+  {
+   "a": "ChinaRealEstateInformationCorp_20090929_F-1_EX-10.32_4771615_EX-10.32_Content License Agreement",
+   "b": "LejuHoldingsLtd_20140121_DRS (on F-1)_EX-10.26_8473102_EX-10.26_Content License Agreement1",
+   "jaccard": 0.985
+  },
+  {
+   "a": "EcoScienceSolutionsInc_20171117_8-K_EX-10.1_10956472_EX-10.1_Endorsement Agreement",
+   "b": "PharmagenInc_20120803_8-KA_EX-10.1_7693204_EX-10.1_Endorsement Agreement",
+   "jaccard": 0.511
+  },
+  {
+   "a": "FEDERATEDGOVERNMENTINCOMESECURITIESINC_04_28_2020-EX-99.SERV AGREE-SERVICES AGREEMENT_AMENDMENT",
+   "b": "FEDERATEDGOVERNMENTINCOMESECURITIESINC_04_28_2020-EX-99.SERV AGREE-SERVICES AGREEMENT_SECONDAMENDMENT",
+   "jaccard": 0.515
+  },
+  {
+   "a": "GALERATHERAPEUTICS,INC_02_14_2020-EX-99.A-JOINT FILING AGREEMENT",
+   "b": "TALLGRASSENERGY,LP_02_20_2020-EX-99.26-JOINT FILING AGREEMENT",
+   "jaccard": 0.682
+  },
+  {
+   "a": "INTELLIGENTHIGHWAYSOLUTIONS,INC_01_18_2018-EX-10.1-Strategic Alliance Agreement",
+   "b": "SIBANNAC,INC_12_04_2017-EX-2.1-Strategic Alliance Agreement",
+   "jaccard": 0.785
+  },
+  {
+   "a": "IdeanomicsInc_20151124_8-K_EX-10.2_9354744_EX-10.2_Content License Agreement",
+   "b": "IdeanomicsInc_20160330_10-K_EX-10.26_9512211_EX-10.26_Content License Agreement",
+   "jaccard": 0.601
+  },
+  {
+   "a": "MANAKOASERVICESCORP_11_21_2007-EX-7.5-STRATEGIC ALLIANCE AGREEMENT",
+   "b": "ORBSATCORP_08_17_2007-EX-7.3-STRATEGIC ALLIANCE AGREEMENT",
+   "jaccard": 0.647
+  },
+  {
+   "a": "MFAFINANCIAL,INC_07_06_2020-EX-99.D-JOINT FILING AGREEMENT",
+   "b": "ONEMAINHOLDINGS,INC_02_20_2020-EX-99.D-JOINT FILING AGREEMENT",
+   "jaccard": 0.381
+  },
+  {
+   "a": "NETGEAR,INC_04_21_2003-EX-10.16- AMENDMENT #2 TO THE DISTRIBUTION AGREEMENT",
+   "b": "NETGEAR,INC_04_21_2003-EX-10.16-AMENDMENT TO THE DISTRIBUTOR AGREEMENT BETWEEN INGRAM MICRO AND NETGEAR",
+   "jaccard": 0.648
+  },
+  {
+   "a": "NmfSlfIInc_20200115_10-12GA_EX-10.5_11946987_EX-10.5_Trademark License Agreement",
+   "b": "PalmerSquareCapitalBdcInc_20200116_10-12GA_EX-10.6_11949289_EX-10.6_Trademark License Agreement",
+   "jaccard": 0.652
+  },
+  {
+   "a": "SANDRIDGEENERGYINC_08_06_2009-EX-10.6-OPERATIONS AND MAINTENANCE AGREEMENT",
+   "b": "VERTEXENERGYINC_08_14_2014-EX-10.24-OPERATION AND MAINTENANCE AGREEMENT",
+   "jaccard": 0.544
+  },
+  {
+   "a": "SEPARATEACCOUNTIIOFAGL_05_02_2011-EX-99.(J)(4)-UNCONDITIONAL CAPITAL MAINTENANCE AGREEMENT",
+   "b": "VARIABLESEPARATEACCOUNT_04_30_2014-EX-13.C-UNCONDITIONAL CAPITAL MAINTENANCE AGREEMENT",
+   "jaccard": 0.729
+  }
+ ],
+ "group_size_distribution": {
+  "1": 399,
+  "2": 31,
+  "3": 5,
+  "4": 7,
+  "5": 1
+ },
+ "split_sizes": {
+  "train": 356,
+  "val": 43,
+  "test": 110
+ },
+ "split_type_distribution": {
+  "train": {
+   "Marketing/Reseller/Sponsorship": 99,
+   "Services/Consulting": 67,
+   "Joint Venture/Collaboration": 49,
+   "License": 39,
+   "Distribution": 25,
+   "Supply/Manufacturing": 24,
+   "Development": 20,
+   "Outsourcing": 12,
+   "Other": 11,
+   "Franchise": 10
+  },
+  "val": {
+   "Marketing/Reseller/Sponsorship": 10,
+   "Services/Consulting": 8,
+   "Joint Venture/Collaboration": 6,
+   "License": 5,
+   "Distribution": 3,
+   "Supply/Manufacturing": 3,
+   "Outsourcing": 2,
+   "Franchise": 2,
+   "Other": 2,
+   "Development": 2
+  },
+  "test": {
+   "Marketing/Reseller/Sponsorship": 30,
+   "Services/Consulting": 21,
+   "Joint Venture/Collaboration": 15,
+   "License": 12,
+   "Distribution": 8,
+   "Supply/Manufacturing": 7,
+   "Development": 6,
+   "Outsourcing": 4,
+   "Other": 4,
+   "Franchise": 3
+  }
+ },
+ "category_share_by_split": {
+  "Affiliate License-Licensee": {
+   "train": 0.12,
+   "val": 0.14,
+   "test": 0.09
+  },
+  "Affiliate License-Licensor": {
+   "train": 0.04,
+   "val": 0.07,
+   "test": 0.05
+  },
+  "Agreement Date": {
+   "train": 0.91,
+   "val": 0.91,
+   "test": 0.97
+  },
+  "Anti-Assignment": {
+   "train": 0.74,
+   "val": 0.79,
+   "test": 0.7
+  },
+  "Audit Rights": {
+   "train": 0.42,
+   "val": 0.35,
+   "test": 0.46
+  },
+  "Cap On Liability": {
+   "train": 0.53,
+   "val": 0.49,
+   "test": 0.58
+  },
+  "Change Of Control": {
+   "train": 0.23,
+   "val": 0.26,
+   "test": 0.25
+  },
+  "Competitive Restriction Exception": {
+   "train": 0.15,
+   "val": 0.14,
+   "test": 0.16
+  },
+  "Covenant Not To Sue": {
+   "train": 0.2,
+   "val": 0.21,
+   "test": 0.17
+  },
+  "Document Name": {
+   "train": 1.0,
+   "val": 1.0,
+   "test": 1.0
+  },
+  "Effective Date": {
+   "train": 0.78,
+   "val": 0.74,
+   "test": 0.72
+  },
+  "Exclusivity": {
+   "train": 0.37,
+   "val": 0.3,
+   "test": 0.31
+  },
+  "Expiration Date": {
+   "train": 0.81,
+   "val": 0.86,
+   "test": 0.8
+  },
+  "Governing Law": {
+   "train": 0.86,
+   "val": 0.84,
+   "test": 0.85
+  },
+  "Insurance": {
+   "train": 0.33,
+   "val": 0.3,
+   "test": 0.33
+  },
+  "Ip Ownership Assignment": {
+   "train": 0.24,
+   "val": 0.23,
+   "test": 0.26
+  },
+  "Irrevocable Or Perpetual License": {
+   "train": 0.14,
+   "val": 0.19,
+   "test": 0.12
+  },
+  "Joint Ip Ownership": {
+   "train": 0.09,
+   "val": 0.05,
+   "test": 0.12
+  },
+  "License Grant": {
+   "train": 0.49,
+   "val": 0.58,
+   "test": 0.5
+  },
+  "Liquidated Damages": {
+   "train": 0.12,
+   "val": 0.12,
+   "test": 0.11
+  },
+  "Minimum Commitment": {
+   "train": 0.32,
+   "val": 0.35,
+   "test": 0.32
+  },
+  "Most Favored Nation": {
+   "train": 0.06,
+   "val": 0.05,
+   "test": 0.05
+  },
+  "No-Solicit Of Customers": {
+   "train": 0.08,
+   "val": 0.0,
+   "test": 0.06
+  },
+  "No-Solicit Of Employees": {
+   "train": 0.12,
+   "val": 0.07,
+   "test": 0.11
+  },
+  "Non-Compete": {
+   "train": 0.24,
+   "val": 0.26,
+   "test": 0.22
+  },
+  "Non-Disparagement": {
+   "train": 0.07,
+   "val": 0.12,
+   "test": 0.07
+  },
+  "Non-Transferable License": {
+   "train": 0.27,
+   "val": 0.37,
+   "test": 0.25
+  },
+  "Notice Period To Terminate Renewal": {
+   "train": 0.22,
+   "val": 0.19,
+   "test": 0.21
+  },
+  "Parties": {
+   "train": 1.0,
+   "val": 1.0,
+   "test": 1.0
+  },
+  "Post-Termination Services": {
+   "train": 0.35,
+   "val": 0.35,
+   "test": 0.38
+  },
+  "Price Restrictions": {
+   "train": 0.04,
+   "val": 0.02,
+   "test": 0.0
+  },
+  "Renewal Term": {
+   "train": 0.35,
+   "val": 0.35,
+   "test": 0.32
+  },
+  "Revenue/Profit Sharing": {
+   "train": 0.31,
+   "val": 0.35,
+   "test": 0.38
+  },
+  "Rofr/Rofo/Rofn": {
+   "train": 0.16,
+   "val": 0.14,
+   "test": 0.21
+  },
+  "Source Code Escrow": {
+   "train": 0.03,
+   "val": 0.02,
+   "test": 0.02
+  },
+  "Termination For Convenience": {
+   "train": 0.35,
+   "val": 0.4,
+   "test": 0.36
+  },
+  "Third Party Beneficiary": {
+   "train": 0.05,
+   "val": 0.07,
+   "test": 0.1
+  },
+  "Uncapped Liability": {
+   "train": 0.22,
+   "val": 0.21,
+   "test": 0.21
+  },
+  "Unlimited/All-You-Can-Eat-License": {
+   "train": 0.03,
+   "val": 0.09,
+   "test": 0.01
+  },
+  "Volume Restriction": {
+   "train": 0.16,
+   "val": 0.14,
+   "test": 0.18
+  },
+  "Warranty Duration": {
+   "train": 0.14,
+   "val": 0.26,
+   "test": 0.12
+  }
+ },
+ "n_chunks": 25913,
+ "chunks_per_contract": {
+  "mean": 50.9,
+  "median": 31,
+  "max": 336
+ },
+ "chars_per_chunk": {
+  "mean": 1148.1,
+  "p50": 1258,
+  "p95": 1631,
+  "max": 2000
+ },
+ "share_chunks_empty_section": 0.055,
+ "share_chunks_preamble": 0.082,
+ "share_chunks_labeled": 0.864,
+ "contracts_with_no_detected_heading": 76,
+ "heading_examples": [
+  {
+   "doc_id": "HAL-1999-0001",
+   "section": "1",
+   "title": "DEFINITIONS."
+  },
+  {
+   "doc_id": "HAL-2014-0010",
+   "section": "16.5",
+   "title": "Joint Software.   You agree that on termination or expiration of the Franchise,"
+  }
+ ],
+ "span_coverage": {
+  "inside_one_chunk": 0.9791,
+  "split_across_chunks": 0.0209
+ }
+}

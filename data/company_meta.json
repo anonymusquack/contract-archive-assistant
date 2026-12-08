@@ -1,0 +1,4586 @@
+{
+ "seed": 42,
+ "docs": {
+  "HAL-1999-0001": {
+   "cuad_title": "2ThemartComInc_19990826_10-12G_EX-10.10_6700288_EX-10.10_Co-Branding Agreement_ Agency Agreement",
+   "company": "2THEMARTCOMINC",
+   "contract_type": "Marketing/Reseller/Sponsorship",
+   "department": "Sales",
+   "owner": "Alice Marlow",
+   "date": "1999-06-21",
+   "date_source": "agreement_date"
+  },
+  "HAL-2019-0001": {
+   "cuad_title": "ABILITYINC_06_15_2020-EX-4.25-SERVICES AGREEMENT",
+   "company": "ABILITYINC",
+   "contract_type": "Services/Consulting",
+   "department": "Procurement",
+   "owner": "Hannah Brooks",
+   "date": "2019-10-01",
+   "date_source": "agreement_date"
+  },
+  "HAL-2003-0001": {
+   "cuad_title": "ACCELERATEDTECHNOLOGIESHOLDINGCORP_04_24_2003-EX-10.13-JOINT VENTURE AGREEMENT",
+   "company": "ACCELERATEDTECHNOLOGIESHOLDINGCORP",
+   "contract_type": "Joint Venture/Collaboration",
+   "department": "R&D",
+   "owner": "Stefan Weiss",
+   "date": "2003-04-05",
+   "date_source": "filing_year"
+  },
+  "HAL-2010-0001": {
+   "cuad_title": "ACCURAYINC_09_01_2010-EX-10.31-DISTRIBUTOR AGREEMENT",
+   "company": "ACCURAYINC",
+   "contract_type": "Distribution",
+   "department": "Legal",
+   "owner": "Nils Andersen",
+   "date": "2010-06-08",
+   "date_source": "agreement_date"
+  },
+  "HAL-2005-0001": {
+   "cuad_title": "ADAMSGOLFINC_03_21_2005-EX-10.17-ENDORSEMENT AGREEMENT",
+   "company": "ADAMSGOLFINC",
+   "contract_type": "Marketing/Reseller/Sponsorship",
+   "department": "Legal",
+   "owner": "Clara Hoffmann",
+   "date": "2005-01-13",
+   "date_source": "agreement_date"
+  },
+  "HAL-2016-0001": {
+   "cuad_title": "ADAPTIMMUNETHERAPEUTICSPLC_04_06_2017-EX-10.11-STRATEGIC ALLIANCE AGREEMENT",
+   "company": "ADAPTIMMUNETHERAPEUTICSPLC",
+   "contract_type": "Joint Venture/Collaboration",
+   "department": "R&D",
+   "owner": "Rhea Kapoor",
+   "date": "2016-09-23",
+   "date_source": "agreement_date"
+  },
+  "HAL-2005-0002": {
+   "cuad_title": "ADIANUTRITION,INC_04_01_2005-EX-10.D2-RESELLER AGREEMENT",
+   "company": "ADIANUTRITIONINC",
+   "contract_type": "Marketing/Reseller/Sponsorship",
+   "department": "Sales",
+   "owner": "Rosa Delgado",
+   "date": "2005-10-01",
+   "date_source": "filing_year"
+  },
+  "HAL-2017-0001": {
+   "cuad_title": "ADMA BioManufacturing, LLC -  Amendment #3 to Manufacturing Agreement ",
+   "company": "ADMABIOMANUFACTURINGLLC",
+   "contract_type": "Supply/Manufacturing",
+   "department": "Procurement",
+   "owner": "Omar Farouk",
+   "date": "2017-12-22",
+   "date_source": "agreement_date"
+  },
+  "HAL-2020-0001": {
+   "cuad_title": "ADUROBIOTECH,INC_06_02_2020-EX-10.7-CONSULTING AGREEMENT",
+   "company": "ADUROBIOTECHINC",
+   "contract_type": "Services/Consulting",
+   "department": "Procurement",
+   "owner": "Aaron Pike",
+   "date": "2020-06-01",
+   "date_source": "agreement_date"
+  },
+  "HAL-1996-0001": {
+   "cuad_title": "AFSALABANCORPINC_08_01_1996-EX-1.1-AGENCY AGREEMENT",
+   "company": "AFSALABANCORPINC",
+   "contract_type": "Marketing/Reseller/Sponsorship",
+   "department": "Sales",
+   "owner": "Isla Fraser",
+   "date": "1996-03-23",
+   "date_source": "filing_year"
+  },
+  "HAL-2000-0001": {
+   "cuad_title": "AIRSPANNETWORKSINC_04_11_2000-EX-10.5-Distributor Agreement",
+   "company": "AIRSPANNETWORKSINC",
+   "contract_type": "Distribution",
+   "department": "Sales",
+   "owner": "Katya Novak",
+   "date": "2000-03-31",
+   "date_source": "agreement_date"
+  },
+  "HAL-2000-0002": {
+   "cuad_title": "AIRTECHINTERNATIONALGROUPINC_05_08_2000-EX-10.4-FRANCHISE AGREEMENT",
+   "company": "AIRTECHINTERNATIONALGROUPINC",
+   "contract_type": "Franchise",
+   "department": "Sales",
+   "owner": "Liam O'Connell",
+   "date": "2000-02-03",
+   "date_source": "filing_year"
+  },
+  "HAL-1999-0002": {
+   "cuad_title": "ALAMOGORDOFINANCIALCORP_12_16_1999-EX-1-AGENCY AGREEMENT",
+   "company": "ALAMOGORDOFINANCIALCORP",
+   "contract_type": "Marketing/Reseller/Sponsorship",
+   "department": "Sales",
+   "owner": "Brian Castillo",
+   "date": "1999-06-20",
+   "date_source": "filing_year"
+  },
+  "HAL-2005-0003": {
+   "cuad_title": "ALCOSTORESINC_12_14_2005-EX-10.26-AGENCY AGREEMENT",
+   "company": "ALCOSTORESINC",
+   "contract_type": "Marketing/Reseller/Sponsorship",
+   "department": "Sales",
+   "owner": "Rosa Delgado",
+   "date": "2005-11-09",
+   "date_source": "agreement_date"
+  },
+  "HAL-2006-0001": {
+   "cuad_title": "ALLIANCEBANCORPINCOFPENNSYLVANIA_10_18_2006-EX-1.2-AGENCY AGREEMENT",
+   "company": "ALLIANCEBANCORPINCOFPENNSYLVANIA",
+   "contract_type": "Marketing/Reseller/Sponsorship",
+   "department": "Legal",
+   "owner": "Jorge Ramos",
+   "date": "2006-02-13",
+   "date_source": "filing_year"
+  },
+  "HAL-2014-0001": {
+   "cuad_title": "ALLISONTRANSMISSIONHOLDINGSINC_12_15_2014-EX-99.1-COOPERATION AGREEMENT",
+   "company": "ALLISONTRANSMISSIONHOLDINGSINC",
+   "contract_type": "Joint Venture/Collaboration",
+   "department": "R&D",
+   "owner": "Viktor Horvat",
+   "date": "2014-12-12",
+   "date_source": "agreement_date"
+  },
+  "HAL-1995-0001": {
+   "cuad_title": "AMBASSADOREYEWEARGROUPINC_11_17_1997-EX-10.28-ENDORSEMENT AGREEMENT",
+   "company": "AMBASSADOREYEWEARGROUPINC",
+   "contract_type": "Marketing/Reseller/Sponsorship",
+   "department": "Sales",
+   "owner": "Liam O'Connell",
+   "date": "1995-08-24",
+   "date_source": "agreement_date"
+  },
+  "HAL-1999-0003": {
+   "cuad_title": "AMERICANPHYSICIANSCAPITALINC_03_31_2003-EX-10.26-AGENCY AGREEMENT",
+   "company": "AMERICANPHYSICIANSCAPITALINC",
+   "contract_type": "Marketing/Reseller/Sponsorship",
+   "department": "Sales",
+   "owner": "Chloe Nakamura",
+   "date": "1999-05-25",
+   "date_source": "agreement_date"
+  },
+  "HAL-1999-0004": {
+   "cuad_title": "AMERICASSHOPPINGMALLINC_12_10_1999-EX-10.2-SITE DEVELOPMENT AND HOSTING AGREEMENT",
+   "company": "AMERICASSHOPPINGMALLINC",
+   "contract_type": "Development",
+   "department": "Legal",
+   "owner": "Henrik Dahl",
+   "date": "1999-08-09",
+   "date_source": "agreement_date"
+  },
+  "HAL-2020-0002": {
+   "cuad_title": "ANIXABIOSCIENCESINC_06_09_2020-EX-10.1-COLLABORATION AGREEMENT",
+   "company": "ANIXABIOSCIENCESINC",
+   "contract_type": "Joint Venture/Collaboration",
+   "department": "R&D",
+   "owner": "Camille Laurent",
+   "date": "2020-04-14",
+   "date_source": "agreement_date"
+  },
+  "HAL-2018-0001": {
+   "cuad_title": "ARMSTRONGFLOORING,INC_01_07_2019-EX-10.2-INTELLECTUAL PROPERTY AGREEMENT",
+   "company": "ARMSTRONGFLOORINGINC",
+   "contract_type": "License",
+   "department": "R&D",
+   "owner": "Dmitri Volkov",
+   "date": "2018-12-31",
+   "date_source": "agreement_date"
+  },
+  "HAL-1998-0001": {
+   "cuad_title": "ASHWORTHINC_01_29_1999-EX-10.(D)-PROMOTION AGREEMENT AND NANTZ COMMUNICATIONS, INC.",
+   "company": "ASHWORTHINC",
+   "contract_type": "Marketing/Reseller/Sponsorship",
+   "department": "Sales",
+   "owner": "Oscar Lindqvist",
+   "date": "1998-06-01",
+   "date_source": "agreement_date"
+  },
+  "HAL-2004-0001": {
+   "cuad_title": "ASIANDRAGONGROUPINC_08_11_2005-EX-10.5-Reseller Agreement",
+   "company": "ASIANDRAGONGROUPINC",
+   "contract_type": "Marketing/Reseller/Sponsorship",
+   "department": "Sales",
+   "owner": "Liam O'Connell",
+   "date": "2004-06-01",
+   "date_source": "agreement_date"
+  },
+  "HAL-2012-0001": {
+   "cuad_title": "ASPIRITYHOLDINGSLLC_05_07_2012-EX-10.6-OUTSOURCING AGREEMENT",
+   "company": "ASPIRITYHOLDINGSLLC",
+   "contract_type": "Outsourcing",
+   "department": "Procurement",
+   "owner": "Ivan Sokolov",
+   "date": "2012-03-12",
+   "date_source": "filing_year"
+  },
+  "HAL-2020-0003": {
+   "cuad_title": "ATENTOSA_07_06_2020-EX-99.1-JOINT FILING AGREEMENT",
+   "company": "ATENTOSA",
+   "contract_type": "Other",
+   "department": "Legal",
+   "owner": "Clara Hoffmann",
+   "date": "2020-07-06",
+   "date_source": "agreement_date"
+  },
+  "HAL-2009-0001": {
+   "cuad_title": "ATHENSBANCSHARESCORP_11_02_2009-EX-1.2-AGENCY AGREEMENT , 2009",
+   "company": "ATHENSBANCSHARESCORP",
+   "contract_type": "Marketing/Reseller/Sponsorship",
+   "department": "Sales",
+   "owner": "Hector Salinas",
+   "date": "2009-10-21",
+   "date_source": "filing_year"
+  },
+  "HAL-1992-0001": {
+   "cuad_title": "ATMOSENERGYCORP_11_22_2002-EX-10.17-TRANSPORTATION SERVICE AGREEMENT",
+   "company": "ATMOSENERGYCORP",
+   "contract_type": "Services/Consulting",
+   "department": "Procurement",
+   "owner": "Marcus Webb",
+   "date": "1992-05-20",
+   "date_source": "agreement_date"
+  },
+  "HAL-2020-0004": {
+   "cuad_title": "AULAMERICANUNITTRUST_04_24_2020-EX-99.8.77-SERVICING AGREEMENT",
+   "company": "AULAMERICANUNITTRUST",
+   "contract_type": "Services/Consulting",
+   "department": "Procurement",
+   "owner": "Hannah Brooks",
+   "date": "2020-05-21",
+   "date_source": "filing_year"
+  },
+  "HAL-2010-0002": {
+   "cuad_title": "AURASYSTEMSINC_06_16_2010-EX-10.25-STRATEGIC ALLIANCE AGREEMENT",
+   "company": "AURASYSTEMSINC",
+   "contract_type": "Joint Venture/Collaboration",
+   "department": "R&D",
+   "owner": "Benedikt Roth",
+   "date": "2010-03-18",
+   "date_source": "agreement_date"
+  },
+  "HAL-2018-0002": {
+   "cuad_title": "AgapeAtpCorp_20191202_10-KA_EX-10.1_11911128_EX-10.1_Supply Agreement",
+   "company": "AGAPEATPCORP",
+   "contract_type": "Supply/Manufacturing",
+   "department": "Procurement",
+   "owner": "Bianca Rossi",
+   "date": "2018-01-15",
+   "date_source": "agreement_date"
+  },
+  "HAL-2020-0005": {
+   "cuad_title": "AimmuneTherapeuticsInc_20200205_8-K_EX-10.3_11967170_EX-10.3_Development Agreement",
+   "company": "AIMMUNETHERAPEUTICSINC",
+   "contract_type": "Development",
+   "department": "R&D",
+   "owner": "Mara Stein",
+   "date": "2020-02-04",
+   "date_source": "agreement_date"
+  },
+  "HAL-2018-0003": {
+   "cuad_title": "AlliedEsportsEntertainmentInc_20190815_8-K_EX-10.19_11788293_EX-10.19_Content License Agreement",
+   "company": "ALLIEDESPORTSENTERTAINMENTINC",
+   "contract_type": "License",
+   "department": "R&D",
+   "owner": "Greta Svensson",
+   "date": "2018-02-01",
+   "date_source": "agreement_date"
+  },
+  "HAL-2019-0002": {
+   "cuad_title": "AlliedEsportsEntertainmentInc_20190815_8-K_EX-10.34_11788308_EX-10.34_Sponsorship Agreement",
+   "company": "ALLIEDESPORTSENTERTAINMENTINC",
+   "contract_type": "Marketing/Reseller/Sponsorship",
+   "department": "Sales",
+   "owner": "Sven Eklund",
+   "date": "2019-02-01",
+   "date_source": "agreement_date"
+  },
+  "HAL-2018-0004": {
+   "cuad_title": "Antares Pharma, Inc. - Manufacturing Agreement",
+   "company": "ANTARESPHARMAINC",
+   "contract_type": "Supply/Manufacturing",
+   "department": "Procurement",
+   "owner": "Kenji Watanabe",
+   "date": "2018-03-20",
+   "date_source": "agreement_date"
+  },
+  "HAL-2014-0002": {
+   "cuad_title": "Apollo Endosurgery - Manufacturing and Supply Agreement",
+   "company": "APOLLOENDOSURGERY",
+   "contract_type": "Supply/Manufacturing",
+   "department": "Procurement",
+   "owner": "Paula Greco",
+   "date": "2014-12-05",
+   "date_source": "agreement_date"
+  },
+  "HAL-2017-0002": {
+   "cuad_title": "ArcGroupInc_20171211_8-K_EX-10.1_10976103_EX-10.1_Sponsorship Agreement",
+   "company": "ARCGROUPINC",
+   "contract_type": "Marketing/Reseller/Sponsorship",
+   "department": "Sales",
+   "owner": "Oscar Lindqvist",
+   "date": "2017-11-27",
+   "date_source": "agreement_date"
+  },
+  "HAL-2020-0006": {
+   "cuad_title": "ArcaUsTreasuryFund_20200207_N-2_EX-99.K5_11971930_EX-99.K5_Development Agreement",
+   "company": "ARCAUSTREASURYFUND",
+   "contract_type": "Development",
+   "department": "R&D",
+   "owner": "Stefan Weiss",
+   "date": "2020-03-09",
+   "date_source": "filing_year"
+  },
+  "HAL-2019-0003": {
+   "cuad_title": "ArconicRolledProductsCorp_20191217_10-12B_EX-2.7_11923804_EX-2.7_Trademark License Agreement",
+   "company": "ARCONICROLLEDPRODUCTSCORP",
+   "contract_type": "License",
+   "department": "R&D",
+   "owner": "Nikhil Rao",
+   "date": "2019-09-09",
+   "date_source": "filing_year"
+  },
+  "HAL-2018-0005": {
+   "cuad_title": "ArmstrongFlooringInc_20190107_8-K_EX-10.2_11471795_EX-10.2_Intellectual Property Agreement",
+   "company": "ARMSTRONGFLOORINGINC",
+   "contract_type": "License",
+   "department": "R&D",
+   "owner": "Mara Stein",
+   "date": "2018-12-31",
+   "date_source": "agreement_date"
+  },
+  "HAL-2017-0003": {
+   "cuad_title": "Array BioPharma Inc. - LICENSE, DEVELOPMENT AND COMMERCIALIZATION AGREEMENT",
+   "company": "ARRAYBIOPHARMAINC",
+   "contract_type": "License",
+   "department": "R&D",
+   "owner": "Esther Cohen",
+   "date": "2017-05-31",
+   "date_source": "agreement_date"
+  },
+  "HAL-2018-0006": {
+   "cuad_title": "ArtaraTherapeuticsInc_20200110_8-K_EX-10.5_11943350_EX-10.5_License Agreement",
+   "company": "ARTARATHERAPEUTICSINC",
+   "contract_type": "License",
+   "department": "R&D",
+   "owner": "Camille Laurent",
+   "date": "2018-11-28",
+   "date_source": "agreement_date"
+  },
+  "HAL-2019-0004": {
+   "cuad_title": "AtnInternationalInc_20191108_10-Q_EX-10.1_11878541_EX-10.1_Maintenance Agreement",
+   "company": "ATNINTERNATIONALINC",
+   "contract_type": "Services/Consulting",
+   "department": "Procurement",
+   "owner": "Dana Kowalski",
+   "date": "2019-07-31",
+   "date_source": "agreement_date"
+  },
+  "HAL-2000-0003": {
+   "cuad_title": "AudibleInc_20001113_10-Q_EX-10.32_2599586_EX-10.32_Co-Branding Agreement_ Marketing Agreement_ Investment Distribution Agreement",
+   "company": "AUDIBLEINC",
+   "contract_type": "Distribution",
+   "department": "Sales",
+   "owner": "Felix Brandt",
+   "date": "2000-01-30",
+   "date_source": "agreement_date"
+  },
+  "HAL-2015-0001": {
+   "cuad_title": "AzulSa_20170303_F-1A_EX-10.3_9943903_EX-10.3_Maintenance Agreement1",
+   "company": "AZULSA",
+   "contract_type": "Services/Consulting",
+   "department": "Procurement",
+   "owner": "Nora Haugen",
+   "date": "2015-03-09",
+   "date_source": "agreement_date"
+  },
+  "HAL-2016-0002": {
+   "cuad_title": "AzulSa_20170303_F-1A_EX-10.3_9943903_EX-10.3_Maintenance Agreement2",
+   "company": "AZULSA",
+   "contract_type": "Services/Consulting",
+   "department": "Procurement",
+   "owner": "Marcus Webb",
+   "date": "2016-01-06",
+   "date_source": "agreement_date"
+  },
+  "HAL-2015-0002": {
+   "cuad_title": "BABCOCK_WILCOXENTERPRISES,INC_08_04_2015-EX-10.17-INTELLECTUAL PROPERTY AGREEMENT between THE BABCOCK _ WILCOX COMPANY and BABCOCK _ WILCOX ENTERPRISES, INC.",
+   "company": "BABCOCKWILCOXENTERPRISESINC",
+   "contract_type": "License",
+   "department": "R&D",
+   "owner": "Olga Ivanova",
+   "date": "2015-06-26",
+   "date_source": "agreement_date"
+  },
+  "HAL-2005-0004": {
+   "cuad_title": "BANGIINC_05_25_2005-EX-10-Premium Managed Hosting Agreement",
+   "company": "BANGIINC",
+   "contract_type": "Services/Consulting",
+   "department": "Procurement",
+   "owner": "Sofia Lund",
+   "date": "2005-03-01",
+   "date_source": "effective_date"
+  },
+  "HAL-2006-0002": {
+   "cuad_title": "BANUESTRAFINANCIALCORP_09_08_2006-EX-10.16-AGENCY AGREEMENT",
+   "company": "BANUESTRAFINANCIALCORP",
+   "contract_type": "Marketing/Reseller/Sponsorship",
+   "department": "Sales",
+   "owner": "Rosa Delgado",
+   "date": "2006-01-22",
+   "date_source": "filing_year"
+  },
+  "HAL-2019-0005": {
+   "cuad_title": "BELLICUMPHARMACEUTICALS,INC_05_07_2019-EX-10.1-Supply Agreement",
+   "company": "BELLICUMPHARMACEUTICALSINC",
+   "contract_type": "Supply/Manufacturing",
+   "department": "Procurement",
+   "owner": "Kenji Watanabe",
+   "date": "2019-03-27",
+   "date_source": "agreement_date"
+  },
+  "HAL-2019-0006": {
+   "cuad_title": "BELLRINGBRANDS,INC_02_07_2020-EX-10.18-MASTER SUPPLY AGREEMENT",
+   "company": "BELLRINGBRANDSINC",
+   "contract_type": "Supply/Manufacturing",
+   "department": "Procurement",
+   "owner": "Nora Haugen",
+   "date": "2019-10-31",
+   "date_source": "agreement_date"
+  },
+  "HAL-2019-0007": {
+   "cuad_title": "BERKELEYLIGHTS,INC_06_26_2020-EX-10.12-COLLABORATION AGREEMENT",
+   "company": "BERKELEYLIGHTSINC",
+   "contract_type": "Joint Venture/Collaboration",
+   "department": "R&D",
+   "owner": "Amara Obi",
+   "date": "2019-09-13",
+   "date_source": "agreement_date"
+  },
+  "HAL-1998-0002": {
+   "cuad_title": "BEYONDCOMCORP_08_03_2000-EX-10.2-CO-HOSTING AGREEMENT",
+   "company": "BEYONDCOMCORP",
+   "contract_type": "Services/Consulting",
+   "department": "Procurement",
+   "owner": "Ivan Sokolov",
+   "date": "1998-09-21",
+   "date_source": "agreement_date"
+  },
+  "HAL-2019-0008": {
+   "cuad_title": "BICYCLETHERAPEUTICSPLC_03_10_2020-EX-10.11-SERVICE AGREEMENT",
+   "company": "BICYCLETHERAPEUTICSPLC",
+   "contract_type": "Services/Consulting",
+   "department": "Procurement",
+   "owner": "Fatima Aziz",
+   "date": "2019-09-26",
+   "date_source": "agreement_date"
+  },
+  "HAL-2010-0003": {
+   "cuad_title": "BIOAMBERINC_04_10_2013-EX-10.34-DEVELOPMENT AGREEMENT (1)",
+   "company": "BIOAMBERINC",
+   "contract_type": "Development",
+   "department": "R&D",
+   "owner": "Dmitri Volkov",
+   "date": "2010-04-15",
+   "date_source": "agreement_date"
+  },
+  "HAL-2011-0001": {
+   "cuad_title": "BIOAMBERINC_04_10_2013-EX-10.34-DEVELOPMENT AGREEMENT - First Amendment",
+   "company": "BIOAMBERINC",
+   "contract_type": "Development",
+   "department": "R&D",
+   "owner": "Jonas Berg",
+   "date": "2011-07-05",
+   "date_source": "effective_date"
+  },
+  "HAL-2012-0002": {
+   "cuad_title": "BIOCEPTINC_08_19_2013-EX-10-COLLABORATION AGREEMENT",
+   "company": "BIOCEPTINC",
+   "contract_type": "Joint Venture/Collaboration",
+   "department": "R&D",
+   "owner": "Rhea Kapoor",
+   "date": "2012-11-02",
+   "date_source": "agreement_date"
+  },
+  "HAL-2019-0009": {
+   "cuad_title": "BIOFRONTERAAG_04_29_2019-EX-4.17-SUPPLY AGREEMENT",
+   "company": "BIOFRONTERAAG",
+   "contract_type": "Supply/Manufacturing",
+   "department": "Procurement",
+   "owner": "Fatima Aziz",
+   "date": "2019-10-07",
+   "date_source": "filing_year"
+  },
+  "HAL-1999-0005": {
+   "cuad_title": "BIOPURECORP_06_30_1999-EX-10.13-AGENCY AGREEMENT",
+   "company": "BIOPURECORP",
+   "contract_type": "Marketing/Reseller/Sponsorship",
+   "department": "Sales",
+   "owner": "Quentin Bell",
+   "date": "1999-03-29",
+   "date_source": "agreement_date"
+  },
+  "HAL-2013-0001": {
+   "cuad_title": "BLACKBOXSTOCKSINC_08_05_2014-EX-10.1-DISTRIBUTOR AGREEMENT",
+   "company": "BLACKBOXSTOCKSINC",
+   "contract_type": "Distribution",
+   "department": "Sales",
+   "owner": "Tara Whitcomb",
+   "date": "2013-08-01",
+   "date_source": "agreement_date"
+  },
+  "HAL-2020-0007": {
+   "cuad_title": "BLACKROCKMUNIHOLDINGSINVESTMENTQUALITYFUND_04_07_2020-EX-99.01-JOINT FILING AGREEMENT",
+   "company": "BLACKROCKMUNIHOLDINGSINVESTMENTQUALITYFUND",
+   "contract_type": "Other",
+   "department": "Legal",
+   "owner": "Abigail Stone",
+   "date": "2020-04-07",
+   "date_source": "agreement_date"
+  },
+  "HAL-2011-0002": {
+   "cuad_title": "BLACKSTONEGSOLONG-SHORTCREDITINCOMEFUND_05_11_2020-EX-99.(K)(1)-SERVICE AGREEMENT",
+   "company": "BLACKSTONEGSOLONGSHORTCREDITINCOMEFUND",
+   "contract_type": "Services/Consulting",
+   "department": "Procurement",
+   "owner": "Lena Fischer",
+   "date": "2011-01-26",
+   "date_source": "agreement_date"
+  },
+  "HAL-2002-0001": {
+   "cuad_title": "BLUEFLYINC_03_27_2002-EX-10.27-e-business Hosting Agreement",
+   "company": "BLUEFLYINC",
+   "contract_type": "Services/Consulting",
+   "department": "Legal",
+   "owner": "Tessa Morgan",
+   "date": "2002-05-08",
+   "date_source": "filing_year"
+  },
+  "HAL-2014-0003": {
+   "cuad_title": "BLUEHILLSBANCORP,INC_05_20_2014-EX-1.1-AGENCY AGREEMENT",
+   "company": "BLUEHILLSBANCORPINC",
+   "contract_type": "Marketing/Reseller/Sponsorship",
+   "department": "Sales",
+   "owner": "Chloe Nakamura",
+   "date": "2014-05-14",
+   "date_source": "agreement_date"
+  },
+  "HAL-2016-0003": {
+   "cuad_title": "BLUEROCKRESIDENTIALGROWTHREIT,INC_06_01_2016-EX-1.1-AGENCY AGREEMENT",
+   "company": "BLUEROCKRESIDENTIALGROWTHREITINC",
+   "contract_type": "Marketing/Reseller/Sponsorship",
+   "department": "Sales",
+   "owner": "Chloe Nakamura",
+   "date": "2016-05-25",
+   "date_source": "agreement_date"
+  },
+  "HAL-1999-0006": {
+   "cuad_title": "BNCMORTGAGEINC_05_17_1999-EX-10.4-LICENSING AND WEB SITE HOSTING AGREEMENT",
+   "company": "BNCMORTGAGEINC",
+   "contract_type": "License",
+   "department": "R&D",
+   "owner": "Stefan Weiss",
+   "date": "1999-02-26",
+   "date_source": "agreement_date"
+  },
+  "HAL-2006-0003": {
+   "cuad_title": "BNLFINANCIALCORP_03_30_2007-EX-10.8-OUTSOURCING AGREEMENT",
+   "company": "BNLFINANCIALCORP",
+   "contract_type": "Outsourcing",
+   "department": "Procurement",
+   "owner": "Emil Hartmann",
+   "date": "2006-05-01",
+   "date_source": "agreement_date"
+  },
+  "HAL-2003-0002": {
+   "cuad_title": "BOLIVARMININGCORP_05_23_2003-EX-2.1-VISP WEB SITE BUILDING AND HOSTING AGREEMENT",
+   "company": "BOLIVARMININGCORP",
+   "contract_type": "Services/Consulting",
+   "department": "Procurement",
+   "owner": "Sofia Lund",
+   "date": "2003-05-12",
+   "date_source": "agreement_date"
+  },
+  "HAL-2018-0007": {
+   "cuad_title": "BONTONSTORESINC_04_20_2018-EX-99.3-AGENCY AGREEMENT",
+   "company": "BONTONSTORESINC",
+   "contract_type": "Marketing/Reseller/Sponsorship",
+   "department": "Sales",
+   "owner": "Quentin Bell",
+   "date": "2018-04-18",
+   "date_source": "agreement_date"
+  },
+  "HAL-2020-0008": {
+   "cuad_title": "BORROWMONEYCOM,INC_06_11_2020-EX-10.1-JOINT VENTURE AGREEMENT",
+   "company": "BORROWMONEYCOMINC",
+   "contract_type": "Joint Venture/Collaboration",
+   "department": "R&D",
+   "owner": "Nikhil Rao",
+   "date": "2020-03-20",
+   "date_source": "agreement_date"
+  },
+  "HAL-1998-0003": {
+   "cuad_title": "BUFFALOWILDWINGSINC_06_05_1998-EX-10.3-FRANCHISE AGREEMENT",
+   "company": "BUFFALOWILDWINGSINC",
+   "contract_type": "Franchise",
+   "department": "Sales",
+   "owner": "Grace Lindholm",
+   "date": "1998-04-18",
+   "date_source": "filing_year"
+  },
+  "HAL-2019-0010": {
+   "cuad_title": "BellringBrandsInc_20190920_S-1_EX-10.12_11817081_EX-10.12_Manufacturing Agreement1",
+   "company": "BELLRINGBRANDSINC",
+   "contract_type": "Supply/Manufacturing",
+   "department": "Procurement",
+   "owner": "Lena Fischer",
+   "date": "2019-12-10",
+   "date_source": "filing_year"
+  },
+  "HAL-2018-0008": {
+   "cuad_title": "BellringBrandsInc_20190920_S-1_EX-10.12_11817081_EX-10.12_Manufacturing Agreement2",
+   "company": "BELLRINGBRANDSINC",
+   "contract_type": "Supply/Manufacturing",
+   "department": "Procurement",
+   "owner": "Rafael Duarte",
+   "date": "2018-06-11",
+   "date_source": "agreement_date"
+  },
+  "HAL-2018-0009": {
+   "cuad_title": "BellringBrandsInc_20190920_S-1_EX-10.12_11817081_EX-10.12_Manufacturing Agreement3",
+   "company": "BELLRINGBRANDSINC",
+   "contract_type": "Supply/Manufacturing",
+   "department": "Procurement",
+   "owner": "Hannah Brooks",
+   "date": "2018-10-01",
+   "date_source": "agreement_date"
+  },
+  "HAL-2019-0011": {
+   "cuad_title": "BellringBrandsInc_20190920_S-1_EX-10.12_11817081_EX-10.12_Manufacturing Agreement4",
+   "company": "BELLRINGBRANDSINC",
+   "contract_type": "Supply/Manufacturing",
+   "department": "Procurement",
+   "owner": "Kenji Watanabe",
+   "date": "2019-07-03",
+   "date_source": "agreement_date"
+  },
+  "HAL-2012-0003": {
+   "cuad_title": "BerkshireHillsBancorpInc_20120809_10-Q_EX-10.16_7708169_EX-10.16_Endorsement Agreement",
+   "company": "BERKSHIREHILLSBANCORPINC",
+   "contract_type": "Marketing/Reseller/Sponsorship",
+   "department": "Sales",
+   "owner": "Sven Eklund",
+   "date": "2012-01-19",
+   "date_source": "filing_year"
+  },
+  "HAL-2012-0004": {
+   "cuad_title": "BizzingoInc_20120322_8-K_EX-10.17_7504499_EX-10.17_Endorsement Agreement",
+   "company": "BIZZINGOINC",
+   "contract_type": "Marketing/Reseller/Sponsorship",
+   "department": "Sales",
+   "owner": "Chloe Nakamura",
+   "date": "2012-03-14",
+   "date_source": "agreement_date"
+  },
+  "HAL-2012-0005": {
+   "cuad_title": "BloomEnergyCorp_20180321_DRSA (on S-1)_EX-10_11240356_EX-10_Maintenance Agreement",
+   "company": "BLOOMENERGYCORP",
+   "contract_type": "Services/Consulting",
+   "department": "Procurement",
+   "owner": "Bianca Rossi",
+   "date": "2012-04-13",
+   "date_source": "agreement_date"
+  },
+  "HAL-2017-0004": {
+   "cuad_title": "BravatekSolutionsInc_20170418_8-K_EX-10.1_10205739_EX-10.1_Reseller Agreement",
+   "company": "BRAVATEKSOLUTIONSINC",
+   "contract_type": "Marketing/Reseller/Sponsorship",
+   "department": "Sales",
+   "owner": "Brian Castillo",
+   "date": "2017-04-07",
+   "date_source": "agreement_date"
+  },
+  "HAL-2007-0001": {
+   "cuad_title": "CANOPETROLEUM,INC_12_13_2007-EX-10.1-Sponsorship Agreement",
+   "company": "CANOPETROLEUMINC",
+   "contract_type": "Marketing/Reseller/Sponsorship",
+   "department": "Sales",
+   "owner": "Chloe Nakamura",
+   "date": "2007-12-05",
+   "date_source": "agreement_date"
+  },
+  "HAL-2014-0004": {
+   "cuad_title": "CARDAX,INC_08_19_2014-EX-10.1-COLLABORATION AGREEMENT",
+   "company": "CARDAXINC",
+   "contract_type": "Joint Venture/Collaboration",
+   "department": "R&D",
+   "owner": "Ines Duval",
+   "date": "2014-08-18",
+   "date_source": "agreement_date"
+  },
+  "HAL-2014-0005": {
+   "cuad_title": "CCAINDUSTRIESINC_04_14_2014-EX-10.1-OUTSOURCING AGREEMENT",
+   "company": "CCAINDUSTRIESINC",
+   "contract_type": "Outsourcing",
+   "department": "Procurement",
+   "owner": "Gustav Nilsson",
+   "date": "2014-01-20",
+   "date_source": "agreement_date"
+  },
+  "HAL-1999-0007": {
+   "cuad_title": "CENTRACKINTERNATIONALINC_10_29_1999-EX-10.3-WEB SITE HOSTING AGREEMENT",
+   "company": "CENTRACKINTERNATIONALINC",
+   "contract_type": "Services/Consulting",
+   "department": "Procurement",
+   "owner": "Tomas Vlach",
+   "date": "1999-04-06",
+   "date_source": "agreement_date"
+  },
+  "HAL-2007-0002": {
+   "cuad_title": "CERES,INC_01_25_2012-EX-10.20-Collaboration Agreement",
+   "company": "CERESINC",
+   "contract_type": "Joint Venture/Collaboration",
+   "department": "R&D",
+   "owner": "Hiroshi Mori",
+   "date": "2007-04-01",
+   "date_source": "agreement_date"
+  },
+  "HAL-1999-0008": {
+   "cuad_title": "CHANGEPOINTCORP_03_08_2000-EX-10.6-LICENSE AND HOSTING AGREEMENT",
+   "company": "CHANGEPOINTCORP",
+   "contract_type": "License",
+   "department": "R&D",
+   "owner": "Nikhil Rao",
+   "date": "1999-12-13",
+   "date_source": "agreement_date"
+  },
+  "HAL-2000-0004": {
+   "cuad_title": "CHAPARRALRESOURCESINC_03_30_2000-EX-10.66-TRANSPORTATION CONTRACT",
+   "company": "CHAPARRALRESOURCESINC",
+   "contract_type": "Services/Consulting",
+   "department": "Procurement",
+   "owner": "Dana Kowalski",
+   "date": "2000-01-03",
+   "date_source": "agreement_date"
+  },
+  "HAL-2013-0002": {
+   "cuad_title": "CHEETAHMOBILEINC_04_22_2014-EX-10.43-Cooperation Agreement",
+   "company": "CHEETAHMOBILEINC",
+   "contract_type": "Joint Venture/Collaboration",
+   "department": "R&D",
+   "owner": "Lucas Ferreira",
+   "date": "2013-05-01",
+   "date_source": "effective_date"
+  },
+  "HAL-2013-0003": {
+   "cuad_title": "CHERRYHILLMORTGAGEINVESTMENTCORP_09_26_2013-EX-10.1-Strategic Alliance Agreement",
+   "company": "CHERRYHILLMORTGAGEINVESTMENTCORP",
+   "contract_type": "Joint Venture/Collaboration",
+   "department": "R&D",
+   "owner": "Benedikt Roth",
+   "date": "2013-07-14",
+   "date_source": "filing_year"
+  },
+  "HAL-2013-0004": {
+   "cuad_title": "CHINARECYCLINGENERGYCORP_11_14_2013-EX-10.6-Cooperation Agreement",
+   "company": "CHINARECYCLINGENERGYCORP",
+   "contract_type": "Joint Venture/Collaboration",
+   "department": "R&D",
+   "owner": "Dmitri Volkov",
+   "date": "2013-11-21",
+   "date_source": "filing_year"
+  },
+  "HAL-2015-0003": {
+   "cuad_title": "CHIPMOSTECHNOLOGIESBERMUDALTD_04_18_2016-EX-4.72-Strategic Alliance Agreement",
+   "company": "CHIPMOSTECHNOLOGIESBERMUDALTD",
+   "contract_type": "Joint Venture/Collaboration",
+   "department": "Legal",
+   "owner": "Karin Sommer",
+   "date": "2015-12-11",
+   "date_source": "agreement_date"
+  },
+  "HAL-2017-0005": {
+   "cuad_title": "COOLTECHNOLOGIES,INC_10_25_2017-EX-10.71-Strategic Alliance Agreement",
+   "company": "COOLTECHNOLOGIESINC",
+   "contract_type": "Joint Venture/Collaboration",
+   "department": "R&D",
+   "owner": "Dmitri Volkov",
+   "date": "2017-05-26",
+   "date_source": "agreement_date"
+  },
+  "HAL-2020-0009": {
+   "cuad_title": "CORALGOLDRESOURCES,LTD_05_28_2020-EX-4.1-CONSULTING AGREEMENT",
+   "company": "CORALGOLDRESOURCESLTD",
+   "contract_type": "Services/Consulting",
+   "department": "Procurement",
+   "owner": "Gustav Nilsson",
+   "date": "2020-02-01",
+   "date_source": "agreement_date"
+  },
+  "HAL-1999-0009": {
+   "cuad_title": "CORIOINC_07_20_2000-EX-10.5-LICENSE AND HOSTING AGREEMENT",
+   "company": "CORIOINC",
+   "contract_type": "License",
+   "department": "R&D",
+   "owner": "Esther Cohen",
+   "date": "1999-10-29",
+   "date_source": "agreement_date"
+  },
+  "HAL-2010-0004": {
+   "cuad_title": "CURAEGISTECHNOLOGIES,INC_05_26_2010-EX-1-CORPORATE SPONSORSHIP AGREEMENT",
+   "company": "CURAEGISTECHNOLOGIESINC",
+   "contract_type": "Marketing/Reseller/Sponsorship",
+   "department": "Sales",
+   "owner": "Isla Fraser",
+   "date": "2010-05-18",
+   "date_source": "agreement_date"
+  },
+  "HAL-2020-0010": {
+   "cuad_title": "CUROGROUPHOLDINGSCORP_05_04_2020-EX-10.3-SERVICING AGREEMENT",
+   "company": "CUROGROUPHOLDINGSCORP",
+   "contract_type": "Services/Consulting",
+   "department": "Procurement",
+   "owner": "Carlos Mendes",
+   "date": "2020-04-08",
+   "date_source": "agreement_date"
+  },
+  "HAL-1998-0004": {
+   "cuad_title": "CYBERIANOUTPOSTINC_07_09_1998-EX-10.13-PROMOTION AGREEMENT",
+   "company": "CYBERIANOUTPOSTINC",
+   "contract_type": "Marketing/Reseller/Sponsorship",
+   "department": "Sales",
+   "owner": "Rosa Delgado",
+   "date": "1998-01-26",
+   "date_source": "agreement_date"
+  },
+  "HAL-2018-0010": {
+   "cuad_title": "CardlyticsInc_20180112_S-1_EX-10.16_11002987_EX-10.16_Maintenance Agreement1",
+   "company": "CARDLYTICSINC",
+   "contract_type": "Services/Consulting",
+   "department": "Procurement",
+   "owner": "Sofia Lund",
+   "date": "2018-02-02",
+   "date_source": "filing_year"
+  },
+  "HAL-2018-0011": {
+   "cuad_title": "CardlyticsInc_20180112_S-1_EX-10.16_11002987_EX-10.16_Maintenance Agreement2",
+   "company": "CARDLYTICSINC",
+   "contract_type": "Services/Consulting",
+   "department": "Procurement",
+   "owner": "Hannah Brooks",
+   "date": "2018-01-03",
+   "date_source": "filing_year"
+  },
+  "HAL-2011-0003": {
+   "cuad_title": "CardlyticsInc_20180112_S-1_EX-10.16_11002987_EX-10.16_Maintenance Agreement3",
+   "company": "CARDLYTICSINC",
+   "contract_type": "Services/Consulting",
+   "department": "Procurement",
+   "owner": "Paula Greco",
+   "date": "2011-03-03",
+   "date_source": "effective_date"
+  },
+  "HAL-2018-0012": {
+   "cuad_title": "CardlyticsInc_20180112_S-1_EX-10.16_11002987_EX-10.16_Maintenance Agreement4",
+   "company": "CARDLYTICSINC",
+   "contract_type": "Services/Consulting",
+   "department": "Procurement",
+   "owner": "Bianca Rossi",
+   "date": "2018-08-07",
+   "date_source": "filing_year"
+  },
+  "HAL-2018-0013": {
+   "cuad_title": "CcRealEstateIncomeFundadv_20181205_POS 8C_EX-99.(H)(3)_11447739_EX-99.(H)(3)_Marketing Agreement",
+   "company": "CCREALESTATEINCOMEFUNDADV",
+   "contract_type": "Marketing/Reseller/Sponsorship",
+   "department": "Sales",
+   "owner": "Alice Marlow",
+   "date": "2018-08-24",
+   "date_source": "agreement_date"
+  },
+  "HAL-2019-0012": {
+   "cuad_title": "CerenceInc_20191002_8-K_EX-10.4_11827494_EX-10.4_Intellectual Property Agreement",
+   "company": "CERENCEINC",
+   "contract_type": "License",
+   "department": "R&D",
+   "owner": "Ines Duval",
+   "date": "2019-09-30",
+   "date_source": "agreement_date"
+  },
+  "HAL-2018-0014": {
+   "cuad_title": "Cerus Corporation - FIRST AMEND TO SUPPLY AND MANUFACTURING AGREEMENT",
+   "company": "CERUSCORPORATION",
+   "contract_type": "Supply/Manufacturing",
+   "department": "Procurement",
+   "owner": "Omar Farouk",
+   "date": "2018-06-22",
+   "date_source": "agreement_date"
+  },
+  "HAL-2009-0002": {
+   "cuad_title": "ChinaRealEstateInformationCorp_20090929_F-1_EX-10.32_4771615_EX-10.32_Content License Agreement",
+   "company": "CHINAREALESTATEINFORMATIONCORP",
+   "contract_type": "License",
+   "department": "R&D",
+   "owner": "Stefan Weiss",
+   "date": "2009-05-14",
+   "date_source": "filing_year"
+  },
+  "HAL-2020-0011": {
+   "cuad_title": "ClickstreamCorp_20200330_1-A_EX1A-6 MAT CTRCT_12089935_EX1A-6 MAT CTRCT_Development Agreement",
+   "company": "CLICKSTREAMCORP",
+   "contract_type": "Development",
+   "department": "R&D",
+   "owner": "Pablo Navarro",
+   "date": "2020-03-20",
+   "date_source": "agreement_date"
+  },
+  "HAL-2020-0012": {
+   "cuad_title": "CnsPharmaceuticalsInc_20200326_8-K_EX-10.1_12079626_EX-10.1_Development Agreement",
+   "company": "CNSPHARMACEUTICALSINC",
+   "contract_type": "Development",
+   "department": "R&D",
+   "owner": "Jonas Berg",
+   "date": "2020-03-20",
+   "date_source": "agreement_date"
+  },
+  "HAL-2019-0013": {
+   "cuad_title": "CoherusBiosciencesInc_20200227_10-K_EX-10.29_12021376_EX-10.29_Development Agreement",
+   "company": "COHERUSBIOSCIENCESINC",
+   "contract_type": "Development",
+   "department": "R&D",
+   "owner": "Benedikt Roth",
+   "date": "2019-11-02",
+   "date_source": "agreement_date"
+  },
+  "HAL-2016-0004": {
+   "cuad_title": "Columbia Laboratories, (Bermuda) Ltd. - AMEND NO. 2 TO MANUFACTURING AND SUPPLY AGREEMENT",
+   "company": "COLUMBIALABORATORIESBERMUDALTD",
+   "contract_type": "Supply/Manufacturing",
+   "department": "Legal",
+   "owner": "Karin Sommer",
+   "date": "2016-12-18",
+   "date_source": "simulated"
+  },
+  "HAL-2019-0014": {
+   "cuad_title": "ConformisInc_20191101_10-Q_EX-10.6_11861402_EX-10.6_Development Agreement",
+   "company": "CONFORMISINC",
+   "contract_type": "Development",
+   "department": "Legal",
+   "owner": "Tessa Morgan",
+   "date": "2019-09-30",
+   "date_source": "agreement_date"
+  },
+  "HAL-2007-0003": {
+   "cuad_title": "CreditcardscomInc_20070810_S-1_EX-10.33_362297_EX-10.33_Affiliate Agreement",
+   "company": "CREDITCARDSCOMINC",
+   "contract_type": "Marketing/Reseller/Sponsorship",
+   "department": "Sales",
+   "owner": "Quentin Bell",
+   "date": "2007-04-06",
+   "date_source": "agreement_date"
+  },
+  "HAL-2014-0006": {
+   "cuad_title": "CybergyHoldingsInc_20140520_10-Q_EX-10.27_8605784_EX-10.27_Affiliate Agreement",
+   "company": "CYBERGYHOLDINGSINC",
+   "contract_type": "Marketing/Reseller/Sponsorship",
+   "department": "Sales",
+   "owner": "Quentin Bell",
+   "date": "2014-05-08",
+   "date_source": "agreement_date"
+  },
+  "HAL-2019-0015": {
+   "cuad_title": "CytodynInc_20200109_10-Q_EX-10.5_11941634_EX-10.5_License Agreement",
+   "company": "CYTODYNINC",
+   "contract_type": "License",
+   "department": "Legal",
+   "owner": "Francis Doyle",
+   "date": "2019-12-17",
+   "date_source": "agreement_date"
+  },
+  "HAL-2011-0004": {
+   "cuad_title": "DIVERSINETCORP_03_01_2012-EX-4-RESELLER AGREEMENT",
+   "company": "DIVERSINETCORP",
+   "contract_type": "Marketing/Reseller/Sponsorship",
+   "department": "Legal",
+   "owner": "Clara Hoffmann",
+   "date": "2011-01-11",
+   "date_source": "agreement_date"
+  },
+  "HAL-2005-0005": {
+   "cuad_title": "DOMINIADVISORTRUST_02_18_2005-EX-99.(H)(2)-SPONSORSHIP AGREEMENT",
+   "company": "DOMINIADVISORTRUST",
+   "contract_type": "Marketing/Reseller/Sponsorship",
+   "department": "Sales",
+   "owner": "Hector Salinas",
+   "date": "2005-02-04",
+   "date_source": "agreement_date"
+  },
+  "HAL-1998-0005": {
+   "cuad_title": "DRAGONSYSTEMSINC_01_08_1999-EX-10.17-OUTSOURCING AGREEMENT",
+   "company": "DRAGONSYSTEMSINC",
+   "contract_type": "Outsourcing",
+   "department": "Procurement",
+   "owner": "Tomas Vlach",
+   "date": "1998-01-19",
+   "date_source": "agreement_date"
+  },
+  "HAL-2019-0016": {
+   "cuad_title": "DRIVENDELIVERIES,INC_05_22_2020-EX-10.4-CONSULTING AGREEMENT",
+   "company": "DRIVENDELIVERIESINC",
+   "contract_type": "Services/Consulting",
+   "department": "Procurement",
+   "owner": "Ursula Keller",
+   "date": "2019-05-01",
+   "date_source": "agreement_date"
+  },
+  "HAL-1999-0010": {
+   "cuad_title": "DRKOOPCOMINC_04_21_1999-EX-10.28-SPONSORSHIP AGREEMENT",
+   "company": "DRKOOPCOMINC",
+   "contract_type": "Marketing/Reseller/Sponsorship",
+   "department": "Legal",
+   "owner": "Clara Hoffmann",
+   "date": "1999-03-11",
+   "date_source": "agreement_date"
+  },
+  "HAL-2009-0003": {
+   "cuad_title": "DUOSTECHNOLOGIESGROUP,INC_04_21_2009-EX-10.1-STRATEGIC ALLIANCE AGREEMENT",
+   "company": "DUOSTECHNOLOGIESGROUPINC",
+   "contract_type": "Joint Venture/Collaboration",
+   "department": "R&D",
+   "owner": "Thea Madsen",
+   "date": "2009-04-15",
+   "date_source": "agreement_date"
+  },
+  "HAL-1995-0002": {
+   "cuad_title": "DYNAMEXINC_06_06_1996-EX-10.4-TRANSPORTATION SERVICES AGREEMENT",
+   "company": "DYNAMEXINC",
+   "contract_type": "Services/Consulting",
+   "department": "Procurement",
+   "owner": "Kenji Watanabe",
+   "date": "1995-11-20",
+   "date_source": "agreement_date"
+  },
+  "HAL-1999-0011": {
+   "cuad_title": "DYNTEKINC_07_30_1999-EX-10-ONLINE HOSTING AGREEMENT",
+   "company": "DYNTEKINC",
+   "contract_type": "Services/Consulting",
+   "department": "Procurement",
+   "owner": "Gustav Nilsson",
+   "date": "1999-06-01",
+   "date_source": "agreement_date"
+  },
+  "HAL-2006-0004": {
+   "cuad_title": "DataCallTechnologies_20060918_SB-2A_EX-10.9_944510_EX-10.9_Content License Agreement",
+   "company": "DATACALLTECHNOLOGIES",
+   "contract_type": "License",
+   "department": "R&D",
+   "owner": "Ines Duval",
+   "date": "2006-11-23",
+   "date_source": "filing_year"
+  },
+  "HAL-1999-0012": {
+   "cuad_title": "DeltathreeInc_19991102_S-1A_EX-10.19_6227850_EX-10.19_Co-Branding Agreement_ Service Agreement",
+   "company": "DELTATHREEINC",
+   "contract_type": "Marketing/Reseller/Sponsorship",
+   "department": "Sales",
+   "owner": "Jamal Whitfield",
+   "date": "1999-10-01",
+   "date_source": "agreement_date"
+  },
+  "HAL-2011-0005": {
+   "cuad_title": "DigitalCinemaDestinationsCorp_20111220_S-1_EX-10.10_7346719_EX-10.10_Affiliate Agreement",
+   "company": "DIGITALCINEMADESTINATIONSCORP",
+   "contract_type": "Marketing/Reseller/Sponsorship",
+   "department": "Sales",
+   "owner": "Chloe Nakamura",
+   "date": "2011-03-14",
+   "date_source": "agreement_date"
+  },
+  "HAL-2018-0015": {
+   "cuad_title": "DovaPharmaceuticalsInc_20181108_10-Q_EX-10.2_11414857_EX-10.2_Promotion Agreement",
+   "company": "DOVAPHARMACEUTICALSINC",
+   "contract_type": "Marketing/Reseller/Sponsorship",
+   "department": "Legal",
+   "owner": "Umberto Conti",
+   "date": "2018-09-26",
+   "date_source": "agreement_date"
+  },
+  "HAL-2007-0004": {
+   "cuad_title": "ELANDIAINTERNATIONALINC_04_25_2007-EX-10.21-Outsourcing Agreement",
+   "company": "ELANDIAINTERNATIONALINC",
+   "contract_type": "Outsourcing",
+   "department": "Legal",
+   "owner": "Gabriela Ortiz",
+   "date": "2007-10-04",
+   "date_source": "filing_year"
+  },
+  "HAL-2014-0007": {
+   "cuad_title": "ELECTRAMECCANICA VEHICLES CORP. - Manufacturing Agreement",
+   "company": "ELECTRAMECCANICAVEHICLESCORP",
+   "contract_type": "Supply/Manufacturing",
+   "department": "Procurement",
+   "owner": "Carlos Mendes",
+   "date": "2014-05-05",
+   "date_source": "simulated"
+  },
+  "HAL-2020-0013": {
+   "cuad_title": "ELFBEAUTY,INC_07_02_2020-EX-10.1-COOPERATION AGREEMENT",
+   "company": "ELFBEAUTYINC",
+   "contract_type": "Joint Venture/Collaboration",
+   "department": "R&D",
+   "owner": "Lucas Ferreira",
+   "date": "2020-07-01",
+   "date_source": "agreement_date"
+  },
+  "HAL-2019-0017": {
+   "cuad_title": "EMERALDHEALTHTHERAPEUTICSINC_06_10_2020-EX-4.5-CONSULTING AGREEMENT - DR. GAETANO MORELLO N.D. INC.",
+   "company": "EMERALDHEALTHTHERAPEUTICSINC",
+   "contract_type": "Services/Consulting",
+   "department": "Procurement",
+   "owner": "Omar Farouk",
+   "date": "2019-01-10",
+   "date_source": "agreement_date"
+  },
+  "HAL-2016-0005": {
+   "cuad_title": "ENERGOUSCORP_03_16_2017-EX-10.24-STRATEGIC ALLIANCE AGREEMENT",
+   "company": "ENERGOUSCORP",
+   "contract_type": "Joint Venture/Collaboration",
+   "department": "R&D",
+   "owner": "Jonas Berg",
+   "date": "2016-11-06",
+   "date_source": "agreement_date"
+  },
+  "HAL-2015-0004": {
+   "cuad_title": "ENERGYXXILTD_05_08_2015-EX-10.13-Transportation AGREEMENT",
+   "company": "ENERGYXXILTD",
+   "contract_type": "Services/Consulting",
+   "department": "Procurement",
+   "owner": "Rafael Duarte",
+   "date": "2015-03-11",
+   "date_source": "agreement_date"
+  },
+  "HAL-1998-0006": {
+   "cuad_title": "ENTERPRISEPRODUCTSPARTNERSLP_07_08_1998-EX-10.3-TRANSPORTATION CONTRACT",
+   "company": "ENTERPRISEPRODUCTSPARTNERSLP",
+   "contract_type": "Services/Consulting",
+   "department": "Legal",
+   "owner": "Samuel Adler",
+   "date": "1998-06-01",
+   "date_source": "agreement_date"
+  },
+  "HAL-2005-0006": {
+   "cuad_title": "ENTERTAINMENTGAMINGASIAINC_02_15_2005-EX-10.5-DISTRIBUTOR AGREEMENT",
+   "company": "ENTERTAINMENTGAMINGASIAINC",
+   "contract_type": "Distribution",
+   "department": "Sales",
+   "owner": "Daniel Okafor",
+   "date": "2005-01-21",
+   "date_source": "agreement_date"
+  },
+  "HAL-1998-0007": {
+   "cuad_title": "ENTRUSTINC_07_24_1998-EX-10.5-STRATEGIC ALLIANCE AGREEMENT",
+   "company": "ENTRUSTINC",
+   "contract_type": "Joint Venture/Collaboration",
+   "department": "R&D",
+   "owner": "Dmitri Volkov",
+   "date": "1998-03-09",
+   "date_source": "filing_year"
+  },
+  "HAL-2004-0002": {
+   "cuad_title": "ETELOS,INC_03_09_2004-EX-10.8-DISTRIBUTOR AGREEMENT",
+   "company": "ETELOSINC",
+   "contract_type": "Distribution",
+   "department": "Sales",
+   "owner": "Jamal Whitfield",
+   "date": "2004-12-18",
+   "date_source": "filing_year"
+  },
+  "HAL-1997-0001": {
+   "cuad_title": "EUROPEANMICROHOLDINGSINC_03_06_1998-EX-10.6-DISTRIBUTOR AGREEMENT",
+   "company": "EUROPEANMICROHOLDINGSINC",
+   "contract_type": "Distribution",
+   "department": "Sales",
+   "owner": "Katya Novak",
+   "date": "1997-11-05",
+   "date_source": "agreement_date"
+  },
+  "HAL-2001-0001": {
+   "cuad_title": "EbixInc_20010515_10-Q_EX-10.3_4049767_EX-10.3_Co-Branding Agreement",
+   "company": "EBIXINC",
+   "contract_type": "Marketing/Reseller/Sponsorship",
+   "department": "Sales",
+   "owner": "Isla Fraser",
+   "date": "2001-01-19",
+   "date_source": "agreement_date"
+  },
+  "HAL-2017-0006": {
+   "cuad_title": "EcoScienceSolutionsInc_20171117_8-K_EX-10.1_10956472_EX-10.1_Endorsement Agreement",
+   "company": "ECOSCIENCESOLUTIONSINC",
+   "contract_type": "Marketing/Reseller/Sponsorship",
+   "department": "Sales",
+   "owner": "Isla Fraser",
+   "date": "2017-11-14",
+   "date_source": "agreement_date"
+  },
+  "HAL-2018-0016": {
+   "cuad_title": "EcoScienceSolutionsInc_20180406_8-K_EX-10.1_11135398_EX-10.1_Sponsorship Agreement",
+   "company": "ECOSCIENCESOLUTIONSINC",
+   "contract_type": "Marketing/Reseller/Sponsorship",
+   "department": "Sales",
+   "owner": "Brian Castillo",
+   "date": "2018-04-01",
+   "date_source": "agreement_date"
+  },
+  "HAL-2000-0005": {
+   "cuad_title": "EdietsComInc_20001030_10QSB_EX-10.4_2606646_EX-10.4_Co-Branding Agreement",
+   "company": "EDIETSCOMINC",
+   "contract_type": "Marketing/Reseller/Sponsorship",
+   "department": "Legal",
+   "owner": "Nils Andersen",
+   "date": "2000-05-22",
+   "date_source": "agreement_date"
+  },
+  "HAL-2018-0017": {
+   "cuad_title": "EhaveInc_20190515_20-F_EX-4.44_11678816_EX-4.44_License Agreement_ Reseller Agreement",
+   "company": "EHAVEINC",
+   "contract_type": "Marketing/Reseller/Sponsorship",
+   "department": "Sales",
+   "owner": "Brian Castillo",
+   "date": "2018-10-30",
+   "date_source": "agreement_date"
+  },
+  "HAL-2020-0014": {
+   "cuad_title": "ElPolloLocoHoldingsInc_20200306_10-K_EX-10.16_12041700_EX-10.16_Development Agreement",
+   "company": "ELPOLLOLOCOHOLDINGSINC",
+   "contract_type": "Development",
+   "department": "R&D",
+   "owner": "Ines Duval",
+   "date": "2020-01-11",
+   "date_source": "filing_year"
+  },
+  "HAL-1999-0013": {
+   "cuad_title": "EmbarkComInc_19991008_S-1A_EX-10.10_6487661_EX-10.10_Co-Branding Agreement",
+   "company": "EMBARKCOMINC",
+   "contract_type": "Marketing/Reseller/Sponsorship",
+   "department": "Sales",
+   "owner": "Oscar Lindqvist",
+   "date": "1999-06-08",
+   "date_source": "agreement_date"
+  },
+  "HAL-2016-0006": {
+   "cuad_title": "EmeraldHealthBioceuticalsInc_20200218_1-A_EX1A-6 MAT CTRCT_11987205_EX1A-6 MAT CTRCT_Development Agreement",
+   "company": "EMERALDHEALTHBIOCEUTICALSINC",
+   "contract_type": "Development",
+   "department": "R&D",
+   "owner": "Nikhil Rao",
+   "date": "2016-09-01",
+   "date_source": "agreement_date"
+  },
+  "HAL-2019-0018": {
+   "cuad_title": "EmmisCommunicationsCorp_20191125_8-K_EX-10.6_11906433_EX-10.6_Marketing Agreement",
+   "company": "EMMISCOMMUNICATIONSCORP",
+   "contract_type": "Marketing/Reseller/Sponsorship",
+   "department": "Sales",
+   "owner": "Daniel Okafor",
+   "date": "2019-11-25",
+   "date_source": "agreement_date"
+  },
+  "HAL-2019-0019": {
+   "cuad_title": "EtonPharmaceuticalsInc_20191114_10-Q_EX-10.1_11893941_EX-10.1_Development Agreement",
+   "company": "ETONPHARMACEUTICALSINC",
+   "contract_type": "Development",
+   "department": "Legal",
+   "owner": "Eva Lindgren",
+   "date": "2019-06-12",
+   "date_source": "agreement_date"
+  },
+  "HAL-2006-0005": {
+   "cuad_title": "EuromediaHoldingsCorp_20070215_10SB12G_EX-10.B(01)_525118_EX-10.B(01)_Content License Agreement",
+   "company": "EUROMEDIAHOLDINGSCORP",
+   "contract_type": "License",
+   "department": "R&D",
+   "owner": "Lucas Ferreira",
+   "date": "2006-07-11",
+   "date_source": "agreement_date"
+  },
+  "HAL-2018-0018": {
+   "cuad_title": "ExactSciencesCorp_20180822_8-K_EX-10.1_11331629_EX-10.1_Promotion Agreement",
+   "company": "EXACTSCIENCESCORP",
+   "contract_type": "Marketing/Reseller/Sponsorship",
+   "department": "Sales",
+   "owner": "Elena Petrova",
+   "date": "2018-08-21",
+   "date_source": "agreement_date"
+  },
+  "HAL-2004-0003": {
+   "cuad_title": "FEDERATEDGOVERNMENTINCOMESECURITIESINC_04_28_2020-EX-99.SERV AGREE-SERVICES AGREEMENT",
+   "company": "FEDERATEDGOVERNMENTINCOMESECURITIESINC",
+   "contract_type": "Services/Consulting",
+   "department": "Procurement",
+   "owner": "Bianca Rossi",
+   "date": "2004-01-01",
+   "date_source": "agreement_date"
+  },
+  "HAL-2009-0004": {
+   "cuad_title": "FEDERATEDGOVERNMENTINCOMESECURITIESINC_04_28_2020-EX-99.SERV AGREE-SERVICES AGREEMENT_AMENDMENT",
+   "company": "FEDERATEDGOVERNMENTINCOMESECURITIESINC",
+   "contract_type": "Services/Consulting",
+   "department": "Procurement",
+   "owner": "Bianca Rossi",
+   "date": "2009-03-30",
+   "date_source": "agreement_date"
+  },
+  "HAL-2004-0004": {
+   "cuad_title": "FEDERATEDGOVERNMENTINCOMESECURITIESINC_04_28_2020-EX-99.SERV AGREE-SERVICES AGREEMENT_POWEROF",
+   "company": "FEDERATEDGOVERNMENTINCOMESECURITIESINC",
+   "contract_type": "Services/Consulting",
+   "department": "Procurement",
+   "owner": "Gustav Nilsson",
+   "date": "2004-01-01",
+   "date_source": "agreement_date"
+  },
+  "HAL-2016-0007": {
+   "cuad_title": "FEDERATEDGOVERNMENTINCOMESECURITIESINC_04_28_2020-EX-99.SERV AGREE-SERVICES AGREEMENT_SECONDAMENDMENT",
+   "company": "FEDERATEDGOVERNMENTINCOMESECURITIESINC",
+   "contract_type": "Services/Consulting",
+   "department": "Procurement",
+   "owner": "Dana Kowalski",
+   "date": "2016-03-01",
+   "date_source": "agreement_date"
+  },
+  "HAL-2005-0007": {
+   "cuad_title": "FIBROGENINC_10_01_2014-EX-10.11-COLLABORATION AGREEMENT",
+   "company": "FIBROGENINC",
+   "contract_type": "Joint Venture/Collaboration",
+   "department": "R&D",
+   "owner": "Stefan Weiss",
+   "date": "2005-06-01",
+   "date_source": "agreement_date"
+  },
+  "HAL-2001-0002": {
+   "cuad_title": "FIDELITYNATIONALINFORMATIONSERVICES,INC_08_05_2009-EX-10.3-INTELLECTUAL PROPERTY AGREEMENT",
+   "company": "FIDELITYNATIONALINFORMATIONSERVICESINC",
+   "contract_type": "License",
+   "department": "R&D",
+   "owner": "Nikhil Rao",
+   "date": "2001-06-30",
+   "date_source": "agreement_date"
+  },
+  "HAL-2019-0020": {
+   "cuad_title": "FLOTEKINDUSTRIESINCCN_05_09_2019-EX-10.1-SUPPLY AGREEMENT",
+   "company": "FLOTEKINDUSTRIESINCCN",
+   "contract_type": "Supply/Manufacturing",
+   "department": "Procurement",
+   "owner": "Emil Hartmann",
+   "date": "2019-02-28",
+   "date_source": "agreement_date"
+  },
+  "HAL-2015-0005": {
+   "cuad_title": "FOUNDATIONMEDICINE,INC_02_02_2015-EX-10.2-Collaboration Agreement",
+   "company": "FOUNDATIONMEDICINEINC",
+   "contract_type": "Joint Venture/Collaboration",
+   "department": "R&D",
+   "owner": "Farid Karimi",
+   "date": "2015-04-28",
+   "date_source": "filing_year"
+  },
+  "HAL-2016-0008": {
+   "cuad_title": "FTENETWORKS,INC_02_18_2016-EX-99.4-STRATEGIC ALLIANCE AGREEMENT",
+   "company": "FTENETWORKSINC",
+   "contract_type": "Joint Venture/Collaboration",
+   "department": "R&D",
+   "owner": "Amara Obi",
+   "date": "2016-02-17",
+   "date_source": "agreement_date"
+  },
+  "HAL-2020-0015": {
+   "cuad_title": "FUSIONPHARMACEUTICALSINC_06_05_2020-EX-10.17-Supply Agreement - FUSION",
+   "company": "FUSIONPHARMACEUTICALSINC",
+   "contract_type": "Supply/Manufacturing",
+   "department": "Procurement",
+   "owner": "Nora Haugen",
+   "date": "2020-03-24",
+   "date_source": "filing_year"
+  },
+  "HAL-2009-0005": {
+   "cuad_title": "FerroglobePlc_20150624_F-4A_EX-10.20_9154746_EX-10.20_Outsourcing Agreement",
+   "company": "FERROGLOBEPLC",
+   "contract_type": "Outsourcing",
+   "department": "Procurement",
+   "owner": "Hannah Brooks",
+   "date": "2009-01-01",
+   "date_source": "agreement_date"
+  },
+  "HAL-2018-0019": {
+   "cuad_title": "Freecook_20180605_S-1_EX-10.3_11233807_EX-10.3_Hosting Agreement",
+   "company": "FREECOOK",
+   "contract_type": "Services/Consulting",
+   "department": "Procurement",
+   "owner": "Dana Kowalski",
+   "date": "2018-01-11",
+   "date_source": "agreement_date"
+  },
+  "HAL-2018-0020": {
+   "cuad_title": "FreezeTagInc_20180411_8-K_EX-10.1_11139603_EX-10.1_Sponsorship Agreement",
+   "company": "FREEZETAGINC",
+   "contract_type": "Marketing/Reseller/Sponsorship",
+   "department": "Sales",
+   "owner": "Brian Castillo",
+   "date": "2018-03-22",
+   "date_source": "agreement_date"
+  },
+  "HAL-2019-0021": {
+   "cuad_title": "FuelcellEnergyInc_20191106_8-K_EX-10.1_11868007_EX-10.1_Development Agreement",
+   "company": "FUELCELLENERGYINC",
+   "contract_type": "Development",
+   "department": "R&D",
+   "owner": "Hiroshi Mori",
+   "date": "2019-11-05",
+   "date_source": "agreement_date"
+  },
+  "HAL-2012-0006": {
+   "cuad_title": "FulucaiProductionsLtd_20131223_10-Q_EX-10.9_8368347_EX-10.9_Content License Agreement",
+   "company": "FULUCAIPRODUCTIONSLTD",
+   "contract_type": "License",
+   "department": "R&D",
+   "owner": "Olga Ivanova",
+   "date": "2012-11-15",
+   "date_source": "agreement_date"
+  },
+  "HAL-2019-0022": {
+   "cuad_title": "FuseMedicalInc_20190321_10-K_EX-10.43_11575454_EX-10.43_Distributor Agreement",
+   "company": "FUSEMEDICALINC",
+   "contract_type": "Distribution",
+   "department": "Sales",
+   "owner": "Hector Salinas",
+   "date": "2019-06-10",
+   "date_source": "filing_year"
+  },
+  "HAL-2010-0005": {
+   "cuad_title": "GAINSCOINC_01_21_2010-EX-10.41-SPONSORSHIP AGREEMENT",
+   "company": "GAINSCOINC",
+   "contract_type": "Marketing/Reseller/Sponsorship",
+   "department": "Sales",
+   "owner": "Grace Lindholm",
+   "date": "2010-01-01",
+   "date_source": "agreement_date"
+  },
+  "HAL-1997-0002": {
+   "cuad_title": "GALACTICOMMTECHNOLOGIESINC_11_07_1997-EX-10.46-WEB HOSTING AGREEMENT",
+   "company": "GALACTICOMMTECHNOLOGIESINC",
+   "contract_type": "Services/Consulting",
+   "department": "Procurement",
+   "owner": "Carlos Mendes",
+   "date": "1997-07-11",
+   "date_source": "filing_year"
+  },
+  "HAL-2020-0016": {
+   "cuad_title": "GALERATHERAPEUTICS,INC_02_14_2020-EX-99.A-JOINT FILING AGREEMENT",
+   "company": "GALERATHERAPEUTICSINC",
+   "contract_type": "Other",
+   "department": "Legal",
+   "owner": "Iris Vandenberg",
+   "date": "2020-02-14",
+   "date_source": "agreement_date"
+  },
+  "HAL-2016-0009": {
+   "cuad_title": "GIGGLESN_HUGS,INC_06_23_2016-EX-10.2-STRATEGIC ALLIANCE AGREEMENT",
+   "company": "GIGGLESNHUGSINC",
+   "contract_type": "Joint Venture/Collaboration",
+   "department": "R&D",
+   "owner": "Rhea Kapoor",
+   "date": "2016-05-17",
+   "date_source": "agreement_date"
+  },
+  "HAL-2020-0017": {
+   "cuad_title": "GLOBALTECHNOLOGIESLTD_06_08_2020-EX-10.16-CONSULTING AGREEMENT",
+   "company": "GLOBALTECHNOLOGIESLTD",
+   "contract_type": "Services/Consulting",
+   "department": "Procurement",
+   "owner": "Sofia Lund",
+   "date": "2020-01-02",
+   "date_source": "agreement_date"
+  },
+  "HAL-1999-0014": {
+   "cuad_title": "GOCALLINC_03_30_2000-EX-10.7-Promotion Agreement",
+   "company": "GOCALLINC",
+   "contract_type": "Marketing/Reseller/Sponsorship",
+   "department": "Sales",
+   "owner": "Alice Marlow",
+   "date": "1999-03-12",
+   "date_source": "agreement_date"
+  },
+  "HAL-2008-0001": {
+   "cuad_title": "GOLDRESOURCECORP_12_11_2008-EX-10.1-STRATEGIC ALLIANCE AGREEMENT",
+   "company": "GOLDRESOURCECORP",
+   "contract_type": "Joint Venture/Collaboration",
+   "department": "R&D",
+   "owner": "Ines Duval",
+   "date": "2008-12-05",
+   "date_source": "agreement_date"
+  },
+  "HAL-2018-0021": {
+   "cuad_title": "GOOSEHEADINSURANCE,INC_04_02_2018-EX-10.6-Franchise Agreement",
+   "company": "GOOSEHEADINSURANCEINC",
+   "contract_type": "Franchise",
+   "department": "Sales",
+   "owner": "Isla Fraser",
+   "date": "2018-03-19",
+   "date_source": "filing_year"
+  },
+  "HAL-2012-0007": {
+   "cuad_title": "GRANTIERRAENERGYINC_05_07_2012-EX-10.6-TRANSPORTATION CONTRACT",
+   "company": "GRANTIERRAENERGYINC",
+   "contract_type": "Services/Consulting",
+   "department": "Legal",
+   "owner": "Umberto Conti",
+   "date": "2012-01-30",
+   "date_source": "agreement_date"
+  },
+  "HAL-2020-0018": {
+   "cuad_title": "GRIDIRONBIONUTRIENTS,INC_02_05_2020-EX-10.3-SUPPLY AGREEMENT",
+   "company": "GRIDIRONBIONUTRIENTSINC",
+   "contract_type": "Supply/Manufacturing",
+   "department": "Procurement",
+   "owner": "Kenji Watanabe",
+   "date": "2020-01-27",
+   "date_source": "agreement_date"
+  },
+  "HAL-2009-0006": {
+   "cuad_title": "GSITECHNOLOGYINC_11_16_2009-EX-10.2-INTELLECTUAL PROPERTY AGREEMENT between SONY ELECTRONICS INC. and GSI TECHNOLOGY, INC.",
+   "company": "GSITECHNOLOGYINC",
+   "contract_type": "License",
+   "department": "R&D",
+   "owner": "Rhea Kapoor",
+   "date": "2009-08-28",
+   "date_source": "agreement_date"
+  },
+  "HAL-1998-0008": {
+   "cuad_title": "GSVINC_05_15_1998-EX-10-SPONSORSHIP AGREEMENT",
+   "company": "GSVINC",
+   "contract_type": "Marketing/Reseller/Sponsorship",
+   "department": "Sales",
+   "owner": "Sven Eklund",
+   "date": "1998-03-31",
+   "date_source": "agreement_date"
+  },
+  "HAL-1997-0003": {
+   "cuad_title": "GULFSOUTHMEDICALSUPPLYINC_12_24_1997-EX-4-AFFILIATE AGREEMENT",
+   "company": "GULFSOUTHMEDICALSUPPLYINC",
+   "contract_type": "Marketing/Reseller/Sponsorship",
+   "department": "Sales",
+   "owner": "Brian Castillo",
+   "date": "1997-12-14",
+   "date_source": "agreement_date"
+  },
+  "HAL-2018-0022": {
+   "cuad_title": "GWG HOLDINGS, INC. - ORDERLY MARKETING AGREEMENT",
+   "company": "GWGHOLDINGSINC",
+   "contract_type": "Marketing/Reseller/Sponsorship",
+   "department": "Sales",
+   "owner": "Alice Marlow",
+   "date": "2018-12-27",
+   "date_source": "agreement_date"
+  },
+  "HAL-2018-0023": {
+   "cuad_title": "GarrettMotionInc_20181001_8-K_EX-2.4_11364532_EX-2.4_Intellectual Property Agreement",
+   "company": "GARRETTMOTIONINC",
+   "contract_type": "License",
+   "department": "R&D",
+   "owner": "Stefan Weiss",
+   "date": "2018-09-27",
+   "date_source": "agreement_date"
+  },
+  "HAL-2019-0023": {
+   "cuad_title": "GentechHoldingsInc_20190808_1-A_EX1A-6 MAT CTRCT_11776814_EX1A-6 MAT CTRCT_Distributor Agreement",
+   "company": "GENTECHHOLDINGSINC",
+   "contract_type": "Distribution",
+   "department": "Sales",
+   "owner": "Grace Lindholm",
+   "date": "2019-08-01",
+   "date_source": "agreement_date"
+  },
+  "HAL-2005-0008": {
+   "cuad_title": "GlobalTechnologiesGroupInc_20050928_10KSB_EX-10.9_4148808_EX-10.9_Content License Agreement",
+   "company": "GLOBALTECHNOLOGIESGROUPINC",
+   "contract_type": "License",
+   "department": "Legal",
+   "owner": "Karin Sommer",
+   "date": "2005-06-14",
+   "date_source": "filing_year"
+  },
+  "HAL-2004-0005": {
+   "cuad_title": "GluMobileInc_20070319_S-1A_EX-10.09_436630_EX-10.09_Content License Agreement1",
+   "company": "GLUMOBILEINC",
+   "contract_type": "License",
+   "department": "R&D",
+   "owner": "Dmitri Volkov",
+   "date": "2004-12-16",
+   "date_source": "agreement_date"
+  },
+  "HAL-2005-0009": {
+   "cuad_title": "GluMobileInc_20070319_S-1A_EX-10.09_436630_EX-10.09_Content License Agreement2",
+   "company": "GLUMOBILEINC",
+   "contract_type": "License",
+   "department": "R&D",
+   "owner": "Jonas Berg",
+   "date": "2005-11-11",
+   "date_source": "agreement_date"
+  },
+  "HAL-2006-0006": {
+   "cuad_title": "GluMobileInc_20070319_S-1A_EX-10.09_436630_EX-10.09_Content License Agreement3",
+   "company": "GLUMOBILEINC",
+   "contract_type": "License",
+   "department": "R&D",
+   "owner": "Nikhil Rao",
+   "date": "2006-03-27",
+   "date_source": "agreement_date"
+  },
+  "HAL-2007-0005": {
+   "cuad_title": "GluMobileInc_20070319_S-1A_EX-10.09_436630_EX-10.09_Content License Agreement4",
+   "company": "GLUMOBILEINC",
+   "contract_type": "License",
+   "department": "R&D",
+   "owner": "Jonas Berg",
+   "date": "2007-02-19",
+   "date_source": "agreement_date"
+  },
+  "HAL-2014-0008": {
+   "cuad_title": "GopageCorp_20140221_10-K_EX-10.1_8432966_EX-10.1_Content License Agreement",
+   "company": "GOPAGECORP",
+   "contract_type": "License",
+   "department": "R&D",
+   "owner": "Greta Svensson",
+   "date": "2014-02-10",
+   "date_source": "agreement_date"
+  },
+  "HAL-2020-0019": {
+   "cuad_title": "GpaqAcquisitionHoldingsInc_20200123_S-4A_EX-10.6_11951677_EX-10.6_License Agreement",
+   "company": "GPAQACQUISITIONHOLDINGSINC",
+   "contract_type": "License",
+   "department": "R&D",
+   "owner": "Farid Karimi",
+   "date": "2020-07-22",
+   "date_source": "filing_year"
+  },
+  "HAL-2018-0024": {
+   "cuad_title": "GpaqAcquisitionHoldingsInc_20200123_S-4A_EX-10.8_11951679_EX-10.8_Service Agreement",
+   "company": "GPAQACQUISITIONHOLDINGSINC",
+   "contract_type": "Services/Consulting",
+   "department": "Procurement",
+   "owner": "Julia Moreau",
+   "date": "2018-12-19",
+   "date_source": "agreement_date"
+  },
+  "HAL-2017-0007": {
+   "cuad_title": "GridironBionutrientsInc_20171206_8-K_EX-10.1_10972555_EX-10.1_Endorsement Agreement",
+   "company": "GRIDIRONBIONUTRIENTSINC",
+   "contract_type": "Marketing/Reseller/Sponsorship",
+   "department": "Sales",
+   "owner": "Alice Marlow",
+   "date": "2017-10-30",
+   "date_source": "agreement_date"
+  },
+  "HAL-2017-0008": {
+   "cuad_title": "GridironBionutrientsInc_20171206_8-K_EX-10.2_10972556_EX-10.2_Endorsement Agreement",
+   "company": "GRIDIRONBIONUTRIENTSINC",
+   "contract_type": "Marketing/Reseller/Sponsorship",
+   "department": "Sales",
+   "owner": "Grace Lindholm",
+   "date": "2017-11-07",
+   "date_source": "agreement_date"
+  },
+  "HAL-2004-0006": {
+   "cuad_title": "HALITRON,INC_03_01_2005-EX-10.15-SPONSORSHIP AND DEVELOPMENT AGREEMENT",
+   "company": "HALITRONINC",
+   "contract_type": "Marketing/Reseller/Sponsorship",
+   "department": "Sales",
+   "owner": "Sven Eklund",
+   "date": "2004-08-06",
+   "date_source": "agreement_date"
+  },
+  "HAL-2020-0020": {
+   "cuad_title": "HC2HOLDINGS,INC_05_14_2020-EX-10.1-COOPERATION AGREEMENT",
+   "company": "HC2HOLDINGSINC",
+   "contract_type": "Joint Venture/Collaboration",
+   "department": "R&D",
+   "owner": "Kavita Joshi",
+   "date": "2020-05-13",
+   "date_source": "agreement_date"
+  },
+  "HAL-1998-0009": {
+   "cuad_title": "HEALTHGATEDATACORP_11_24_1999-EX-10.1-HOSTING AND MANAGEMENT AGREEMENT (1)",
+   "company": "HEALTHGATEDATACORP",
+   "contract_type": "Services/Consulting",
+   "department": "Procurement",
+   "owner": "Omar Farouk",
+   "date": "1998-01-01",
+   "date_source": "effective_date"
+  },
+  "HAL-1999-0015": {
+   "cuad_title": "HEALTHGATEDATACORP_11_24_1999-EX-10.1-HOSTING AND MANAGEMENT AGREEMENT - Escrow Agreement",
+   "company": "HEALTHGATEDATACORP",
+   "contract_type": "Services/Consulting",
+   "department": "Procurement",
+   "owner": "Fatima Aziz",
+   "date": "1999-11-07",
+   "date_source": "filing_year"
+  },
+  "HAL-2019-0024": {
+   "cuad_title": "HEMISPHERX - Sales, Marketing, Distribution, and Supply Agreement",
+   "company": "HEMISPHERX",
+   "contract_type": "Distribution",
+   "department": "Sales",
+   "owner": "Tara Whitcomb",
+   "date": "2019-02-10",
+   "date_source": "simulated"
+  },
+  "HAL-2016-0010": {
+   "cuad_title": "HERTZGLOBALHOLDINGS,INC_07_07_2016-EX-10.4-INTELLECTUAL PROPERTY AGREEMENT",
+   "company": "HERTZGLOBALHOLDINGSINC",
+   "contract_type": "License",
+   "department": "R&D",
+   "owner": "Hiroshi Mori",
+   "date": "2016-06-30",
+   "date_source": "agreement_date"
+  },
+  "HAL-2002-0002": {
+   "cuad_title": "HOLIDAYRVSUPERSTORESINC_04_15_2002-EX-10.13-ENDORSEMENT AGREEMENT",
+   "company": "HOLIDAYRVSUPERSTORESINC",
+   "contract_type": "Marketing/Reseller/Sponsorship",
+   "department": "Sales",
+   "owner": "Hector Salinas",
+   "date": "2002-03-20",
+   "date_source": "agreement_date"
+  },
+  "HAL-2014-0009": {
+   "cuad_title": "HOSPITALITYINVESTORSTRUST,INC_04_07_2014-EX-10.26-FRANCHISE AGREEMENT",
+   "company": "HOSPITALITYINVESTORSTRUSTINC",
+   "contract_type": "Franchise",
+   "department": "Sales",
+   "owner": "Elena Petrova",
+   "date": "2014-03-21",
+   "date_source": "effective_date"
+  },
+  "HAL-2015-0006": {
+   "cuad_title": "HPILHOLDING_01_07_2015-EX-99.1-COOPERATION AGREEMENT",
+   "company": "HPILHOLDING",
+   "contract_type": "Joint Venture/Collaboration",
+   "department": "Legal",
+   "owner": "Henrik Dahl",
+   "date": "2015-01-05",
+   "date_source": "agreement_date"
+  },
+  "HAL-2006-0007": {
+   "cuad_title": "HUBEIMINKANGPHARMACEUTICALLTD_09_19_2006-EX-10.1-OUTSOURCING AGREEMENT",
+   "company": "HUBEIMINKANGPHARMACEUTICALLTD",
+   "contract_type": "Outsourcing",
+   "department": "Procurement",
+   "owner": "Ursula Keller",
+   "date": "2006-06-01",
+   "date_source": "agreement_date"
+  },
+  "HAL-1997-0004": {
+   "cuad_title": "HYDRONTECHNOLOGIESINC_03_31_1997-EX-10.47-SPONSORSHIP AGREEMENT",
+   "company": "HYDRONTECHNOLOGIESINC",
+   "contract_type": "Marketing/Reseller/Sponsorship",
+   "department": "Sales",
+   "owner": "Chloe Nakamura",
+   "date": "1997-01-01",
+   "date_source": "agreement_date"
+  },
+  "HAL-1994-0001": {
+   "cuad_title": "HYPERIONSOFTWARECORP_09_28_1994-EX-10.47-EXCLUSIVE DISTRIBUTOR AGREEMENT",
+   "company": "HYPERIONSOFTWARECORP",
+   "contract_type": "Distribution",
+   "department": "Sales",
+   "owner": "Sven Eklund",
+   "date": "1994-04-15",
+   "date_source": "agreement_date"
+  },
+  "HAL-2019-0025": {
+   "cuad_title": "HarpoonTherapeuticsInc_20200312_10-K_EX-10.18_12051356_EX-10.18_Development Agreement",
+   "company": "HARPOONTHERAPEUTICSINC",
+   "contract_type": "Development",
+   "department": "R&D",
+   "owner": "Mara Stein",
+   "date": "2019-11-20",
+   "date_source": "agreement_date"
+  },
+  "HAL-2019-0026": {
+   "cuad_title": "HealthcareIntegratedTechnologiesInc_20190812_8-K_EX-10.1_11776966_EX-10.1_Reseller Agreement",
+   "company": "HEALTHCAREINTEGRATEDTECHNOLOGIESINC",
+   "contract_type": "Marketing/Reseller/Sponsorship",
+   "department": "Sales",
+   "owner": "Hector Salinas",
+   "date": "2019-07-31",
+   "date_source": "agreement_date"
+  },
+  "HAL-1999-0016": {
+   "cuad_title": "HealthcentralCom_19991108_S-1A_EX-10.27_6623292_EX-10.27_Co-Branding Agreement",
+   "company": "HEALTHCENTRALCOM",
+   "contract_type": "Marketing/Reseller/Sponsorship",
+   "department": "Sales",
+   "owner": "Alice Marlow",
+   "date": "1999-06-30",
+   "date_source": "agreement_date"
+  },
+  "HAL-2016-0011": {
+   "cuad_title": "HerImports_20161018_8-KA_EX-10.14_9765707_EX-10.14_Maintenance Agreement",
+   "company": "HERIMPORTS",
+   "contract_type": "Services/Consulting",
+   "department": "Procurement",
+   "owner": "Dana Kowalski",
+   "date": "2016-10-13",
+   "date_source": "agreement_date"
+  },
+  "HAL-2019-0027": {
+   "cuad_title": "HertzGroupRealtyTrustInc_20190920_S-11A_EX-10.8_11816941_EX-10.8_Trademark License Agreement",
+   "company": "HERTZGROUPREALTYTRUSTINC",
+   "contract_type": "License",
+   "department": "R&D",
+   "owner": "Rhea Kapoor",
+   "date": "2019-07-08",
+   "date_source": "filing_year"
+  },
+  "HAL-2018-0025": {
+   "cuad_title": "HfEnterprisesInc_20191223_S-1_EX-10.22_11931299_EX-10.22_Development Agreement",
+   "company": "HFENTERPRISESINC",
+   "contract_type": "Development",
+   "department": "R&D",
+   "owner": "Stefan Weiss",
+   "date": "2018-03-01",
+   "date_source": "agreement_date"
+  },
+  "HAL-2010-0006": {
+   "cuad_title": "ICORECONNECTINC_10_13_2010-EX-7.1-Strategic Alliance Agreement",
+   "company": "ICORECONNECTINC",
+   "contract_type": "Joint Venture/Collaboration",
+   "department": "R&D",
+   "owner": "Dmitri Volkov",
+   "date": "2010-07-15",
+   "date_source": "agreement_date"
+  },
+  "HAL-2013-0005": {
+   "cuad_title": "IDREAMSKYTECHNOLOGYLTD_07_03_2014-EX-10.39-Cooperation Agreement on Mobile Game Business",
+   "company": "IDREAMSKYTECHNOLOGYLTD",
+   "contract_type": "Joint Venture/Collaboration",
+   "department": "R&D",
+   "owner": "Olga Ivanova",
+   "date": "2013-01-01",
+   "date_source": "agreement_date"
+  },
+  "HAL-2003-0003": {
+   "cuad_title": "IGENEBIOTECHNOLOGYINC_05_13_2003-EX-1-JOINT VENTURE AGREEMENT",
+   "company": "IGENEBIOTECHNOLOGYINC",
+   "contract_type": "Joint Venture/Collaboration",
+   "department": "R&D",
+   "owner": "Stefan Weiss",
+   "date": "2003-03-18",
+   "date_source": "agreement_date"
+  },
+  "HAL-1994-0002": {
+   "cuad_title": "IMAGEWARESYSTEMSINC_12_20_1999-EX-10.22-MAINTENANCE AGREEMENT",
+   "company": "IMAGEWARESYSTEMSINC",
+   "contract_type": "Services/Consulting",
+   "department": "Procurement",
+   "owner": "Omar Farouk",
+   "date": "1994-01-31",
+   "date_source": "agreement_date"
+  },
+  "HAL-2019-0028": {
+   "cuad_title": "IMMUNOMEDICSINC_08_07_2019-EX-10.1-PROMOTION AGREEMENT",
+   "company": "IMMUNOMEDICSINC",
+   "contract_type": "Marketing/Reseller/Sponsorship",
+   "department": "Sales",
+   "owner": "Quentin Bell",
+   "date": "2019-04-05",
+   "date_source": "agreement_date"
+  },
+  "HAL-2001-0003": {
+   "cuad_title": "IMPCOTECHNOLOGIESINC_04_15_2003-EX-10.65-JOINT VENTURE AGREEMENT",
+   "company": "IMPCOTECHNOLOGIESINC",
+   "contract_type": "Joint Venture/Collaboration",
+   "department": "R&D",
+   "owner": "Stefan Weiss",
+   "date": "2001-05-18",
+   "date_source": "agreement_date"
+  },
+  "HAL-2016-0012": {
+   "cuad_title": "INGEVITYCORP_05_16_2016-EX-10.5-INTELLECTUAL PROPERTY AGREEMENT",
+   "company": "INGEVITYCORP",
+   "contract_type": "License",
+   "department": "R&D",
+   "owner": "Farid Karimi",
+   "date": "2016-05-14",
+   "date_source": "agreement_date"
+  },
+  "HAL-1998-0010": {
+   "cuad_title": "INKTOMICORP_06_08_1998-EX-10.14-SOFTWARE HOSTING AGREEMENT",
+   "company": "INKTOMICORP",
+   "contract_type": "Services/Consulting",
+   "department": "Procurement",
+   "owner": "Ivan Sokolov",
+   "date": "1998-12-28",
+   "date_source": "filing_year"
+  },
+  "HAL-2002-0003": {
+   "cuad_title": "INNOVIVA,INC_08_07_2014-EX-10.1-COLLABORATION AGREEMENT",
+   "company": "INNOVIVAINC",
+   "contract_type": "Joint Venture/Collaboration",
+   "department": "R&D",
+   "owner": "Ines Duval",
+   "date": "2002-11-14",
+   "date_source": "agreement_date"
+  },
+  "HAL-2018-0026": {
+   "cuad_title": "INTELLIGENTHIGHWAYSOLUTIONS,INC_01_18_2018-EX-10.1-Strategic Alliance Agreement",
+   "company": "INTELLIGENTHIGHWAYSOLUTIONSINC",
+   "contract_type": "Joint Venture/Collaboration",
+   "department": "R&D",
+   "owner": "Rhea Kapoor",
+   "date": "2018-01-10",
+   "date_source": "agreement_date"
+  },
+  "HAL-1997-0005": {
+   "cuad_title": "INTERNATIONALFASTFOODCORP_04_04_1997-EX-99-FRANCHISE AGREEMENT",
+   "company": "INTERNATIONALFASTFOODCORP",
+   "contract_type": "Franchise",
+   "department": "Sales",
+   "owner": "Oscar Lindqvist",
+   "date": "1997-08-21",
+   "date_source": "filing_year"
+  },
+  "HAL-2020-0021": {
+   "cuad_title": "INTERSECTENT,INC_05_11_2020-EX-10.1-SUPPLY AGREEMENT",
+   "company": "INTERSECTENTINC",
+   "contract_type": "Supply/Manufacturing",
+   "department": "Legal",
+   "owner": "Jorge Ramos",
+   "date": "2020-01-20",
+   "date_source": "agreement_date"
+  },
+  "HAL-2008-0002": {
+   "cuad_title": "INTRICONCORP_03_10_2009-EX-10.22-Strategic Alliance Agreement",
+   "company": "INTRICONCORP",
+   "contract_type": "Joint Venture/Collaboration",
+   "department": "R&D",
+   "owner": "Kavita Joshi",
+   "date": "2008-10-01",
+   "date_source": "agreement_date"
+  },
+  "HAL-2017-0009": {
+   "cuad_title": "IOVANCEBIOTHERAPEUTICS,INC_08_03_2017-EX-10.1-STRATEGIC ALLIANCE AGREEMENT",
+   "company": "IOVANCEBIOTHERAPEUTICSINC",
+   "contract_type": "Joint Venture/Collaboration",
+   "department": "R&D",
+   "owner": "Stefan Weiss",
+   "date": "2017-04-17",
+   "date_source": "effective_date"
+  },
+  "HAL-2007-0006": {
+   "cuad_title": "IPAYMENT,INC_05_14_2007-EX-10.1-SPONSORSHIP AGREEMENT",
+   "company": "IPAYMENTINC",
+   "contract_type": "Marketing/Reseller/Sponsorship",
+   "department": "Legal",
+   "owner": "Eva Lindgren",
+   "date": "2007-01-29",
+   "date_source": "agreement_date"
+  },
+  "HAL-1998-0011": {
+   "cuad_title": "IVILLAGEINC_03_17_1999-EX-10.16-SPONSORSHIP AGREEMENT",
+   "company": "IVILLAGEINC",
+   "contract_type": "Marketing/Reseller/Sponsorship",
+   "department": "Sales",
+   "owner": "Elena Petrova",
+   "date": "1998-12-18",
+   "date_source": "agreement_date"
+  },
+  "HAL-2018-0027": {
+   "cuad_title": "IbioInc_20200313_8-K_EX-10.1_12052678_EX-10.1_Development Agreement",
+   "company": "IBIOINC",
+   "contract_type": "Development",
+   "department": "R&D",
+   "owner": "Camille Laurent",
+   "date": "2018-08-08",
+   "date_source": "agreement_date"
+  },
+  "HAL-2015-0007": {
+   "cuad_title": "IdeanomicsInc_20151124_8-K_EX-10.2_9354744_EX-10.2_Content License Agreement",
+   "company": "IDEANOMICSINC",
+   "contract_type": "License",
+   "department": "R&D",
+   "owner": "Olga Ivanova",
+   "date": "2015-07-14",
+   "date_source": "filing_year"
+  },
+  "HAL-2015-0008": {
+   "cuad_title": "IdeanomicsInc_20160330_10-K_EX-10.26_9512211_EX-10.26_Content License Agreement",
+   "company": "IDEANOMICSINC",
+   "contract_type": "License",
+   "department": "R&D",
+   "owner": "Greta Svensson",
+   "date": "2015-12-21",
+   "date_source": "agreement_date"
+  },
+  "HAL-2018-0028": {
+   "cuad_title": "ImineCorp_20180725_S-1_EX-10.5_11275970_EX-10.5_Distributor Agreement",
+   "company": "IMINECORP",
+   "contract_type": "Distribution",
+   "department": "Sales",
+   "owner": "Mei Tanaka",
+   "date": "2018-07-19",
+   "date_source": "agreement_date"
+  },
+  "HAL-2015-0009": {
+   "cuad_title": "ImperialGardenResortInc_20161028_DRS (on F-1)_EX-10.13_9963189_EX-10.13_Outsourcing Agreement",
+   "company": "IMPERIALGARDENRESORTINC",
+   "contract_type": "Outsourcing",
+   "department": "Procurement",
+   "owner": "Tomas Vlach",
+   "date": "2015-10-29",
+   "date_source": "agreement_date"
+  },
+  "HAL-2000-0006": {
+   "cuad_title": "ImpresseCorp_20000322_S-1A_EX-10.11_5199234_EX-10.11_Co-Branding Agreement",
+   "company": "IMPRESSECORP",
+   "contract_type": "Marketing/Reseller/Sponsorship",
+   "department": "Sales",
+   "owner": "Alice Marlow",
+   "date": "2000-03-03",
+   "date_source": "agreement_date"
+  },
+  "HAL-2019-0029": {
+   "cuad_title": "InmodeLtd_20190729_F-1A_EX-10.9_11743243_EX-10.9_Manufacturing Agreement",
+   "company": "INMODELTD",
+   "contract_type": "Supply/Manufacturing",
+   "department": "Procurement",
+   "owner": "Lena Fischer",
+   "date": "2019-10-13",
+   "date_source": "filing_year"
+  },
+  "HAL-2018-0029": {
+   "cuad_title": "InnerscopeHearingTechnologiesInc_20181109_8-K_EX-10.6_11419704_EX-10.6_Distributor Agreement",
+   "company": "INNERSCOPEHEARINGTECHNOLOGIESINC",
+   "contract_type": "Distribution",
+   "department": "Sales",
+   "owner": "Nadia Haddad",
+   "date": "2018-05-25",
+   "date_source": "filing_year"
+  },
+  "HAL-2020-0022": {
+   "cuad_title": "IntegrityFunds_20200121_485BPOS_EX-99.E UNDR CONTR_11948727_EX-99.E UNDR CONTR_Service Agreement",
+   "company": "INTEGRITYFUNDS",
+   "contract_type": "Services/Consulting",
+   "department": "Procurement",
+   "owner": "Sofia Lund",
+   "date": "2020-01-18",
+   "date_source": "agreement_date"
+  },
+  "HAL-2000-0007": {
+   "cuad_title": "IntegrityMediaInc_20010329_10-K405_EX-10.17_2373875_EX-10.17_Co-Branding Agreement",
+   "company": "INTEGRITYMEDIAINC",
+   "contract_type": "Marketing/Reseller/Sponsorship",
+   "department": "Sales",
+   "owner": "Hector Salinas",
+   "date": "2000-01-10",
+   "date_source": "agreement_date"
+  },
+  "HAL-2000-0008": {
+   "cuad_title": "InvendaCorp_20000828_S-1A_EX-10.2_2588206_EX-10.2_Co-Branding Agreement",
+   "company": "INVENDACORP",
+   "contract_type": "Marketing/Reseller/Sponsorship",
+   "department": "Sales",
+   "owner": "Isla Fraser",
+   "date": "2000-02-16",
+   "date_source": "agreement_date"
+  },
+  "HAL-2018-0030": {
+   "cuad_title": "IpassInc_20181203_8-K_EX-99.1_11445874_EX-99.1_Reseller Agreement",
+   "company": "IPASSINC",
+   "contract_type": "Marketing/Reseller/Sponsorship",
+   "department": "Sales",
+   "owner": "Alice Marlow",
+   "date": "2018-04-25",
+   "date_source": "agreement_date"
+  },
+  "HAL-2007-0007": {
+   "cuad_title": "JINGWEIINTERNATIONALLTD_10_04_2007-EX-10.7-INTELLECTUAL PROPERTY AGREEMENT",
+   "company": "JINGWEIINTERNATIONALLTD",
+   "contract_type": "License",
+   "department": "R&D",
+   "owner": "Mara Stein",
+   "date": "2007-02-08",
+   "date_source": "agreement_date"
+  },
+  "HAL-2014-0010": {
+   "cuad_title": "JOINTCORP_09_19_2014-EX-10.15-FRANCHISE AGREEMENT",
+   "company": "JOINTCORP",
+   "contract_type": "Franchise",
+   "department": "Sales",
+   "owner": "Elena Petrova",
+   "date": "2014-12-06",
+   "date_source": "filing_year"
+  },
+  "HAL-2011-0006": {
+   "cuad_title": "KALLOINC_11_03_2011-EX-10.1-STRATEGIC ALLIANCE AGREEMENT",
+   "company": "KALLOINC",
+   "contract_type": "Joint Venture/Collaboration",
+   "department": "R&D",
+   "owner": "Stefan Weiss",
+   "date": "2011-10-24",
+   "date_source": "agreement_date"
+  },
+  "HAL-2002-0004": {
+   "cuad_title": "KENTUCKYUTILITIESCO_03_25_2003-EX-10.65-TRANSPORTATION AGREEMENT",
+   "company": "KENTUCKYUTILITIESCO",
+   "contract_type": "Services/Consulting",
+   "department": "Legal",
+   "owner": "Marta Zielinski",
+   "date": "2002-11-01",
+   "date_source": "agreement_date"
+  },
+  "HAL-2006-0008": {
+   "cuad_title": "KINGPHARMACEUTICALSINC_08_09_2006-EX-10.1-PROMOTION AGREEMENT",
+   "company": "KINGPHARMACEUTICALSINC",
+   "contract_type": "Marketing/Reseller/Sponsorship",
+   "department": "Sales",
+   "owner": "Alice Marlow",
+   "date": "2006-06-27",
+   "date_source": "agreement_date"
+  },
+  "HAL-2020-0023": {
+   "cuad_title": "KIROMICBIOPHARMA,INC_04_08_2020-EX-10.28-JOINT VENTURE AGREEMENT",
+   "company": "KIROMICBIOPHARMAINC",
+   "contract_type": "Joint Venture/Collaboration",
+   "department": "Legal",
+   "owner": "Nils Andersen",
+   "date": "2020-04-02",
+   "date_source": "agreement_date"
+  },
+  "HAL-2018-0031": {
+   "cuad_title": "KIROMICBIOPHARMA,INC_05_11_2020-EX-10.23-CONSULTING AGREEMENT",
+   "company": "KIROMICBIOPHARMAINC",
+   "contract_type": "Services/Consulting",
+   "department": "Procurement",
+   "owner": "Omar Farouk",
+   "date": "2018-07-20",
+   "date_source": "agreement_date"
+  },
+  "HAL-2004-0007": {
+   "cuad_title": "KNOWLABS,INC_08_15_2005-EX-10-INTELLECTUAL PROPERTY AGREEMENT",
+   "company": "KNOWLABSINC",
+   "contract_type": "License",
+   "department": "R&D",
+   "owner": "Ines Duval",
+   "date": "2004-06-16",
+   "date_source": "agreement_date"
+  },
+  "HAL-2020-0024": {
+   "cuad_title": "KUBIENT,INC_07_02_2020-EX-10.14-MASTER SERVICES AGREEMENT_Part1",
+   "company": "KUBIENTINC",
+   "contract_type": "Services/Consulting",
+   "department": "Procurement",
+   "owner": "Gustav Nilsson",
+   "date": "2020-02-05",
+   "date_source": "agreement_date"
+  },
+  "HAL-2020-0025": {
+   "cuad_title": "KUBIENT,INC_07_02_2020-EX-10.14-MASTER SERVICES AGREEMENT_Part2",
+   "company": "KUBIENTINC",
+   "contract_type": "Services/Consulting",
+   "department": "Procurement",
+   "owner": "Kenji Watanabe",
+   "date": "2020-03-26",
+   "date_source": "agreement_date"
+  },
+  "HAL-2019-0030": {
+   "cuad_title": "KitovPharmaLtd_20190326_20-F_EX-4.15_11584449_EX-4.15_Manufacturing Agreement",
+   "company": "KITOVPHARMALTD",
+   "contract_type": "Supply/Manufacturing",
+   "department": "Procurement",
+   "owner": "Nora Haugen",
+   "date": "2019-07-09",
+   "date_source": "filing_year"
+  },
+  "HAL-2014-0011": {
+   "cuad_title": "LECLANCHÉ S.A. - JOINT DEVELOPMENT AND MARKETING AGREEMENT",
+   "company": "LECLANCHESA",
+   "contract_type": "Joint Venture/Collaboration",
+   "department": "R&D",
+   "owner": "Camille Laurent",
+   "date": "2014-04-06",
+   "date_source": "agreement_date"
+  },
+  "HAL-2005-0010": {
+   "cuad_title": "LEGACYTECHNOLOGYHOLDINGS,INC_12_09_2005-EX-10.2-DISTRIBUTOR AGREEMENT",
+   "company": "LEGACYTECHNOLOGYHOLDINGSINC",
+   "contract_type": "Distribution",
+   "department": "Sales",
+   "owner": "Rosa Delgado",
+   "date": "2005-12-08",
+   "date_source": "agreement_date"
+  },
+  "HAL-2010-0007": {
+   "cuad_title": "LEJUHOLDINGSLTD_03_12_2014-EX-10.34-INTERNET CHANNEL COOPERATION AGREEMENT",
+   "company": "LEJUHOLDINGSLTD",
+   "contract_type": "Joint Venture/Collaboration",
+   "department": "Legal",
+   "owner": "Leon Baptiste",
+   "date": "2010-04-29",
+   "date_source": "agreement_date"
+  },
+  "HAL-2012-0008": {
+   "cuad_title": "LIGHTBRIDGECORP_11_23_2015-EX-10.26-STRATEGIC ALLIANCE AGREEMENT",
+   "company": "LIGHTBRIDGECORP",
+   "contract_type": "Joint Venture/Collaboration",
+   "department": "R&D",
+   "owner": "Camille Laurent",
+   "date": "2012-08-16",
+   "date_source": "agreement_date"
+  },
+  "HAL-1999-0017": {
+   "cuad_title": "LIMEENERGYCO_09_09_1999-EX-10-DISTRIBUTOR AGREEMENT",
+   "company": "LIMEENERGYCO",
+   "contract_type": "Distribution",
+   "department": "Sales",
+   "owner": "Brian Castillo",
+   "date": "1999-09-07",
+   "date_source": "agreement_date"
+  },
+  "HAL-1998-0012": {
+   "cuad_title": "LOGANSROADHOUSEINC_03_27_1998-EX-10.17-SPONSORSHIP AGREEMENT",
+   "company": "LOGANSROADHOUSEINC",
+   "contract_type": "Marketing/Reseller/Sponsorship",
+   "department": "Sales",
+   "owner": "Hector Salinas",
+   "date": "1998-02-24",
+   "date_source": "agreement_date"
+  },
+  "HAL-2012-0009": {
+   "cuad_title": "LOOKSMARTLTD_07_20_2012-EX-99.(D)(I)-SPONSORSHIP AGREEMENT",
+   "company": "LOOKSMARTLTD",
+   "contract_type": "Marketing/Reseller/Sponsorship",
+   "department": "Sales",
+   "owner": "Alice Marlow",
+   "date": "2012-07-16",
+   "date_source": "agreement_date"
+  },
+  "HAL-2004-0008": {
+   "cuad_title": "LOYALTYPOINTINC_11_16_2004-EX-10.2-RESELLER AGREEMENT",
+   "company": "LOYALTYPOINTINC",
+   "contract_type": "Marketing/Reseller/Sponsorship",
+   "department": "Sales",
+   "owner": "Hector Salinas",
+   "date": "2004-08-01",
+   "date_source": "effective_date"
+  },
+  "HAL-2011-0007": {
+   "cuad_title": "LUCIDINC_04_15_2011-EX-10.9-DISTRIBUTOR AGREEMENT",
+   "company": "LUCIDINC",
+   "contract_type": "Distribution",
+   "department": "Sales",
+   "owner": "Sven Eklund",
+   "date": "2011-03-16",
+   "date_source": "filing_year"
+  },
+  "HAL-2000-0009": {
+   "cuad_title": "LeadersonlineInc_20000427_S-1A_EX-10.8_4991089_EX-10.8_Co-Branding Agreement",
+   "company": "LEADERSONLINEINC",
+   "contract_type": "Marketing/Reseller/Sponsorship",
+   "department": "Sales",
+   "owner": "Oscar Lindqvist",
+   "date": "2000-03-15",
+   "date_source": "agreement_date"
+  },
+  "HAL-2014-0012": {
+   "cuad_title": "LegacyEducationAllianceInc_20141110_8-K_EX-10.9_8828866_EX-10.9_Endorsement Agreement",
+   "company": "LEGACYEDUCATIONALLIANCEINC",
+   "contract_type": "Marketing/Reseller/Sponsorship",
+   "department": "Sales",
+   "owner": "Felix Brandt",
+   "date": "2014-12-09",
+   "date_source": "filing_year"
+  },
+  "HAL-2019-0031": {
+   "cuad_title": "LegacyEducationAllianceInc_20200330_10-K_EX-10.18_12090678_EX-10.18_Development Agreement",
+   "company": "LEGACYEDUCATIONALLIANCEINC",
+   "contract_type": "Development",
+   "department": "R&D",
+   "owner": "Dmitri Volkov",
+   "date": "2019-12-23",
+   "date_source": "agreement_date"
+  },
+  "HAL-2014-0013": {
+   "cuad_title": "LejuHoldingsLtd_20140121_DRS (on F-1)_EX-10.26_8473102_EX-10.26_Content License Agreement1",
+   "company": "LEJUHOLDINGSLTD",
+   "contract_type": "License",
+   "department": "R&D",
+   "owner": "Amara Obi",
+   "date": "2014-03-10",
+   "date_source": "filing_year"
+  },
+  "HAL-2014-0014": {
+   "cuad_title": "LejuHoldingsLtd_20140121_DRS (on F-1)_EX-10.26_8473102_EX-10.26_Content License Agreement2",
+   "company": "LEJUHOLDINGSLTD",
+   "contract_type": "License",
+   "department": "R&D",
+   "owner": "Mara Stein",
+   "date": "2014-05-19",
+   "date_source": "filing_year"
+  },
+  "HAL-2016-0013": {
+   "cuad_title": "LifewayFoodsInc_20160316_10-K_EX-10.24_9489766_EX-10.24_Endorsement Agreement",
+   "company": "LIFEWAYFOODSINC",
+   "contract_type": "Marketing/Reseller/Sponsorship",
+   "department": "Sales",
+   "owner": "Grace Lindholm",
+   "date": "2016-03-14",
+   "date_source": "agreement_date"
+  },
+  "HAL-2005-0011": {
+   "cuad_title": "LinkPlusCorp_20050802_8-K_EX-10_3240252_EX-10_Affiliate Agreement",
+   "company": "LINKPLUSCORP",
+   "contract_type": "Marketing/Reseller/Sponsorship",
+   "department": "Legal",
+   "owner": "Henrik Dahl",
+   "date": "2005-07-15",
+   "date_source": "agreement_date"
+  },
+  "HAL-2020-0026": {
+   "cuad_title": "LiquidmetalTechnologiesInc_20200205_8-K_EX-10.1_11968198_EX-10.1_Development Agreement",
+   "company": "LIQUIDMETALTECHNOLOGIESINC",
+   "contract_type": "Development",
+   "department": "R&D",
+   "owner": "Viktor Horvat",
+   "date": "2020-02-23",
+   "date_source": "filing_year"
+  },
+  "HAL-2019-0032": {
+   "cuad_title": "LohaCompanyltd_20191209_F-1_EX-10.16_11917878_EX-10.16_Supply Agreement",
+   "company": "LOHACOMPANYLTD",
+   "contract_type": "Supply/Manufacturing",
+   "department": "Procurement",
+   "owner": "Bianca Rossi",
+   "date": "2019-02-26",
+   "date_source": "filing_year"
+  },
+  "HAL-2009-0007": {
+   "cuad_title": "Loop Industries, Inc. - Marketing Agreement",
+   "company": "LOOPINDUSTRIESINC",
+   "contract_type": "Marketing/Reseller/Sponsorship",
+   "department": "Sales",
+   "owner": "Chloe Nakamura",
+   "date": "2009-09-14",
+   "date_source": "simulated"
+  },
+  "HAL-2013-0006": {
+   "cuad_title": "MACROGENICSINC_08_02_2013-EX-10-COLLABORATION AGREEMENT",
+   "company": "MACROGENICSINC",
+   "contract_type": "Joint Venture/Collaboration",
+   "department": "R&D",
+   "owner": "Nikhil Rao",
+   "date": "2013-09-21",
+   "date_source": "filing_year"
+  },
+  "HAL-2020-0027": {
+   "cuad_title": "MACY_S,INC_05_11_2020-EX-99.4-JOINT FILING AGREEMENT",
+   "company": "MACYSINC",
+   "contract_type": "Other",
+   "department": "Legal",
+   "owner": "David Leclerc",
+   "date": "2020-05-11",
+   "date_source": "agreement_date"
+  },
+  "HAL-2006-0009": {
+   "cuad_title": "MANAKOASERVICESCORP_11_21_2007-EX-7.5-STRATEGIC ALLIANCE AGREEMENT",
+   "company": "MANAKOASERVICESCORP",
+   "contract_type": "Joint Venture/Collaboration",
+   "department": "R&D",
+   "owner": "Lucas Ferreira",
+   "date": "2006-06-14",
+   "date_source": "agreement_date"
+  },
+  "HAL-1998-0013": {
+   "cuad_title": "MANUFACTURERSSERVICESLTD_06_05_2000-EX-10.14-OUTSOURCING AGREEMENT",
+   "company": "MANUFACTURERSSERVICESLTD",
+   "contract_type": "Outsourcing",
+   "department": "Procurement",
+   "owner": "Omar Farouk",
+   "date": "1998-06-01",
+   "date_source": "effective_date"
+  },
+  "HAL-2004-0009": {
+   "cuad_title": "MARSHALLHOLDINGSINTERNATIONAL,INC_04_14_2004-EX-10.15-ENDORSEMENT AGREEMENT",
+   "company": "MARSHALLHOLDINGSINTERNATIONALINC",
+   "contract_type": "Marketing/Reseller/Sponsorship",
+   "department": "Sales",
+   "owner": "Quentin Bell",
+   "date": "2004-12-05",
+   "date_source": "filing_year"
+  },
+  "HAL-2003-0004": {
+   "cuad_title": "MARTINMIDSTREAMPARTNERSLP_01_23_2004-EX-10.3-TRANSPORTATION SERVICES AGREEMENT",
+   "company": "MARTINMIDSTREAMPARTNERSLP",
+   "contract_type": "Services/Consulting",
+   "department": "Procurement",
+   "owner": "Ivan Sokolov",
+   "date": "2003-12-23",
+   "date_source": "agreement_date"
+  },
+  "HAL-2020-0028": {
+   "cuad_title": "MEDALISTDIVERSIFIEDREIT,INC_05_18_2020-EX-10.1-CONSULTING AGREEMENT",
+   "company": "MEDALISTDIVERSIFIEDREITINC",
+   "contract_type": "Services/Consulting",
+   "department": "Procurement",
+   "owner": "Sofia Lund",
+   "date": "2020-03-01",
+   "date_source": "agreement_date"
+  },
+  "HAL-2001-0004": {
+   "cuad_title": "MEDIWOUNDLTD_01_15_2014-EX-10.6-SUPPLY AGREEMENT",
+   "company": "MEDIWOUNDLTD",
+   "contract_type": "Supply/Manufacturing",
+   "department": "Procurement",
+   "owner": "Omar Farouk",
+   "date": "2001-01-11",
+   "date_source": "agreement_date"
+  },
+  "HAL-2017-0010": {
+   "cuad_title": "MEETGROUP,INC_06_29_2017-EX-10.1-COOPERATION AGREEMENT",
+   "company": "MEETGROUPINC",
+   "contract_type": "Joint Venture/Collaboration",
+   "department": "R&D",
+   "owner": "Thea Madsen",
+   "date": "2017-06-27",
+   "date_source": "agreement_date"
+  },
+  "HAL-1999-0018": {
+   "cuad_title": "MERCATAINC_03_09_2000-EX-10.21-SPONSORSHIP AGREEMENT",
+   "company": "MERCATAINC",
+   "contract_type": "Marketing/Reseller/Sponsorship",
+   "department": "Sales",
+   "owner": "Hector Salinas",
+   "date": "1999-07-12",
+   "date_source": "agreement_date"
+  },
+  "HAL-2018-0032": {
+   "cuad_title": "MERITLIFEINSURANCECO_06_19_2020-EX-10.(XIV)-MASTER SERVICES AGREEMENT",
+   "company": "MERITLIFEINSURANCECO",
+   "contract_type": "Services/Consulting",
+   "department": "Procurement",
+   "owner": "Carlos Mendes",
+   "date": "2018-09-24",
+   "date_source": "agreement_date"
+  },
+  "HAL-2020-0029": {
+   "cuad_title": "MFAFINANCIAL,INC_07_06_2020-EX-99.D-JOINT FILING AGREEMENT",
+   "company": "MFAFINANCIALINC",
+   "contract_type": "Other",
+   "department": "Legal",
+   "owner": "Odette Girard",
+   "date": "2020-07-06",
+   "date_source": "agreement_date"
+  },
+  "HAL-2010-0008": {
+   "cuad_title": "MIDDLEBROOKPHARMACEUTICALS,INC_03_18_2010-EX-10.1-PROMOTION AGREEMENT",
+   "company": "MIDDLEBROOKPHARMACEUTICALSINC",
+   "contract_type": "Marketing/Reseller/Sponsorship",
+   "department": "Sales",
+   "owner": "Oscar Lindqvist",
+   "date": "2010-02-03",
+   "date_source": "agreement_date"
+  },
+  "HAL-2018-0033": {
+   "cuad_title": "MJBIOTECH,INC_12_06_2018-EX-99.01-JOINT VENTURE AGREEMENT",
+   "company": "MJBIOTECHINC",
+   "contract_type": "Joint Venture/Collaboration",
+   "department": "R&D",
+   "owner": "Mara Stein",
+   "date": "2018-11-27",
+   "date_source": "agreement_date"
+  },
+  "HAL-2011-0008": {
+   "cuad_title": "MOELIS_CO_03_24_2014-EX-10.19-STRATEGIC ALLIANCE AGREEMENT",
+   "company": "MOELISCO",
+   "contract_type": "Joint Venture/Collaboration",
+   "department": "R&D",
+   "owner": "Pablo Navarro",
+   "date": "2011-12-27",
+   "date_source": "agreement_date"
+  },
+  "HAL-2000-0010": {
+   "cuad_title": "MOSSIMOINC_04_14_2000-EX-10.14-ENDORSEMENT AGREEMENT",
+   "company": "MOSSIMOINC",
+   "contract_type": "Marketing/Reseller/Sponsorship",
+   "department": "Sales",
+   "owner": "Felix Brandt",
+   "date": "2000-01-01",
+   "date_source": "agreement_date"
+  },
+  "HAL-2003-0005": {
+   "cuad_title": "MOVADOGROUPINC_04_30_2003-EX-10.28-ENDORSEMENT AGREEMENT",
+   "company": "MOVADOGROUPINC",
+   "contract_type": "Marketing/Reseller/Sponsorship",
+   "department": "Sales",
+   "owner": "Liam O'Connell",
+   "date": "2003-04-04",
+   "date_source": "agreement_date"
+  },
+  "HAL-2015-0010": {
+   "cuad_title": "MPLXLP_06_17_2015-EX-10.1-TRANSPORTATION SERVICES AGREEMENT",
+   "company": "MPLXLP",
+   "contract_type": "Services/Consulting",
+   "department": "Procurement",
+   "owner": "Kenji Watanabe",
+   "date": "2015-06-11",
+   "date_source": "agreement_date"
+  },
+  "HAL-1998-0014": {
+   "cuad_title": "MRSFIELDSORIGINALCOOKIESINC_01_29_1998-EX-10-FRANCHISE AGREEMENT",
+   "company": "MRSFIELDSORIGINALCOOKIESINC",
+   "contract_type": "Franchise",
+   "department": "Sales",
+   "owner": "Isla Fraser",
+   "date": "1998-05-20",
+   "date_source": "filing_year"
+  },
+  "HAL-2007-0008": {
+   "cuad_title": "MSCIINC_02_28_2008-EX-10.10-",
+   "company": "MSCIINC",
+   "contract_type": "Other",
+   "department": "Legal",
+   "owner": "Renata Silva",
+   "date": "2007-11-20",
+   "date_source": "agreement_date"
+  },
+  "HAL-2004-0010": {
+   "cuad_title": "MTITECHNOLOGYCORP_11_16_2004-EX-10.102-Reseller Agreement Premier Addendum",
+   "company": "MTITECHNOLOGYCORP",
+   "contract_type": "Marketing/Reseller/Sponsorship",
+   "department": "Sales",
+   "owner": "Chloe Nakamura",
+   "date": "2004-09-29",
+   "date_source": "effective_date"
+  },
+  "HAL-2018-0034": {
+   "cuad_title": "Magenta Therapeutics, Inc. - Master Development and Manufacturing Agreement",
+   "company": "MAGENTATHERAPEUTICSINC",
+   "contract_type": "Supply/Manufacturing",
+   "department": "Procurement",
+   "owner": "Nora Haugen",
+   "date": "2018-02-13",
+   "date_source": "agreement_date"
+  },
+  "HAL-2014-0015": {
+   "cuad_title": "MetLife, Inc. - Remarketing Agreement",
+   "company": "METLIFEINC",
+   "contract_type": "Marketing/Reseller/Sponsorship",
+   "department": "Sales",
+   "owner": "Hector Salinas",
+   "date": "2014-08-26",
+   "date_source": "agreement_date"
+  },
+  "HAL-2016-0014": {
+   "cuad_title": "Microgenics Corporation - Collaborative Development and Commercialization Agreement",
+   "company": "MICROGENICSCORPORATION",
+   "contract_type": "Joint Venture/Collaboration",
+   "department": "R&D",
+   "owner": "Pablo Navarro",
+   "date": "2016-04-26",
+   "date_source": "agreement_date"
+  },
+  "HAL-2008-0003": {
+   "cuad_title": "MidwestEnergyEmissionsCorp_20080604_8-K_EX-10.2_3093976_EX-10.2_Content License Agreement",
+   "company": "MIDWESTENERGYEMISSIONSCORP",
+   "contract_type": "License",
+   "department": "R&D",
+   "owner": "Amara Obi",
+   "date": "2008-06-02",
+   "date_source": "agreement_date"
+  },
+  "HAL-2017-0011": {
+   "cuad_title": "Monsanto Company - SECOND A_R EXCLUSIVE AGENCY AND MARKETING AGREEMENT ",
+   "company": "MONSANTOCOMPANY",
+   "contract_type": "Marketing/Reseller/Sponsorship",
+   "department": "Legal",
+   "owner": "Henrik Dahl",
+   "date": "2017-08-31",
+   "date_source": "agreement_date"
+  },
+  "HAL-2019-0033": {
+   "cuad_title": "MorganStanleyDirectLendingFund_20191119_10-12GA_EX-10.5_11898508_EX-10.5_Trademark License Agreement",
+   "company": "MORGANSTANLEYDIRECTLENDINGFUND",
+   "contract_type": "License",
+   "department": "R&D",
+   "owner": "Thea Madsen",
+   "date": "2019-07-23",
+   "date_source": "filing_year"
+  },
+  "HAL-2003-0006": {
+   "cuad_title": "MphaseTechnologiesInc_20030911_10-K_EX-10.15_1560667_EX-10.15_Co-Branding Agreement",
+   "company": "MPHASETECHNOLOGIESINC",
+   "contract_type": "Marketing/Reseller/Sponsorship",
+   "department": "Sales",
+   "owner": "Rosa Delgado",
+   "date": "2003-01-21",
+   "date_source": "agreement_date"
+  },
+  "HAL-2013-0007": {
+   "cuad_title": "MusclepharmCorp_20170208_10-KA_EX-10.38_9893581_EX-10.38_Co-Branding Agreement",
+   "company": "MUSCLEPHARMCORP",
+   "contract_type": "Marketing/Reseller/Sponsorship",
+   "department": "Sales",
+   "owner": "Nadia Haddad",
+   "date": "2013-07-26",
+   "date_source": "agreement_date"
+  },
+  "HAL-1997-0006": {
+   "cuad_title": "N2KINC_10_16_1997-EX-10.16-SPONSORSHIP AGREEMENT",
+   "company": "N2KINC",
+   "contract_type": "Marketing/Reseller/Sponsorship",
+   "department": "Sales",
+   "owner": "Rosa Delgado",
+   "date": "1997-09-23",
+   "date_source": "agreement_date"
+  },
+  "HAL-2005-0012": {
+   "cuad_title": "NANOPHASETECHNOLOGIESCORP_11_01_2005-EX-99.1-DISTRIBUTOR AGREEMENT",
+   "company": "NANOPHASETECHNOLOGIESCORP",
+   "contract_type": "Distribution",
+   "department": "Sales",
+   "owner": "Oscar Lindqvist",
+   "date": "2005-10-24",
+   "date_source": "agreement_date"
+  },
+  "HAL-1996-0002": {
+   "cuad_title": "NATIONALPROCESSINGINC_07_18_1996-EX-10.4-SPONSORSHIP AGREEMENT",
+   "company": "NATIONALPROCESSINGINC",
+   "contract_type": "Marketing/Reseller/Sponsorship",
+   "department": "Sales",
+   "owner": "Isla Fraser",
+   "date": "1996-06-30",
+   "date_source": "effective_date"
+  },
+  "HAL-2020-0030": {
+   "cuad_title": "NELNETINC_04_08_2020-EX-1-JOINT FILING AGREEMENT",
+   "company": "NELNETINC",
+   "contract_type": "Other",
+   "department": "Legal",
+   "owner": "Gabriela Ortiz",
+   "date": "2020-03-27",
+   "date_source": "agreement_date"
+  },
+  "HAL-2005-0013": {
+   "cuad_title": "NEOMEDIATECHNOLOGIESINC_12_15_2005-EX-16.1-DISTRIBUTOR AGREEMENT",
+   "company": "NEOMEDIATECHNOLOGIESINC",
+   "contract_type": "Distribution",
+   "department": "Sales",
+   "owner": "Felix Brandt",
+   "date": "2005-06-04",
+   "date_source": "filing_year"
+  },
+  "HAL-1999-0019": {
+   "cuad_title": "NEONSYSTEMSINC_03_01_1999-EX-10.5-DISTRIBUTOR AGREEMENT_Amendment",
+   "company": "NEONSYSTEMSINC",
+   "contract_type": "Distribution",
+   "department": "Sales",
+   "owner": "Priya Raman",
+   "date": "1999-01-01",
+   "date_source": "agreement_date"
+  },
+  "HAL-1996-0003": {
+   "cuad_title": "NEONSYSTEMSINC_03_01_1999-EX-10.5-DISTRIBUTOR AGREEMENT_New",
+   "company": "NEONSYSTEMSINC",
+   "contract_type": "Distribution",
+   "department": "Sales",
+   "owner": "Sven Eklund",
+   "date": "1996-01-01",
+   "date_source": "agreement_date"
+  },
+  "HAL-1998-0015": {
+   "cuad_title": "NETGEAR,INC_04_21_2003-EX-10.16- AMENDMENT #2 TO THE DISTRIBUTION AGREEMENT",
+   "company": "NETGEARINC",
+   "contract_type": "Distribution",
+   "department": "Sales",
+   "owner": "Quentin Bell",
+   "date": "1998-07-15",
+   "date_source": "agreement_date"
+  },
+  "HAL-1996-0004": {
+   "cuad_title": "NETGEAR,INC_04_21_2003-EX-10.16-AMENDMENT TO THE DISTRIBUTOR AGREEMENT BETWEEN INGRAM MICRO AND NETGEAR",
+   "company": "NETGEARINC",
+   "contract_type": "Distribution",
+   "department": "Sales",
+   "owner": "Daniel Okafor",
+   "date": "1996-10-01",
+   "date_source": "agreement_date"
+  },
+  "HAL-1996-0005": {
+   "cuad_title": "NETGEAR,INC_04_21_2003-EX-10.16-DISTRIBUTOR AGREEMENT",
+   "company": "NETGEARINC",
+   "contract_type": "Distribution",
+   "department": "Sales",
+   "owner": "Jamal Whitfield",
+   "date": "1996-11-05",
+   "date_source": "agreement_date"
+  },
+  "HAL-1997-0007": {
+   "cuad_title": "NETGROCERINC_07_31_1998-EX-10.15-SPONSORSHIP AGREEMENT",
+   "company": "NETGROCERINC",
+   "contract_type": "Marketing/Reseller/Sponsorship",
+   "department": "Sales",
+   "owner": "Felix Brandt",
+   "date": "1997-12-15",
+   "date_source": "agreement_date"
+  },
+  "HAL-2001-0005": {
+   "cuad_title": "NETZEEINC_11_14_2002-EX-10.3-MAINTENANCE AGREEMENT",
+   "company": "NETZEEINC",
+   "contract_type": "Services/Consulting",
+   "department": "Procurement",
+   "owner": "Sofia Lund",
+   "date": "2001-03-01",
+   "date_source": "effective_date"
+  },
+  "HAL-2001-0006": {
+   "cuad_title": "NEXSTARFINANCEHOLDINGSINC_03_27_2002-EX-10.26-OUTSOURCING AGREEMENT",
+   "company": "NEXSTARFINANCEHOLDINGSINC",
+   "contract_type": "Outsourcing",
+   "department": "Procurement",
+   "owner": "Bianca Rossi",
+   "date": "2001-11-28",
+   "date_source": "agreement_date"
+  },
+  "HAL-2002-0005": {
+   "cuad_title": "NICELTD_06_26_2003-EX-4.5-OUTSOURCING AGREEMENT",
+   "company": "NICELTD",
+   "contract_type": "Outsourcing",
+   "department": "Procurement",
+   "owner": "Sofia Lund",
+   "date": "2002-01-21",
+   "date_source": "agreement_date"
+  },
+  "HAL-2019-0034": {
+   "cuad_title": "NOVOINTEGRATEDSCIENCES,INC_12_23_2019-EX-10.1-JOINT VENTURE AGREEMENT",
+   "company": "NOVOINTEGRATEDSCIENCESINC",
+   "contract_type": "Joint Venture/Collaboration",
+   "department": "R&D",
+   "owner": "Esther Cohen",
+   "date": "2019-12-19",
+   "date_source": "agreement_date"
+  },
+  "HAL-2018-0035": {
+   "cuad_title": "NUVEEN - REMARKETING AGREEMENT",
+   "company": "NUVEEN",
+   "contract_type": "Marketing/Reseller/Sponsorship",
+   "department": "Sales",
+   "owner": "Sven Eklund",
+   "date": "2018-08-04",
+   "date_source": "simulated"
+  },
+  "HAL-1998-0016": {
+   "cuad_title": "NYLIACVARIABLEANNUITYSEPARATEACCOUNTIII_04_10_2020-EX-99.8.KK-SERVICE AGREEMENT",
+   "company": "NYLIACVARIABLEANNUITYSEPARATEACCOUNTIII",
+   "contract_type": "Services/Consulting",
+   "department": "Procurement",
+   "owner": "Paula Greco",
+   "date": "1998-01-01",
+   "date_source": "agreement_date"
+  },
+  "HAL-2015-0011": {
+   "cuad_title": "NakedBrandGroupInc_20150731_POS AM (on S-1)_EX-10.75_9196027_EX-10.75_Endorsement Agreement",
+   "company": "NAKEDBRANDGROUPINC",
+   "contract_type": "Marketing/Reseller/Sponsorship",
+   "department": "Sales",
+   "owner": "Felix Brandt",
+   "date": "2015-06-15",
+   "date_source": "agreement_date"
+  },
+  "HAL-1999-0020": {
+   "cuad_title": "NeoformaInc_19991202_S-1A_EX-10.26_5224521_EX-10.26_Co-Branding Agreement",
+   "company": "NEOFORMAINC",
+   "contract_type": "Marketing/Reseller/Sponsorship",
+   "department": "Sales",
+   "owner": "Isla Fraser",
+   "date": "1999-11-19",
+   "date_source": "agreement_date"
+  },
+  "HAL-2018-0036": {
+   "cuad_title": "NeuroboPharmaceuticalsInc_20190903_S-4_EX-10.36_11802165_EX-10.36_Manufacturing Agreement_ Supply Agreement",
+   "company": "NEUROBOPHARMACEUTICALSINC",
+   "contract_type": "Supply/Manufacturing",
+   "department": "Procurement",
+   "owner": "Paula Greco",
+   "date": "2018-09-28",
+   "date_source": "agreement_date"
+  },
+  "HAL-2020-0031": {
+   "cuad_title": "NlsPharmaceuticsLtd_20200228_F-1_EX-10.14_12029046_EX-10.14_Development Agreement",
+   "company": "NLSPHARMACEUTICSLTD",
+   "contract_type": "Development",
+   "department": "Legal",
+   "owner": "Pavel Kral",
+   "date": "2020-02-27",
+   "date_source": "filing_year"
+  },
+  "HAL-2020-0032": {
+   "cuad_title": "NmfSlfIInc_20200115_10-12GA_EX-10.5_11946987_EX-10.5_Trademark License Agreement",
+   "company": "NMFSLFIINC",
+   "contract_type": "License",
+   "department": "R&D",
+   "owner": "Benedikt Roth",
+   "date": "2020-02-19",
+   "date_source": "filing_year"
+  },
+  "HAL-2018-0037": {
+   "cuad_title": "OAKTREECAPITALGROUP,LLC_03_02_2020-EX-10.8-Services Agreement",
+   "company": "OAKTREECAPITALGROUPLLC",
+   "contract_type": "Services/Consulting",
+   "department": "Procurement",
+   "owner": "Tomas Vlach",
+   "date": "2018-09-25",
+   "date_source": "agreement_date"
+  },
+  "HAL-2000-0011": {
+   "cuad_title": "OASYSMOBILE,INC_07_05_2001-EX-10.17-OUTSOURCING AGREEMENT",
+   "company": "OASYSMOBILEINC",
+   "contract_type": "Outsourcing",
+   "department": "Procurement",
+   "owner": "Carlos Mendes",
+   "date": "2000-07-31",
+   "date_source": "agreement_date"
+  },
+  "HAL-2007-0009": {
+   "cuad_title": "OFGBANCORP_03_28_2007-EX-10.23-OUTSOURCING AGREEMENT",
+   "company": "OFGBANCORP",
+   "contract_type": "Outsourcing",
+   "department": "Procurement",
+   "owner": "Dana Kowalski",
+   "date": "2007-01-26",
+   "date_source": "agreement_date"
+  },
+  "HAL-2015-0012": {
+   "cuad_title": "OLDAPIWIND-DOWNLTD_01_08_2016-EX-1.3-AGENCY AGREEMENT1",
+   "company": "OLDAPIWINDDOWNLTD",
+   "contract_type": "Marketing/Reseller/Sponsorship",
+   "department": "Sales",
+   "owner": "Nadia Haddad",
+   "date": "2015-05-21",
+   "date_source": "agreement_date"
+  },
+  "HAL-2016-0015": {
+   "cuad_title": "OLDAPIWIND-DOWNLTD_01_08_2016-EX-1.3-AGENCY AGREEMENT2",
+   "company": "OLDAPIWINDDOWNLTD",
+   "contract_type": "Marketing/Reseller/Sponsorship",
+   "department": "Sales",
+   "owner": "Hector Salinas",
+   "date": "2016-10-20",
+   "date_source": "filing_year"
+  },
+  "HAL-2004-0011": {
+   "cuad_title": "OMINTO,INC_03_29_2004-EX-10-RESELLER AGREEMENT",
+   "company": "OMINTOINC",
+   "contract_type": "Marketing/Reseller/Sponsorship",
+   "department": "Sales",
+   "owner": "Mei Tanaka",
+   "date": "2004-03-19",
+   "date_source": "agreement_date"
+  },
+  "HAL-2006-0010": {
+   "cuad_title": "ON2TECHNOLOGIES,INC_11_17_2006-EX-10.3-SUPPORT AND MAINTENANCE AGREEMENT",
+   "company": "ON2TECHNOLOGIESINC",
+   "contract_type": "Services/Consulting",
+   "department": "Procurement",
+   "owner": "Tomas Vlach",
+   "date": "2006-08-15",
+   "date_source": "filing_year"
+  },
+  "HAL-2009-0008": {
+   "cuad_title": "ON4COMMUNICATIONSINC_07_02_2009-EX-10.1-PROMOTION AGREEMENT",
+   "company": "ON4COMMUNICATIONSINC",
+   "contract_type": "Marketing/Reseller/Sponsorship",
+   "department": "Sales",
+   "owner": "Jamal Whitfield",
+   "date": "2009-06-29",
+   "date_source": "agreement_date"
+  },
+  "HAL-2020-0033": {
+   "cuad_title": "ONEMAINHOLDINGS,INC_02_20_2020-EX-99.D-JOINT FILING AGREEMENT",
+   "company": "ONEMAINHOLDINGSINC",
+   "contract_type": "Other",
+   "department": "Legal",
+   "owner": "Bruno Costa",
+   "date": "2020-02-20",
+   "date_source": "agreement_date"
+  },
+  "HAL-2019-0035": {
+   "cuad_title": "OPERALTD_04_30_2020-EX-4.14-SERVICE AGREEMENT",
+   "company": "OPERALTD",
+   "contract_type": "Services/Consulting",
+   "department": "Procurement",
+   "owner": "Dana Kowalski",
+   "date": "2019-04-01",
+   "date_source": "agreement_date"
+  },
+  "HAL-2000-0012": {
+   "cuad_title": "OPTIMIZEDTRANSPORTATIONMANAGEMENT,INC_07_26_2000-EX-6.6-DISTRIBUTOR AGREEMENT",
+   "company": "OPTIMIZEDTRANSPORTATIONMANAGEMENTINC",
+   "contract_type": "Distribution",
+   "department": "Sales",
+   "owner": "Grace Lindholm",
+   "date": "2000-04-15",
+   "date_source": "effective_date"
+  },
+  "HAL-2007-0010": {
+   "cuad_title": "ORBSATCORP_08_17_2007-EX-7.3-STRATEGIC ALLIANCE AGREEMENT",
+   "company": "ORBSATCORP",
+   "contract_type": "Joint Venture/Collaboration",
+   "department": "R&D",
+   "owner": "Camille Laurent",
+   "date": "2007-11-07",
+   "date_source": "filing_year"
+  },
+  "HAL-2020-0034": {
+   "cuad_title": "OTISWORLDWIDECORP_04_03_2020-EX-10.4-INTELLECTUAL PROPERTY AGREEMENT by and among UNITED TECHNOLOGIES CORPORATION, OTIS WORLDWIDE CORPORATION and CARRIER ~1",
+   "company": "OTISWORLDWIDECORP",
+   "contract_type": "License",
+   "department": "R&D",
+   "owner": "Farid Karimi",
+   "date": "2020-04-02",
+   "date_source": "agreement_date"
+  },
+  "HAL-2000-0013": {
+   "cuad_title": "PACIFICSYSTEMSCONTROLTECHNOLOGYINC_08_24_2000-EX-10.53-SPONSORSHIP AGREEMENT",
+   "company": "PACIFICSYSTEMSCONTROLTECHNOLOGYINC",
+   "contract_type": "Marketing/Reseller/Sponsorship",
+   "department": "Sales",
+   "owner": "Felix Brandt",
+   "date": "2000-04-14",
+   "date_source": "agreement_date"
+  },
+  "HAL-2009-0009": {
+   "cuad_title": "PACIRA PHARMACEUTICALS, INC. - A_R STRATEGIC LICENSING, DISTRIBUTION AND MARKETING AGREEMENT ",
+   "company": "PACIRAPHARMACEUTICALSINC",
+   "contract_type": "Distribution",
+   "department": "Legal",
+   "owner": "Odette Girard",
+   "date": "2009-10-15",
+   "date_source": "agreement_date"
+  },
+  "HAL-2017-0012": {
+   "cuad_title": "PANDIONTHERAPEUTICSHOLDCOLLC_05_22_2020-EX-10.17-CONSULTING AGREEMENT",
+   "company": "PANDIONTHERAPEUTICSHOLDCOLLC",
+   "contract_type": "Services/Consulting",
+   "department": "Procurement",
+   "owner": "Paula Greco",
+   "date": "2017-03-27",
+   "date_source": "agreement_date"
+  },
+  "HAL-2018-0038": {
+   "cuad_title": "PAXMEDICA,INC_07_02_2020-EX-10.12-Master Service Agreement",
+   "company": "PAXMEDICAINC",
+   "contract_type": "Services/Consulting",
+   "department": "Procurement",
+   "owner": "Hannah Brooks",
+   "date": "2018-05-25",
+   "date_source": "agreement_date"
+  },
+  "HAL-2020-0035": {
+   "cuad_title": "PFSFUNDS_06_26_2020-EX-99.H OTH MAT CONT-SERVICES AGREEMENT",
+   "company": "PFSFUNDS",
+   "contract_type": "Services/Consulting",
+   "department": "Procurement",
+   "owner": "Julia Moreau",
+   "date": "2020-06-24",
+   "date_source": "agreement_date"
+  },
+  "HAL-2009-0010": {
+   "cuad_title": "PHLVARIABLEINSURANCECOCT_08_17_2009-EX-10.1-STRATEGIC ALLIANCE AGREEMENT",
+   "company": "PHLVARIABLEINSURANCECOCT",
+   "contract_type": "Joint Venture/Collaboration",
+   "department": "R&D",
+   "owner": "Hiroshi Mori",
+   "date": "2009-12-28",
+   "date_source": "filing_year"
+  },
+  "HAL-2015-0013": {
+   "cuad_title": "PHREESIA,INC_05_28_2019-EX-10.18-STRATEGIC ALLIANCE AGREEMENT",
+   "company": "PHREESIAINC",
+   "contract_type": "Joint Venture/Collaboration",
+   "department": "R&D",
+   "owner": "Thea Madsen",
+   "date": "2015-12-10",
+   "date_source": "agreement_date"
+  },
+  "HAL-2016-0016": {
+   "cuad_title": "PLAYAHOTELS_RESORTSNV_03_14_2017-EX-10.22-STRATEGIC ALLIANCE AGREEMENT (Hyatt Ziva Cancun)",
+   "company": "PLAYAHOTELSRESORTSNV",
+   "contract_type": "Joint Venture/Collaboration",
+   "department": "R&D",
+   "owner": "Greta Svensson",
+   "date": "2016-12-14",
+   "date_source": "agreement_date"
+  },
+  "HAL-2020-0036": {
+   "cuad_title": "PRECIGEN,INC_01_22_2020-EX-99.1-JOINT FILING AGREEMENT",
+   "company": "PRECIGENINC",
+   "contract_type": "Other",
+   "department": "Legal",
+   "owner": "Eva Lindgren",
+   "date": "2020-07-04",
+   "date_source": "filing_year"
+  },
+  "HAL-2020-0037": {
+   "cuad_title": "PREMIERBIOMEDICALINC_05_14_2020-EX-10.2-INTELLECTUAL PROPERTY AGREEMENT",
+   "company": "PREMIERBIOMEDICALINC",
+   "contract_type": "License",
+   "department": "R&D",
+   "owner": "Esther Cohen",
+   "date": "2020-05-12",
+   "date_source": "agreement_date"
+  },
+  "HAL-2006-0011": {
+   "cuad_title": "PRIMEENERGYRESOURCESCORP_04_02_2007-EX-10.28-COMPLETION AND LIQUIDITY MAINTENANCE AGREEMENT",
+   "company": "PRIMEENERGYRESOURCESCORP",
+   "contract_type": "Services/Consulting",
+   "department": "Legal",
+   "owner": "Francis Doyle",
+   "date": "2006-06-29",
+   "date_source": "agreement_date"
+  },
+  "HAL-2017-0013": {
+   "cuad_title": "PROFOUNDMEDICALCORP_08_29_2019-EX-4.5-SUPPLY AGREEMENT",
+   "company": "PROFOUNDMEDICALCORP",
+   "contract_type": "Supply/Manufacturing",
+   "department": "Procurement",
+   "owner": "Ursula Keller",
+   "date": "2017-07-31",
+   "date_source": "agreement_date"
+  },
+  "HAL-1997-0008": {
+   "cuad_title": "PROLONGINTERNATIONALCORP_03_23_1998-EX-10.16-SPONSORSHIP AGREEMENT",
+   "company": "PROLONGINTERNATIONALCORP",
+   "contract_type": "Marketing/Reseller/Sponsorship",
+   "department": "Sales",
+   "owner": "Sven Eklund",
+   "date": "1997-12-19",
+   "date_source": "agreement_date"
+  },
+  "HAL-2005-0014": {
+   "cuad_title": "PacificapEntertainmentHoldingsInc_20051115_8-KA_EX-1.01_4300894_EX-1.01_Content License Agreement",
+   "company": "PACIFICAPENTERTAINMENTHOLDINGSINC",
+   "contract_type": "License",
+   "department": "R&D",
+   "owner": "Olga Ivanova",
+   "date": "2005-11-03",
+   "date_source": "agreement_date"
+  },
+  "HAL-2020-0038": {
+   "cuad_title": "PalmerSquareCapitalBdcInc_20200116_10-12GA_EX-10.6_11949289_EX-10.6_Trademark License Agreement",
+   "company": "PALMERSQUARECAPITALBDCINC",
+   "contract_type": "License",
+   "department": "R&D",
+   "owner": "Mara Stein",
+   "date": "2020-02-15",
+   "date_source": "filing_year"
+  },
+  "HAL-2019-0036": {
+   "cuad_title": "PapaJohnsInternationalInc_20190617_8-K_EX-10.1_11707365_EX-10.1_Endorsement Agreement",
+   "company": "PAPAJOHNSINTERNATIONALINC",
+   "contract_type": "Marketing/Reseller/Sponsorship",
+   "department": "Sales",
+   "owner": "Quentin Bell",
+   "date": "2019-03-15",
+   "date_source": "agreement_date"
+  },
+  "HAL-1999-0021": {
+   "cuad_title": "PaperexchangeComInc_20000322_S-1A_EX-10.4_5202103_EX-10.4_Co-Branding Agreement",
+   "company": "PAPEREXCHANGECOMINC",
+   "contract_type": "Marketing/Reseller/Sponsorship",
+   "department": "Sales",
+   "owner": "Oscar Lindqvist",
+   "date": "1999-09-30",
+   "date_source": "effective_date"
+  },
+  "HAL-2016-0017": {
+   "cuad_title": "ParatekPharmaceuticalsInc_20170505_10-KA_EX-10.29_10323872_EX-10.29_Outsourcing Agreement",
+   "company": "PARATEKPHARMACEUTICALSINC",
+   "contract_type": "Outsourcing",
+   "department": "Legal",
+   "owner": "Bruno Costa",
+   "date": "2016-12-30",
+   "date_source": "agreement_date"
+  },
+  "HAL-2008-0004": {
+   "cuad_title": "PareteumCorp_20081001_8-K_EX-99.1_2654808_EX-99.1_Hosting Agreement",
+   "company": "PARETEUMCORP",
+   "contract_type": "Services/Consulting",
+   "department": "Procurement",
+   "owner": "Ivan Sokolov",
+   "date": "2008-07-24",
+   "date_source": "filing_year"
+  },
+  "HAL-1996-0006": {
+   "cuad_title": "PcquoteComInc_19990721_S-1A_EX-10.11_6377149_EX-10.11_Co-Branding Agreement1",
+   "company": "PCQUOTECOMINC",
+   "contract_type": "Marketing/Reseller/Sponsorship",
+   "department": "Legal",
+   "owner": "Henrik Dahl",
+   "date": "1996-10-11",
+   "date_source": "agreement_date"
+  },
+  "HAL-1996-0007": {
+   "cuad_title": "PcquoteComInc_19990721_S-1A_EX-10.11_6377149_EX-10.11_Co-Branding Agreement2",
+   "company": "PCQUOTECOMINC",
+   "contract_type": "Marketing/Reseller/Sponsorship",
+   "department": "Sales",
+   "owner": "Sven Eklund",
+   "date": "1996-12-09",
+   "date_source": "agreement_date"
+  },
+  "HAL-1998-0017": {
+   "cuad_title": "PcquoteComInc_19990721_S-1A_EX-10.11_6377149_EX-10.11_Co-Branding Agreement3",
+   "company": "PCQUOTECOMINC",
+   "contract_type": "Marketing/Reseller/Sponsorship",
+   "department": "Sales",
+   "owner": "Alice Marlow",
+   "date": "1998-02-23",
+   "date_source": "agreement_date"
+  },
+  "HAL-2020-0039": {
+   "cuad_title": "PelicanDeliversInc_20200211_S-1_EX-10.3_11975895_EX-10.3_Development Agreement1",
+   "company": "PELICANDELIVERSINC",
+   "contract_type": "Development",
+   "department": "R&D",
+   "owner": "Benedikt Roth",
+   "date": "2020-11-27",
+   "date_source": "filing_year"
+  },
+  "HAL-2018-0039": {
+   "cuad_title": "PelicanDeliversInc_20200211_S-1_EX-10.3_11975895_EX-10.3_Development Agreement2",
+   "company": "PELICANDELIVERSINC",
+   "contract_type": "Development",
+   "department": "R&D",
+   "owner": "Farid Karimi",
+   "date": "2018-12-03",
+   "date_source": "agreement_date"
+  },
+  "HAL-2015-0014": {
+   "cuad_title": "PenntexMidstreamPartnersLp_20150416_S-1A_EX-10.4_9042833_EX-10.4_Transportation Agreement",
+   "company": "PENNTEXMIDSTREAMPARTNERSLP",
+   "contract_type": "Services/Consulting",
+   "department": "Procurement",
+   "owner": "Omar Farouk",
+   "date": "2015-04-14",
+   "date_source": "agreement_date"
+  },
+  "HAL-2011-0009": {
+   "cuad_title": "PerformanceSportsBrandsInc_20110909_S-1_EX-10.10_7220214_EX-10.10_Endorsement Agreement",
+   "company": "PERFORMANCESPORTSBRANDSINC",
+   "contract_type": "Marketing/Reseller/Sponsorship",
+   "department": "Sales",
+   "owner": "Felix Brandt",
+   "date": "2011-02-21",
+   "date_source": "agreement_date"
+  },
+  "HAL-2015-0015": {
+   "cuad_title": "PfHospitalityGroupInc_20150923_10-12G_EX-10.1_9266710_EX-10.1_Franchise Agreement1",
+   "company": "PFHOSPITALITYGROUPINC",
+   "contract_type": "Franchise",
+   "department": "Sales",
+   "owner": "Priya Raman",
+   "date": "2015-10-14",
+   "date_source": "filing_year"
+  },
+  "HAL-2015-0016": {
+   "cuad_title": "PfHospitalityGroupInc_20150923_10-12G_EX-10.1_9266710_EX-10.1_Franchise Agreement3",
+   "company": "PFHOSPITALITYGROUPINC",
+   "contract_type": "Franchise",
+   "department": "Sales",
+   "owner": "Katya Novak",
+   "date": "2015-02-16",
+   "date_source": "filing_year"
+  },
+  "HAL-2012-0010": {
+   "cuad_title": "PharmagenInc_20120803_8-KA_EX-10.1_7693204_EX-10.1_Endorsement Agreement",
+   "company": "PHARMAGENINC",
+   "contract_type": "Marketing/Reseller/Sponsorship",
+   "department": "Sales",
+   "owner": "Daniel Okafor",
+   "date": "2012-02-20",
+   "date_source": "agreement_date"
+  },
+  "HAL-2020-0040": {
+   "cuad_title": "PhasebioPharmaceuticalsInc_20200330_10-K_EX-10.21_12086810_EX-10.21_Development Agreement",
+   "company": "PHASEBIOPHARMACEUTICALSINC",
+   "contract_type": "Development",
+   "department": "R&D",
+   "owner": "Kavita Joshi",
+   "date": "2020-01-09",
+   "date_source": "agreement_date"
+  },
+  "HAL-2009-0011": {
+   "cuad_title": "PhoenixNewMediaLtd_20110421_F-1_EX-10.17_6958322_EX-10.17_Content License Agreement",
+   "company": "PHOENIXNEWMEDIALTD",
+   "contract_type": "License",
+   "department": "R&D",
+   "owner": "Pablo Navarro",
+   "date": "2009-11-24",
+   "date_source": "agreement_date"
+  },
+  "HAL-2017-0014": {
+   "cuad_title": "PhotronicsInc_20171219_10-QA_EX-10.28_10982650_EX-10.28_Outsourcing Agreement",
+   "company": "PHOTRONICSINC",
+   "contract_type": "Outsourcing",
+   "department": "Procurement",
+   "owner": "Marcus Webb",
+   "date": "2017-05-16",
+   "date_source": "agreement_date"
+  },
+  "HAL-2008-0005": {
+   "cuad_title": "PlayboyEnterprisesInc_20090220_10-QA_EX-10.2_4091580_EX-10.2_Content License Agreement_ Marketing Agreement_ Sales-Purchase Agreement1",
+   "company": "PLAYBOYENTERPRISESINC",
+   "contract_type": "Marketing/Reseller/Sponsorship",
+   "department": "Sales",
+   "owner": "Rosa Delgado",
+   "date": "2008-01-15",
+   "date_source": "agreement_date"
+  },
+  "HAL-2009-0012": {
+   "cuad_title": "PlayboyEnterprisesInc_20090220_10-QA_EX-10.2_4091580_EX-10.2_Content License Agreement_ Marketing Agreement_ Sales-Purchase Agreement2",
+   "company": "PLAYBOYENTERPRISESINC",
+   "contract_type": "Marketing/Reseller/Sponsorship",
+   "department": "Legal",
+   "owner": "Iris Vandenberg",
+   "date": "2009-01-15",
+   "date_source": "filing_year"
+  },
+  "HAL-2020-0041": {
+   "cuad_title": "PrecheckHealthServicesInc_20200320_8-K_EX-99.2_12070169_EX-99.2_Distributor Agreement",
+   "company": "PRECHECKHEALTHSERVICESINC",
+   "contract_type": "Distribution",
+   "department": "Sales",
+   "owner": "Mei Tanaka",
+   "date": "2020-03-19",
+   "date_source": "agreement_date"
+  },
+  "HAL-2014-0016": {
+   "cuad_title": "Principal Life Insurance Company - Broker Dealer Marketing and Servicing Agreement",
+   "company": "PRINCIPALLIFEINSURANCECOMPANY",
+   "contract_type": "Marketing/Reseller/Sponsorship",
+   "department": "Sales",
+   "owner": "Oscar Lindqvist",
+   "date": "2014-01-22",
+   "date_source": "simulated"
+  },
+  "HAL-2017-0015": {
+   "cuad_title": "PrudentialBancorpInc_20170606_8-K_EX-10.4_10474434_EX-10.4_Endorsement Agreement",
+   "company": "PRUDENTIALBANCORPINC",
+   "contract_type": "Marketing/Reseller/Sponsorship",
+   "department": "Sales",
+   "owner": "Grace Lindholm",
+   "date": "2017-06-01",
+   "date_source": "agreement_date"
+  },
+  "HAL-2020-0042": {
+   "cuad_title": "QBIOMEDINC_04_08_2020-EX-99.1-JOINT FILING AGREEMENT",
+   "company": "QBIOMEDINC",
+   "contract_type": "Other",
+   "department": "Legal",
+   "owner": "Umberto Conti",
+   "date": "2020-04-08",
+   "date_source": "agreement_date"
+  },
+  "HAL-2015-0017": {
+   "cuad_title": "QIWI_06_16_2017-EX-99.(D)(2)-COOPERATION AGREEMENT",
+   "company": "QIWI",
+   "contract_type": "Joint Venture/Collaboration",
+   "department": "R&D",
+   "owner": "Olga Ivanova",
+   "date": "2015-06-02",
+   "date_source": "agreement_date"
+  },
+  "HAL-2019-0037": {
+   "cuad_title": "Quaker Chemical Corporation - NON COMPETITION AND NON SOLICITATION AGREEMENT",
+   "company": "QUAKERCHEMICALCORPORATION",
+   "contract_type": "Other",
+   "department": "Legal",
+   "owner": "Gabriela Ortiz",
+   "date": "2019-08-01",
+   "date_source": "agreement_date"
+  },
+  "HAL-2009-0013": {
+   "cuad_title": "QuantumGroupIncFl_20090120_8-K_EX-99.2_3672910_EX-99.2_Hosting Agreement",
+   "company": "QUANTUMGROUPINCFL",
+   "contract_type": "Services/Consulting",
+   "department": "Procurement",
+   "owner": "Julia Moreau",
+   "date": "2009-05-18",
+   "date_source": "filing_year"
+  },
+  "HAL-2007-0011": {
+   "cuad_title": "REGANHOLDINGCORP_03_31_2008-EX-10-LICENSE AND HOSTING AGREEMENT",
+   "company": "REGANHOLDINGCORP",
+   "contract_type": "License",
+   "department": "R&D",
+   "owner": "Pablo Navarro",
+   "date": "2007-10-17",
+   "date_source": "agreement_date"
+  },
+  "HAL-2013-0008": {
+   "cuad_title": "REWALKROBOTICSLTD_07_10_2014-EX-10.2-STRATEGIC ALLIANCE AGREEMENT",
+   "company": "REWALKROBOTICSLTD",
+   "contract_type": "Joint Venture/Collaboration",
+   "department": "R&D",
+   "owner": "Viktor Horvat",
+   "date": "2013-09-24",
+   "date_source": "agreement_date"
+  },
+  "HAL-2020-0043": {
+   "cuad_title": "RISEEDUCATIONCAYMANLTD_04_17_2020-EX-4.23-SERVICE AGREEMENT",
+   "company": "RISEEDUCATIONCAYMANLTD",
+   "contract_type": "Services/Consulting",
+   "department": "Procurement",
+   "owner": "Sofia Lund",
+   "date": "2020-04-23",
+   "date_source": "filing_year"
+  },
+  "HAL-2020-0044": {
+   "cuad_title": "RMRGROUPINC_01_22_2020-EX-99.1-JOINT FILING AGREEMENT",
+   "company": "RMRGROUPINC",
+   "contract_type": "Other",
+   "department": "Legal",
+   "owner": "Nils Andersen",
+   "date": "2020-01-22",
+   "date_source": "agreement_date"
+  },
+  "HAL-2019-0038": {
+   "cuad_title": "ROCKYMOUNTAINCHOCOLATEFACTORY,INC_12_23_2019-EX-10.2-STRATEGIC ALLIANCE AGREEMENT",
+   "company": "ROCKYMOUNTAINCHOCOLATEFACTORYINC",
+   "contract_type": "Joint Venture/Collaboration",
+   "department": "Legal",
+   "owner": "David Leclerc",
+   "date": "2019-12-20",
+   "date_source": "agreement_date"
+  },
+  "HAL-2007-0012": {
+   "cuad_title": "RUBIOSRESTAURANTSINC_03_31_2008-EX-10.75-SPONSORSHIP AGREEMENT",
+   "company": "RUBIOSRESTAURANTSINC",
+   "contract_type": "Marketing/Reseller/Sponsorship",
+   "department": "Sales",
+   "owner": "Daniel Okafor",
+   "date": "2007-11-01",
+   "date_source": "effective_date"
+  },
+  "HAL-1999-0022": {
+   "cuad_title": "RaeSystemsInc_20001114_10-Q_EX-10.57_2631790_EX-10.57_Co-Branding Agreement",
+   "company": "RAESYSTEMSINC",
+   "contract_type": "Marketing/Reseller/Sponsorship",
+   "department": "Sales",
+   "owner": "Elena Petrova",
+   "date": "1999-11-05",
+   "date_source": "agreement_date"
+  },
+  "HAL-2000-0014": {
+   "cuad_title": "RandWorldwideInc_20010402_8-KA_EX-10.2_2102464_EX-10.2_Co-Branding Agreement",
+   "company": "RANDWORLDWIDEINC",
+   "contract_type": "Marketing/Reseller/Sponsorship",
+   "department": "Sales",
+   "owner": "Jamal Whitfield",
+   "date": "2000-11-14",
+   "date_source": "agreement_date"
+  },
+  "HAL-2015-0018": {
+   "cuad_title": "RangeResourcesLouisianaInc_20150417_8-K_EX-10.5_9045501_EX-10.5_Transportation Agreement",
+   "company": "RANGERESOURCESLOUISIANAINC",
+   "contract_type": "Services/Consulting",
+   "department": "Procurement",
+   "owner": "Ivan Sokolov",
+   "date": "2015-04-14",
+   "date_source": "agreement_date"
+  },
+  "HAL-2017-0016": {
+   "cuad_title": "RareElementResourcesLtd_20171019_SC 13D_EX-99.4_10897534_EX-99.4_Intellectual Property Agreement",
+   "company": "RAREELEMENTRESOURCESLTD",
+   "contract_type": "License",
+   "department": "R&D",
+   "owner": "Pablo Navarro",
+   "date": "2017-10-02",
+   "date_source": "agreement_date"
+  },
+  "HAL-2019-0039": {
+   "cuad_title": "ReedsInc_20191113_10-Q_EX-10.4_11888303_EX-10.4_Development Agreement",
+   "company": "REEDSINC",
+   "contract_type": "Development",
+   "department": "R&D",
+   "owner": "Hiroshi Mori",
+   "date": "2019-10-11",
+   "date_source": "agreement_date"
+  },
+  "HAL-2011-0010": {
+   "cuad_title": "Reinsurance Group of America, Incorporated - A_R REMARKETING  AGREEMENT",
+   "company": "REINSURANCEGROUPOFAMERICAINCORPORATED",
+   "contract_type": "Marketing/Reseller/Sponsorship",
+   "department": "Sales",
+   "owner": "Elena Petrova",
+   "date": "2011-02-15",
+   "date_source": "agreement_date"
+  },
+  "HAL-2008-0006": {
+   "cuad_title": "RemarkHoldingsInc_20081114_10-Q_EX-10.24_2895649_EX-10.24_Content License Agreement",
+   "company": "REMARKHOLDINGSINC",
+   "contract_type": "License",
+   "department": "R&D",
+   "owner": "Viktor Horvat",
+   "date": "2008-09-17",
+   "date_source": "agreement_date"
+  },
+  "HAL-2018-0040": {
+   "cuad_title": "RevolutionMedicinesInc_20200117_S-1_EX-10.1_11948417_EX-10.1_Development Agreement",
+   "company": "REVOLUTIONMEDICINESINC",
+   "contract_type": "Development",
+   "department": "R&D",
+   "owner": "Esther Cohen",
+   "date": "2018-06-08",
+   "date_source": "agreement_date"
+  },
+  "HAL-2019-0040": {
+   "cuad_title": "ReynoldsConsumerProductsInc_20191115_S-1_EX-10.18_11896469_EX-10.18_Supply Agreement",
+   "company": "REYNOLDSCONSUMERPRODUCTSINC",
+   "contract_type": "Supply/Manufacturing",
+   "department": "Procurement",
+   "owner": "Ivan Sokolov",
+   "date": "2019-11-01",
+   "date_source": "agreement_date"
+  },
+  "HAL-2020-0045": {
+   "cuad_title": "ReynoldsConsumerProductsInc_20200121_S-1A_EX-10.22_11948918_EX-10.22_Service Agreement",
+   "company": "REYNOLDSCONSUMERPRODUCTSINC",
+   "contract_type": "Services/Consulting",
+   "department": "Procurement",
+   "owner": "Rafael Duarte",
+   "date": "2020-07-11",
+   "date_source": "filing_year"
+  },
+  "HAL-2015-0019": {
+   "cuad_title": "RgcResourcesInc_20151216_8-K_EX-10.3_9372751_EX-10.3_Franchise Agreement",
+   "company": "RGCRESOURCESINC",
+   "contract_type": "Franchise",
+   "department": "Sales",
+   "owner": "Alice Marlow",
+   "date": "2015-11-17",
+   "date_source": "agreement_date"
+  },
+  "HAL-2016-0018": {
+   "cuad_title": "RitterPharmaceuticalsInc_20200313_S-4A_EX-10.54_12055220_EX-10.54_Development Agreement",
+   "company": "RITTERPHARMACEUTICALSINC",
+   "contract_type": "Development",
+   "department": "R&D",
+   "owner": "Jonas Berg",
+   "date": "2016-05-01",
+   "date_source": "agreement_date"
+  },
+  "HAL-2009-0014": {
+   "cuad_title": "SANDRIDGEENERGYINC_08_06_2009-EX-10.6-OPERATIONS AND MAINTENANCE AGREEMENT",
+   "company": "SANDRIDGEENERGYINC",
+   "contract_type": "Services/Consulting",
+   "department": "Procurement",
+   "owner": "Tomas Vlach",
+   "date": "2009-06-30",
+   "date_source": "agreement_date"
+  },
+  "HAL-2019-0041": {
+   "cuad_title": "SCOUTCAMINC_05_12_2020-EX-10.22-SERVICES AGREEMENT",
+   "company": "SCOUTCAMINC",
+   "contract_type": "Services/Consulting",
+   "department": "Procurement",
+   "owner": "Paula Greco",
+   "date": "2019-04-01",
+   "date_source": "agreement_date"
+  },
+  "HAL-2013-0009": {
+   "cuad_title": "SEASPINEHOLDINGSCORP_10_10_2018-EX-10.1-SUPPLY AGREEMENT",
+   "company": "SEASPINEHOLDINGSCORP",
+   "contract_type": "Supply/Manufacturing",
+   "department": "Procurement",
+   "owner": "Omar Farouk",
+   "date": "2013-05-15",
+   "date_source": "agreement_date"
+  },
+  "HAL-2012-0011": {
+   "cuad_title": "SECURIANFUNDSTRUST_05_01_2012-EX-99.28.H.9-NET INVESTMENT INCOME MAINTENANCE AGREEMENT",
+   "company": "SECURIANFUNDSTRUST",
+   "contract_type": "Services/Consulting",
+   "department": "Procurement",
+   "owner": "Lena Fischer",
+   "date": "2012-05-01",
+   "date_source": "agreement_date"
+  },
+  "HAL-2018-0041": {
+   "cuad_title": "SENMIAOTECHNOLOGYLTD_02_19_2019-EX-10.5-Collaboration Agreement",
+   "company": "SENMIAOTECHNOLOGYLTD",
+   "contract_type": "Joint Venture/Collaboration",
+   "department": "R&D",
+   "owner": "Stefan Weiss",
+   "date": "2018-12-17",
+   "date_source": "agreement_date"
+  },
+  "HAL-2011-0011": {
+   "cuad_title": "SEPARATEACCOUNTIIOFAGL_05_02_2011-EX-99.(J)(4)-UNCONDITIONAL CAPITAL MAINTENANCE AGREEMENT",
+   "company": "SEPARATEACCOUNTIIOFAGL",
+   "contract_type": "Services/Consulting",
+   "department": "Procurement",
+   "owner": "Kenji Watanabe",
+   "date": "2011-03-30",
+   "date_source": "agreement_date"
+  },
+  "HAL-2009-0015": {
+   "cuad_title": "SFGFINANCIALCORP_05_12_2009-EX-10.1-SOFTWARE LICENSE AND MAINTENANCE AGREEMENT",
+   "company": "SFGFINANCIALCORP",
+   "contract_type": "License",
+   "department": "R&D",
+   "owner": "Hiroshi Mori",
+   "date": "2009-04-27",
+   "date_source": "agreement_date"
+  },
+  "HAL-2017-0017": {
+   "cuad_title": "SIBANNAC,INC_12_04_2017-EX-2.1-Strategic Alliance Agreement",
+   "company": "SIBANNACINC",
+   "contract_type": "Joint Venture/Collaboration",
+   "department": "R&D",
+   "owner": "Hiroshi Mori",
+   "date": "2017-11-30",
+   "date_source": "agreement_date"
+  },
+  "HAL-2020-0046": {
+   "cuad_title": "SLINGERBAGINC_05_27_2020-EX-10.7-CONSULTING AGREEMENT",
+   "company": "SLINGERBAGINC",
+   "contract_type": "Services/Consulting",
+   "department": "Procurement",
+   "owner": "Paula Greco",
+   "date": "2020-07-02",
+   "date_source": "filing_year"
+  },
+  "HAL-2000-0015": {
+   "cuad_title": "SLOVAKWIRELESSFINANCECOBV_03_28_2001-EX-4.(B)(II).3-Maintenance and support contract for SICAP(R) modules",
+   "company": "SLOVAKWIRELESSFINANCECOBV",
+   "contract_type": "Services/Consulting",
+   "department": "Procurement",
+   "owner": "Marcus Webb",
+   "date": "2000-10-06",
+   "date_source": "effective_date"
+  },
+  "HAL-2005-0015": {
+   "cuad_title": "SMITHELECTRICVEHICLESCORP_04_04_2012-EX-10.26-FLEET MAINTENANCE AGREEMENT",
+   "company": "SMITHELECTRICVEHICLESCORP",
+   "contract_type": "Services/Consulting",
+   "department": "Procurement",
+   "owner": "Emil Hartmann",
+   "date": "2005-10-13",
+   "date_source": "agreement_date"
+  },
+  "HAL-2019-0042": {
+   "cuad_title": "SOLUTIONSVENDINGINTERNATIONAL,INC_03_31_2020-EX1A-1 UNDR AGMT-SERVICES AGREEMENT",
+   "company": "SOLUTIONSVENDINGINTERNATIONALINC",
+   "contract_type": "Services/Consulting",
+   "department": "Procurement",
+   "owner": "Bianca Rossi",
+   "date": "2019-08-19",
+   "date_source": "agreement_date"
+  },
+  "HAL-1996-0008": {
+   "cuad_title": "SONUSCORP_03_12_1997-EX-10.11-SPONSORSHIP AGREEMENT",
+   "company": "SONUSCORP",
+   "contract_type": "Marketing/Reseller/Sponsorship",
+   "department": "Sales",
+   "owner": "Sven Eklund",
+   "date": "1996-03-13",
+   "date_source": "agreement_date"
+  },
+  "HAL-2002-0006": {
+   "cuad_title": "SPARKLINGSPRINGWATERHOLDINGSLTD_07_03_2002-EX-10.13-SOFTWARE LICENSE AND MAINTENANCE AGREEMENT",
+   "company": "SPARKLINGSPRINGWATERHOLDINGSLTD",
+   "contract_type": "License",
+   "department": "R&D",
+   "owner": "Olga Ivanova",
+   "date": "2002-06-28",
+   "date_source": "filing_year"
+  },
+  "HAL-2020-0047": {
+   "cuad_title": "SPHERE3DCORP_06_24_2020-EX-10.12-CONSULTING AGREEMENT",
+   "company": "SPHERE3DCORP",
+   "contract_type": "Services/Consulting",
+   "department": "Legal",
+   "owner": "Odette Girard",
+   "date": "2020-06-01",
+   "date_source": "agreement_date"
+  },
+  "HAL-2009-0016": {
+   "cuad_title": "SPIENERGYCO,LTD_03_09_2011-EX-99.5-OPERATIONS AND MAINTENANCE AGREEMENT",
+   "company": "SPIENERGYCOLTD",
+   "contract_type": "Services/Consulting",
+   "department": "Legal",
+   "owner": "Eva Lindgren",
+   "date": "2009-12-11",
+   "date_source": "agreement_date"
+  },
+  "HAL-2014-0017": {
+   "cuad_title": "SPIENERGYCO,LTD_07_10_2014-EX-10-Cooperation Agreement of 50MWp Photovoltaic Grid-connected Power Generation Project in Yangqiao of~1",
+   "company": "SPIENERGYCOLTD",
+   "contract_type": "Joint Venture/Collaboration",
+   "department": "R&D",
+   "owner": "Esther Cohen",
+   "date": "2014-06-25",
+   "date_source": "agreement_date"
+  },
+  "HAL-2020-0048": {
+   "cuad_title": "SPOKHOLDINGS,INC_06_19_2020-EX-10.1-COOPERATION AGREEMENT",
+   "company": "SPOKHOLDINGSINC",
+   "contract_type": "Joint Venture/Collaboration",
+   "department": "Legal",
+   "owner": "Iris Vandenberg",
+   "date": "2020-06-18",
+   "date_source": "agreement_date"
+  },
+  "HAL-1997-0009": {
+   "cuad_title": "SPORTHALEYINC_09_29_1997-EX-10.2-10-ENDORSEMENT AGREEMENT",
+   "company": "SPORTHALEYINC",
+   "contract_type": "Marketing/Reseller/Sponsorship",
+   "department": "Sales",
+   "owner": "Chloe Nakamura",
+   "date": "1997-06-20",
+   "date_source": "filing_year"
+  },
+  "HAL-2020-0049": {
+   "cuad_title": "SPRINGBANKPHARMACEUTICALS,INC_04_08_2020-EX-99.A-JOINT FILING AGREEMENT",
+   "company": "SPRINGBANKPHARMACEUTICALSINC",
+   "contract_type": "Other",
+   "department": "Legal",
+   "owner": "Samuel Adler",
+   "date": "2020-04-07",
+   "date_source": "agreement_date"
+  },
+  "HAL-1999-0023": {
+   "cuad_title": "STAMPSCOMINC_06_24_1999-EX-10.18-SPONSORSHIP AGREEMENT",
+   "company": "STAMPSCOMINC",
+   "contract_type": "Marketing/Reseller/Sponsorship",
+   "department": "Sales",
+   "owner": "Katya Novak",
+   "date": "1999-05-14",
+   "date_source": "agreement_date"
+  },
+  "HAL-1998-0018": {
+   "cuad_title": "STARTECGLOBALCOMMUNICATIONSCORP_11_16_1998-EX-10.30-CONSTRUCTION AND MAINTENANCE AGREEMENT",
+   "company": "STARTECGLOBALCOMMUNICATIONSCORP",
+   "contract_type": "Services/Consulting",
+   "department": "Procurement",
+   "owner": "Paula Greco",
+   "date": "1998-09-02",
+   "date_source": "agreement_date"
+  },
+  "HAL-2014-0018": {
+   "cuad_title": "STWRESOURCESHOLDINGCORP_08_06_2014-EX-10.1-COOPERATION AGREEMENT",
+   "company": "STWRESOURCESHOLDINGCORP",
+   "contract_type": "Joint Venture/Collaboration",
+   "department": "R&D",
+   "owner": "Hiroshi Mori",
+   "date": "2014-09-02",
+   "date_source": "filing_year"
+  },
+  "HAL-2015-0020": {
+   "cuad_title": "SUCAMPOPHARMACEUTICALS,INC_11_04_2015-EX-10.2-STRATEGIC ALLIANCE AGREEMENT",
+   "company": "SUCAMPOPHARMACEUTICALSINC",
+   "contract_type": "Joint Venture/Collaboration",
+   "department": "R&D",
+   "owner": "Jonas Berg",
+   "date": "2015-08-26",
+   "date_source": "agreement_date"
+  },
+  "HAL-1997-0010": {
+   "cuad_title": "SUMMAFOURINC_06_19_1998-EX-10.3-SOFTWARE LICENSE AND MAINTENANCE AGREEMENT",
+   "company": "SUMMAFOURINC",
+   "contract_type": "License",
+   "department": "R&D",
+   "owner": "Camille Laurent",
+   "date": "1997-08-04",
+   "date_source": "agreement_date"
+  },
+  "HAL-2006-0012": {
+   "cuad_title": "SUNTRONCORP_05_17_2006-EX-10.22-MAINTENANCE AGREEMENT",
+   "company": "SUNTRONCORP",
+   "contract_type": "Services/Consulting",
+   "department": "Procurement",
+   "owner": "Dana Kowalski",
+   "date": "2006-03-28",
+   "date_source": "agreement_date"
+  },
+  "HAL-1998-0019": {
+   "cuad_title": "SYKESHEALTHPLANSERVICESINC_04_24_1998-EX-10.14-OUTSOURCING AGREEMENT",
+   "company": "SYKESHEALTHPLANSERVICESINC",
+   "contract_type": "Outsourcing",
+   "department": "Procurement",
+   "owner": "Dana Kowalski",
+   "date": "1998-01-01",
+   "date_source": "agreement_date"
+  },
+  "HAL-2017-0018": {
+   "cuad_title": "SalesforcecomInc_20171122_10-Q_EX-10.1_10961535_EX-10.1_Reseller Agreement",
+   "company": "SALESFORCECOMINC",
+   "contract_type": "Marketing/Reseller/Sponsorship",
+   "department": "Sales",
+   "owner": "Alice Marlow",
+   "date": "2017-08-06",
+   "date_source": "filing_year"
+  },
+  "HAL-2019-0043": {
+   "cuad_title": "ScansourceInc_20190509_10-Q_EX-10.2_11661422_EX-10.2_Distributor Agreement",
+   "company": "SCANSOURCEINC",
+   "contract_type": "Distribution",
+   "department": "Legal",
+   "owner": "Bruno Costa",
+   "date": "2019-02-04",
+   "date_source": "agreement_date"
+  },
+  "HAL-2007-0013": {
+   "cuad_title": "ScansourceInc_20190822_10-K_EX-10.38_11793958_EX-10.38_Distributor Agreement1",
+   "company": "SCANSOURCEINC",
+   "contract_type": "Distribution",
+   "department": "Sales",
+   "owner": "Liam O'Connell",
+   "date": "2007-01-22",
+   "date_source": "agreement_date"
+  },
+  "HAL-2019-0044": {
+   "cuad_title": "ScansourceInc_20190822_10-K_EX-10.38_11793958_EX-10.38_Distributor Agreement2",
+   "company": "SCANSOURCEINC",
+   "contract_type": "Distribution",
+   "department": "Sales",
+   "owner": "Nadia Haddad",
+   "date": "2019-07-05",
+   "date_source": "filing_year"
+  },
+  "HAL-2019-0045": {
+   "cuad_title": "ScansourceInc_20190822_10-K_EX-10.39_11793959_EX-10.39_Distributor Agreement",
+   "company": "SCANSOURCEINC",
+   "contract_type": "Distribution",
+   "department": "Sales",
+   "owner": "Felix Brandt",
+   "date": "2019-10-22",
+   "date_source": "filing_year"
+  },
+  "HAL-2019-0046": {
+   "cuad_title": "SigaTechnologiesInc_20190603_8-K_EX-10.1_11695818_EX-10.1_Promotion Agreement",
+   "company": "SIGATECHNOLOGIESINC",
+   "contract_type": "Marketing/Reseller/Sponsorship",
+   "department": "Sales",
+   "owner": "Tara Whitcomb",
+   "date": "2019-05-31",
+   "date_source": "agreement_date"
+  },
+  "HAL-2017-0019": {
+   "cuad_title": "SightLife Surgical, Inc. - STRATEGIC SALES _ MARKETING AGREEMENT",
+   "company": "SIGHTLIFESURGICALINC",
+   "contract_type": "Marketing/Reseller/Sponsorship",
+   "department": "Sales",
+   "owner": "Tara Whitcomb",
+   "date": "2017-04-28",
+   "date_source": "agreement_date"
+  },
+  "HAL-2018-0042": {
+   "cuad_title": "SimplicityEsportsGamingCompany_20181130_8-K_EX-10.1_11444071_EX-10.1_Franchise Agreement",
+   "company": "SIMPLICITYESPORTSGAMINGCOMPANY",
+   "contract_type": "Franchise",
+   "department": "Sales",
+   "owner": "Priya Raman",
+   "date": "2018-11-20",
+   "date_source": "agreement_date"
+  },
+  "HAL-2017-0020": {
+   "cuad_title": "SmartRxSystemsInc_20180914_1-A_EX1A-6 MAT CTRCT_11351705_EX1A-6 MAT CTRCT_Distributor Agreement",
+   "company": "SMARTRXSYSTEMSINC",
+   "contract_type": "Distribution",
+   "department": "Sales",
+   "owner": "Elena Petrova",
+   "date": "2017-05-17",
+   "date_source": "agreement_date"
+  },
+  "HAL-2014-0019": {
+   "cuad_title": "Sonos, Inc. - Manufacturing Agreement ",
+   "company": "SONOSINC",
+   "contract_type": "Supply/Manufacturing",
+   "department": "Procurement",
+   "owner": "Ivan Sokolov",
+   "date": "2014-09-04",
+   "date_source": "agreement_date"
+  },
+  "HAL-2015-0021": {
+   "cuad_title": "SoupmanInc_20150814_8-K_EX-10.1_9230148_EX-10.1_Franchise Agreement1",
+   "company": "SOUPMANINC",
+   "contract_type": "Franchise",
+   "department": "Sales",
+   "owner": "Oscar Lindqvist",
+   "date": "2015-08-09",
+   "date_source": "filing_year"
+  },
+  "HAL-2015-0022": {
+   "cuad_title": "SoupmanInc_20150814_8-K_EX-10.1_9230148_EX-10.1_Franchise Agreement2",
+   "company": "SOUPMANINC",
+   "contract_type": "Franchise",
+   "department": "Sales",
+   "owner": "Chloe Nakamura",
+   "date": "2015-05-22",
+   "date_source": "filing_year"
+  },
+  "HAL-2015-0023": {
+   "cuad_title": "SoupmanInc_20150814_8-K_EX-10.1_9230148_EX-10.1_Franchise Agreement3",
+   "company": "SOUPMANINC",
+   "contract_type": "Franchise",
+   "department": "Sales",
+   "owner": "Jamal Whitfield",
+   "date": "2015-08-12",
+   "date_source": "filing_year"
+  },
+  "HAL-2015-0024": {
+   "cuad_title": "SoupmanInc_20150814_8-K_EX-10.1_9230148_EX-10.1_Franchise Agreement4",
+   "company": "SOUPMANINC",
+   "contract_type": "Franchise",
+   "department": "Sales",
+   "owner": "Oscar Lindqvist",
+   "date": "2015-11-14",
+   "date_source": "filing_year"
+  },
+  "HAL-2005-0016": {
+   "cuad_title": "SouthernStarEnergyInc_20051202_SB-2A_EX-9_801890_EX-9_Affiliate Agreement",
+   "company": "SOUTHERNSTARENERGYINC",
+   "contract_type": "Marketing/Reseller/Sponsorship",
+   "department": "Sales",
+   "owner": "Priya Raman",
+   "date": "2005-05-07",
+   "date_source": "filing_year"
+  },
+  "HAL-2018-0043": {
+   "cuad_title": "StaarSurgicalCompany_20180801_10-Q_EX-10.37_11289449_EX-10.37_Distributor Agreement",
+   "company": "STAARSURGICALCOMPANY",
+   "contract_type": "Distribution",
+   "department": "Sales",
+   "owner": "Liam O'Connell",
+   "date": "2018-02-08",
+   "date_source": "filing_year"
+  },
+  "HAL-1999-0024": {
+   "cuad_title": "StampscomInc_20001114_10-Q_EX-10.47_2631630_EX-10.47_Co-Branding Agreement",
+   "company": "STAMPSCOMINC",
+   "contract_type": "Marketing/Reseller/Sponsorship",
+   "department": "Sales",
+   "owner": "Jamal Whitfield",
+   "date": "1999-04-27",
+   "date_source": "agreement_date"
+  },
+  "HAL-2008-0007": {
+   "cuad_title": "SteelVaultCorp_20081224_10-K_EX-10.16_3074935_EX-10.16_Affiliate Agreement",
+   "company": "STEELVAULTCORP",
+   "contract_type": "Marketing/Reseller/Sponsorship",
+   "department": "Legal",
+   "owner": "Marta Zielinski",
+   "date": "2008-10-01",
+   "date_source": "agreement_date"
+  },
+  "HAL-2004-0012": {
+   "cuad_title": "TALCOTTRESOLUTIONLIFEINSURANCECO-SEPARATEACCOUNTTWELVE_04_30_2020-EX-99.8(L)-SERVICE AGREEMENT",
+   "company": "TALCOTTRESOLUTIONLIFEINSURANCECOSEPARATEACCOUNTTWELVE",
+   "contract_type": "Services/Consulting",
+   "department": "Procurement",
+   "owner": "Tomas Vlach",
+   "date": "2004-09-28",
+   "date_source": "agreement_date"
+  },
+  "HAL-2020-0050": {
+   "cuad_title": "TALLGRASSENERGY,LP_02_20_2020-EX-99.26-JOINT FILING AGREEMENT",
+   "company": "TALLGRASSENERGYLP",
+   "contract_type": "Other",
+   "department": "Legal",
+   "owner": "Bruno Costa",
+   "date": "2020-02-19",
+   "date_source": "agreement_date"
+  },
+  "HAL-1996-0009": {
+   "cuad_title": "TEARDROPGOLFCO_10_23_1996-EX-10.12-ENDORSEMENT AGREEMENT",
+   "company": "TEARDROPGOLFCO",
+   "contract_type": "Marketing/Reseller/Sponsorship",
+   "department": "Sales",
+   "owner": "Priya Raman",
+   "date": "1996-01-01",
+   "date_source": "effective_date"
+  },
+  "HAL-2000-0016": {
+   "cuad_title": "TELEGLOBEINTERNATIONALHOLDINGSLTD_03_29_2004-EX-10.10-CONSTRUCTION AND MAINTENANCE AGREEMENT",
+   "company": "TELEGLOBEINTERNATIONALHOLDINGSLTD",
+   "contract_type": "Services/Consulting",
+   "department": "Procurement",
+   "owner": "Julia Moreau",
+   "date": "2000-04-18",
+   "date_source": "agreement_date"
+  },
+  "HAL-2001-0007": {
+   "cuad_title": "TELKOMSALTD_01_30_2003-EX-10-LICENCE AND MAINTENANCE AGREEMENT",
+   "company": "TELKOMSALTD",
+   "contract_type": "License",
+   "department": "R&D",
+   "owner": "Hiroshi Mori",
+   "date": "2001-03-31",
+   "date_source": "agreement_date"
+  },
+  "HAL-2020-0051": {
+   "cuad_title": "THERAVANCEBIOPHARMA,INC_05_08_2020-EX-10.2-SERVICE AGREEMENT",
+   "company": "THERAVANCEBIOPHARMAINC",
+   "contract_type": "Services/Consulting",
+   "department": "Procurement",
+   "owner": "Lena Fischer",
+   "date": "2020-04-01",
+   "date_source": "agreement_date"
+  },
+  "HAL-1999-0025": {
+   "cuad_title": "TICKETSCOMINC_06_22_1999-EX-10.22-SPONSORSHIP AGREEMENT",
+   "company": "TICKETSCOMINC",
+   "contract_type": "Marketing/Reseller/Sponsorship",
+   "department": "Sales",
+   "owner": "Grace Lindholm",
+   "date": "1999-02-17",
+   "date_source": "agreement_date"
+  },
+  "HAL-2020-0052": {
+   "cuad_title": "TRANSMONTAIGNEPARTNERSLLC_03_13_2020-EX-10.9-SERVICES AGREEMENT",
+   "company": "TRANSMONTAIGNEPARTNERSLLC",
+   "contract_type": "Services/Consulting",
+   "department": "Procurement",
+   "owner": "Emil Hartmann",
+   "date": "2020-10-09",
+   "date_source": "filing_year"
+  },
+  "HAL-2017-0021": {
+   "cuad_title": "TRANSPHORM,INC_02_14_2020-EX-10.12(1)-JOINT VENTURE AGREEMENT",
+   "company": "TRANSPHORMINC",
+   "contract_type": "Joint Venture/Collaboration",
+   "department": "R&D",
+   "owner": "Benedikt Roth",
+   "date": "2017-05-23",
+   "date_source": "agreement_date"
+  },
+  "HAL-1998-0020": {
+   "cuad_title": "TRICITYBANKSHARESCORP_05_15_1998-EX-10-OUTSOURCING AGREEMENT",
+   "company": "TRICITYBANKSHARESCORP",
+   "contract_type": "Outsourcing",
+   "department": "Procurement",
+   "owner": "Omar Farouk",
+   "date": "1998-02-16",
+   "date_source": "agreement_date"
+  },
+  "HAL-1998-0021": {
+   "cuad_title": "TRIZETTOGROUPINC_08_18_1999-EX-10.17-TECHNICAL INFRASTRUCTURE MAINTENANCE AGREEMENT",
+   "company": "TRIZETTOGROUPINC",
+   "contract_type": "Services/Consulting",
+   "department": "Legal",
+   "owner": "Leon Baptiste",
+   "date": "1998-03-01",
+   "date_source": "agreement_date"
+  },
+  "HAL-2007-0014": {
+   "cuad_title": "TRUENORTHENERGYCORP_02_08_2007-EX-10.1-DEVELOPMENT AGREEMENT",
+   "company": "TRUENORTHENERGYCORP",
+   "contract_type": "Development",
+   "department": "R&D",
+   "owner": "Camille Laurent",
+   "date": "2007-01-01",
+   "date_source": "agreement_date"
+  },
+  "HAL-2014-0020": {
+   "cuad_title": "TUNIUCORP_03_06_2014-EX-10-COOPERATION AGREEMENT",
+   "company": "TUNIUCORP",
+   "contract_type": "Joint Venture/Collaboration",
+   "department": "R&D",
+   "owner": "Kavita Joshi",
+   "date": "2014-01-24",
+   "date_source": "agreement_date"
+  },
+  "HAL-2017-0022": {
+   "cuad_title": "TURNKEYCAPITAL,INC_07_20_2017-EX-1.1-Strategic Alliance Agreement",
+   "company": "TURNKEYCAPITALINC",
+   "contract_type": "Joint Venture/Collaboration",
+   "department": "R&D",
+   "owner": "Farid Karimi",
+   "date": "2017-06-30",
+   "date_source": "agreement_date"
+  },
+  "HAL-2015-0025": {
+   "cuad_title": "TcPipelinesLp_20160226_10-K_EX-99.12_9454048_EX-99.12_Transportation Agreement",
+   "company": "TCPIPELINESLP",
+   "contract_type": "Services/Consulting",
+   "department": "Procurement",
+   "owner": "Sofia Lund",
+   "date": "2015-12-14",
+   "date_source": "agreement_date"
+  },
+  "HAL-1999-0026": {
+   "cuad_title": "TheglobeComInc_19990503_S-1A_EX-10.20_5416126_EX-10.20_Co-Branding Agreement",
+   "company": "THEGLOBECOMINC",
+   "contract_type": "Marketing/Reseller/Sponsorship",
+   "department": "Sales",
+   "owner": "Isla Fraser",
+   "date": "1999-06-17",
+   "date_source": "filing_year"
+  },
+  "HAL-2019-0047": {
+   "cuad_title": "ThriventVariableInsuranceAccountB_20190701_N-6_EX-99.D(IV)_11720968_EX-99.D(IV)_Endorsement Agreement",
+   "company": "THRIVENTVARIABLEINSURANCEACCOUNTB",
+   "contract_type": "Marketing/Reseller/Sponsorship",
+   "department": "Sales",
+   "owner": "Isla Fraser",
+   "date": "2019-07-01",
+   "date_source": "agreement_date"
+  },
+  "HAL-2018-0044": {
+   "cuad_title": "TodosMedicalLtd_20190328_20-F_EX-4.10_11587157_EX-4.10_Marketing Agreement_ Reseller Agreement",
+   "company": "TODOSMEDICALLTD",
+   "contract_type": "Marketing/Reseller/Sponsorship",
+   "department": "Sales",
+   "owner": "Priya Raman",
+   "date": "2018-12-20",
+   "date_source": "agreement_date"
+  },
+  "HAL-2005-0017": {
+   "cuad_title": "TomOnlineInc_20060501_20-F_EX-4.46_749700_EX-4.46_Co-Branding Agreement",
+   "company": "TOMONLINEINC",
+   "contract_type": "Marketing/Reseller/Sponsorship",
+   "department": "Sales",
+   "owner": "Jamal Whitfield",
+   "date": "2005-08-22",
+   "date_source": "agreement_date"
+  },
+  "HAL-2006-0013": {
+   "cuad_title": "TubeMediaCorp_20060310_8-K_EX-10.1_513921_EX-10.1_Affiliate Agreement",
+   "company": "TUBEMEDIACORP",
+   "contract_type": "Marketing/Reseller/Sponsorship",
+   "department": "Sales",
+   "owner": "Katya Novak",
+   "date": "2006-03-06",
+   "date_source": "agreement_date"
+  },
+  "HAL-2003-0007": {
+   "cuad_title": "UAGHINC_04_14_2004-EX-10.18-MAINTENANCE AGREEMENT",
+   "company": "UAGHINC",
+   "contract_type": "Services/Consulting",
+   "department": "Procurement",
+   "owner": "Omar Farouk",
+   "date": "2003-07-23",
+   "date_source": "agreement_date"
+  },
+  "HAL-2013-0010": {
+   "cuad_title": "ULTRAGENYXPHARMACEUTICALINC_12_23_2013-EX-10.9-SUPPLY AGREEMENT",
+   "company": "ULTRAGENYXPHARMACEUTICALINC",
+   "contract_type": "Supply/Manufacturing",
+   "department": "Procurement",
+   "owner": "Hannah Brooks",
+   "date": "2013-02-05",
+   "date_source": "filing_year"
+  },
+  "HAL-1999-0027": {
+   "cuad_title": "UNITEDNATIONALBANCORP_03_03_1999-EX-99-Outsourcing Agreement with the BISYS Group, Inc.",
+   "company": "UNITEDNATIONALBANCORP",
+   "contract_type": "Outsourcing",
+   "department": "Procurement",
+   "owner": "Marcus Webb",
+   "date": "1999-02-18",
+   "date_source": "agreement_date"
+  },
+  "HAL-2014-0021": {
+   "cuad_title": "URSCORPNEW_03_17_2014-EX-99-COOPERATION AGREEMENT",
+   "company": "URSCORPNEW",
+   "contract_type": "Joint Venture/Collaboration",
+   "department": "R&D",
+   "owner": "Stefan Weiss",
+   "date": "2014-03-13",
+   "date_source": "agreement_date"
+  },
+  "HAL-2006-0014": {
+   "cuad_title": "USASYNTHETICFUELCORP_10_21_2010-EX-10.10-STRATEGIC ALLIANCE AGREEMENT",
+   "company": "USASYNTHETICFUELCORP",
+   "contract_type": "Joint Venture/Collaboration",
+   "department": "R&D",
+   "owner": "Mara Stein",
+   "date": "2006-12-21",
+   "date_source": "agreement_date"
+  },
+  "HAL-2005-0018": {
+   "cuad_title": "UnionDentalHoldingsInc_20050204_8-KA_EX-10_3345577_EX-10_Affiliate Agreement",
+   "company": "UNIONDENTALHOLDINGSINC",
+   "contract_type": "Marketing/Reseller/Sponsorship",
+   "department": "Legal",
+   "owner": "Samuel Adler",
+   "date": "2005-01-28",
+   "date_source": "agreement_date"
+  },
+  "HAL-2020-0053": {
+   "cuad_title": "UpjohnInc_20200121_10-12G_EX-2.6_11948692_EX-2.6_Manufacturing Agreement_ Supply Agreement",
+   "company": "UPJOHNINC",
+   "contract_type": "Supply/Manufacturing",
+   "department": "Procurement",
+   "owner": "Ivan Sokolov",
+   "date": "2020-02-15",
+   "date_source": "filing_year"
+  },
+  "HAL-2004-0013": {
+   "cuad_title": "UsioInc_20040428_SB-2_EX-10.11_1723988_EX-10.11_Affiliate Agreement 2",
+   "company": "USIOINC",
+   "contract_type": "Marketing/Reseller/Sponsorship",
+   "department": "Sales",
+   "owner": "Liam O'Connell",
+   "date": "2004-10-13",
+   "date_source": "filing_year"
+  },
+  "HAL-2002-0007": {
+   "cuad_title": "VALENCETECHNOLOGYINC_02_14_2003-EX-10-JOINT VENTURE CONTRACT",
+   "company": "VALENCETECHNOLOGYINC",
+   "contract_type": "Joint Venture/Collaboration",
+   "department": "R&D",
+   "owner": "Hiroshi Mori",
+   "date": "2002-11-08",
+   "date_source": "agreement_date"
+  },
+  "HAL-2013-0011": {
+   "cuad_title": "VAPOTHERM, INC. - Manufacturing and Supply Agreement",
+   "company": "VAPOTHERMINC",
+   "contract_type": "Supply/Manufacturing",
+   "department": "Procurement",
+   "owner": "Ursula Keller",
+   "date": "2013-01-01",
+   "date_source": "agreement_date"
+  },
+  "HAL-2014-0022": {
+   "cuad_title": "VARIABLESEPARATEACCOUNT_04_30_2014-EX-13.C-UNCONDITIONAL CAPITAL MAINTENANCE AGREEMENT",
+   "company": "VARIABLESEPARATEACCOUNT",
+   "contract_type": "Services/Consulting",
+   "department": "Procurement",
+   "owner": "Sofia Lund",
+   "date": "2014-02-18",
+   "date_source": "agreement_date"
+  },
+  "HAL-2018-0045": {
+   "cuad_title": "VAXCYTE,INC_05_22_2020-EX-10.19-SUPPLY AGREEMENT",
+   "company": "VAXCYTEINC",
+   "contract_type": "Supply/Manufacturing",
+   "department": "Procurement",
+   "owner": "Ursula Keller",
+   "date": "2018-05-29",
+   "date_source": "agreement_date"
+  },
+  "HAL-2019-0048": {
+   "cuad_title": "VEONEER,INC_02_21_2020-EX-10.11-JOINT VENTURE AGREEMENT",
+   "company": "VEONEERINC",
+   "contract_type": "Joint Venture/Collaboration",
+   "department": "R&D",
+   "owner": "Camille Laurent",
+   "date": "2019-10-30",
+   "date_source": "agreement_date"
+  },
+  "HAL-2019-0049": {
+   "cuad_title": "VERICELCORP_08_06_2019-EX-10.10-SUPPLY AGREEMENT",
+   "company": "VERICELCORP",
+   "contract_type": "Supply/Manufacturing",
+   "department": "Procurement",
+   "owner": "Omar Farouk",
+   "date": "2019-05-06",
+   "date_source": "agreement_date"
+  },
+  "HAL-2007-0015": {
+   "cuad_title": "VERSOTECHNOLOGIESINC_12_28_2007-EX-99.3-INTELLECTUAL PROPERTY AGREEMENT",
+   "company": "VERSOTECHNOLOGIESINC",
+   "contract_type": "License",
+   "department": "R&D",
+   "owner": "Jonas Berg",
+   "date": "2007-12-20",
+   "date_source": "agreement_date"
+  },
+  "HAL-2010-0009": {
+   "cuad_title": "VERTEXENERGYINC_08_14_2014-EX-10.24-OPERATION AND MAINTENANCE AGREEMENT",
+   "company": "VERTEXENERGYINC",
+   "contract_type": "Services/Consulting",
+   "department": "Procurement",
+   "owner": "Dana Kowalski",
+   "date": "2010-11-03",
+   "date_source": "agreement_date"
+  },
+  "HAL-2001-0008": {
+   "cuad_title": "VERTICALNETINC_04_01_2002-EX-10.19-MAINTENANCE AND SUPPORT AGREEMENT",
+   "company": "VERTICALNETINC",
+   "contract_type": "Services/Consulting",
+   "department": "Procurement",
+   "owner": "Bianca Rossi",
+   "date": "2001-10-09",
+   "date_source": "agreement_date"
+  },
+  "HAL-2012-0012": {
+   "cuad_title": "VIOLINMEMORYINC_12_12_2012-EX-10.14-SPONSORSHIP AGREEMENT",
+   "company": "VIOLINMEMORYINC",
+   "contract_type": "Marketing/Reseller/Sponsorship",
+   "department": "Sales",
+   "owner": "Priya Raman",
+   "date": "2012-06-13",
+   "date_source": "agreement_date"
+  },
+  "HAL-2020-0054": {
+   "cuad_title": "VIRGINGALACTICHOLDINGS,INC_04_08_2020-EX-99.1-JOINT FILING STATEMENT",
+   "company": "VIRGINGALACTICHOLDINGSINC",
+   "contract_type": "Other",
+   "department": "Legal",
+   "owner": "Henrik Dahl",
+   "date": "2020-04-08",
+   "date_source": "agreement_date"
+  },
+  "HAL-2010-0010": {
+   "cuad_title": "VIRTUALSCOPICS,INC_11_12_2010-EX-10.1-STRATEGIC ALLIANCE AGREEMENT",
+   "company": "VIRTUALSCOPICSINC",
+   "contract_type": "Joint Venture/Collaboration",
+   "department": "R&D",
+   "owner": "Esther Cohen",
+   "date": "2010-10-22",
+   "date_source": "agreement_date"
+  },
+  "HAL-2003-0008": {
+   "cuad_title": "VISIUMTECHNOLOGIES,INC_10_20_2004-EX-10.20-DISTRIBUTOR AGREEMENT",
+   "company": "VISIUMTECHNOLOGIESINC",
+   "contract_type": "Distribution",
+   "department": "Sales",
+   "owner": "Liam O'Connell",
+   "date": "2003-04-07",
+   "date_source": "agreement_date"
+  },
+  "HAL-1998-0022": {
+   "cuad_title": "VITAMINSHOPPECOMINC_09_13_1999-EX-10.26-SPONSORSHIP AGREEMENT",
+   "company": "VITAMINSHOPPECOMINC",
+   "contract_type": "Marketing/Reseller/Sponsorship",
+   "department": "Sales",
+   "owner": "Rosa Delgado",
+   "date": "1998-09-23",
+   "date_source": "agreement_date"
+  },
+  "HAL-2017-0023": {
+   "cuad_title": "VIVINT SOLAR, INC. - NON-COMPETITION AGREEMENT",
+   "company": "VIVINTSOLARINC",
+   "contract_type": "Other",
+   "department": "Legal",
+   "owner": "Eva Lindgren",
+   "date": "2017-08-16",
+   "date_source": "agreement_date"
+  },
+  "HAL-2015-0026": {
+   "cuad_title": "VNUE,INC_07_10_2015-EX-10.1-SPONSORSHIP AGREEMENT",
+   "company": "VNUEINC",
+   "contract_type": "Marketing/Reseller/Sponsorship",
+   "department": "Sales",
+   "owner": "Daniel Okafor",
+   "date": "2015-06-23",
+   "date_source": "agreement_date"
+  },
+  "HAL-2020-0055": {
+   "cuad_title": "VerizonAbsLlc_20200123_8-K_EX-10.4_11952335_EX-10.4_Service Agreement",
+   "company": "VERIZONABSLLC",
+   "contract_type": "Services/Consulting",
+   "department": "Procurement",
+   "owner": "Ursula Keller",
+   "date": "2020-01-29",
+   "date_source": "agreement_date"
+  },
+  "HAL-2020-0056": {
+   "cuad_title": "VertexEnergyInc_20200113_8-K_EX-10.1_11943624_EX-10.1_Marketing Agreement",
+   "company": "VERTEXENERGYINC",
+   "contract_type": "Marketing/Reseller/Sponsorship",
+   "department": "Sales",
+   "owner": "Isla Fraser",
+   "date": "2020-01-10",
+   "date_source": "agreement_date"
+  },
+  "HAL-2019-0050": {
+   "cuad_title": "VgrabCommunicationsInc_20200129_10-K_EX-10.33_11958828_EX-10.33_Development Agreement",
+   "company": "VGRABCOMMUNICATIONSINC",
+   "contract_type": "Development",
+   "department": "Legal",
+   "owner": "Leon Baptiste",
+   "date": "2019-03-05",
+   "date_source": "agreement_date"
+  },
+  "HAL-2016-0019": {
+   "cuad_title": "VirtuosoSurgicalInc_20191227_1-A_EX1A-6 MAT CTRCT_11933379_EX1A-6 MAT CTRCT_License Agreement",
+   "company": "VIRTUOSOSURGICALINC",
+   "contract_type": "License",
+   "department": "R&D",
+   "owner": "Olga Ivanova",
+   "date": "2016-05-03",
+   "date_source": "agreement_date"
+  },
+  "HAL-2018-0046": {
+   "cuad_title": "VitalibisInc_20180316_8-K_EX-10.2_11100168_EX-10.2_Hosting Agreement",
+   "company": "VITALIBISINC",
+   "contract_type": "Services/Consulting",
+   "department": "Procurement",
+   "owner": "Lena Fischer",
+   "date": "2018-04-28",
+   "date_source": "filing_year"
+  },
+  "HAL-2015-0027": {
+   "cuad_title": "VnueInc_20150914_8-K_EX-10.1_9259571_EX-10.1_Promotion Agreement",
+   "company": "VNUEINC",
+   "contract_type": "Marketing/Reseller/Sponsorship",
+   "department": "Sales",
+   "owner": "Liam O'Connell",
+   "date": "2015-09-10",
+   "date_source": "agreement_date"
+  },
+  "HAL-2003-0009": {
+   "cuad_title": "WARNERCHILCOTTPLC_12_31_2003-EX-4.36-DEVELOPMENT AGREEMENT",
+   "company": "WARNERCHILCOTTPLC",
+   "contract_type": "Development",
+   "department": "R&D",
+   "owner": "Dmitri Volkov",
+   "date": "2003-01-13",
+   "date_source": "filing_year"
+  },
+  "HAL-1999-0028": {
+   "cuad_title": "WARNINGMANAGEMENTSERVICESINC_12_10_1999-EX-10-ENDORSEMENT AGREEMENT",
+   "company": "WARNINGMANAGEMENTSERVICESINC",
+   "contract_type": "Marketing/Reseller/Sponsorship",
+   "department": "Sales",
+   "owner": "Oscar Lindqvist",
+   "date": "1999-05-31",
+   "date_source": "agreement_date"
+  },
+  "HAL-2010-0011": {
+   "cuad_title": "WASTE2ENERGYHOLDINGS,INC_06_03_2010-EX-10.2-STRATEGIC ALLIANCE AGREEMENT",
+   "company": "WASTE2ENERGYHOLDINGSINC",
+   "contract_type": "Joint Venture/Collaboration",
+   "department": "Legal",
+   "owner": "Gabriela Ortiz",
+   "date": "2010-05-19",
+   "date_source": "agreement_date"
+  },
+  "HAL-2000-0017": {
+   "cuad_title": "WEBHELPCOMINC_03_22_2000-EX-10.8-HOSTING AGREEMENT",
+   "company": "WEBHELPCOMINC",
+   "contract_type": "Services/Consulting",
+   "department": "Procurement",
+   "owner": "Aaron Pike",
+   "date": "2000-11-21",
+   "date_source": "filing_year"
+  },
+  "HAL-2006-0015": {
+   "cuad_title": "WELLSFARGOMORTGAGEBACKEDSECURITIES2006-6TRUST_05_11_2006-EX-10.3-Yield Maintenance Agreement",
+   "company": "WELLSFARGOMORTGAGEBACKEDSECURITIES20066TRUST",
+   "contract_type": "Services/Consulting",
+   "department": "Legal",
+   "owner": "Karin Sommer",
+   "date": "2006-04-27",
+   "date_source": "agreement_date"
+  },
+  "HAL-2006-0016": {
+   "cuad_title": "WESTERN COPPER - NON-COMPETITION AGREEMENT",
+   "company": "WESTERNCOPPER",
+   "contract_type": "Other",
+   "department": "Legal",
+   "owner": "Eva Lindgren",
+   "date": "2006-05-03",
+   "date_source": "agreement_date"
+  },
+  "HAL-2011-0012": {
+   "cuad_title": "WHITESMOKE,INC_11_08_2011-EX-10.26-PROMOTION AND DISTRIBUTION AGREEMENT",
+   "company": "WHITESMOKEINC",
+   "contract_type": "Distribution",
+   "department": "Sales",
+   "owner": "Grace Lindholm",
+   "date": "2011-08-01",
+   "date_source": "effective_date"
+  },
+  "HAL-1999-0029": {
+   "cuad_title": "WOMENSGOLFUNLIMITEDINC_03_29_2000-EX-10.13-ENDORSEMENT AGREEMENT",
+   "company": "WOMENSGOLFUNLIMITEDINC",
+   "contract_type": "Marketing/Reseller/Sponsorship",
+   "department": "Legal",
+   "owner": "Samuel Adler",
+   "date": "1999-10-13",
+   "date_source": "agreement_date"
+  },
+  "HAL-2000-0018": {
+   "cuad_title": "WOMENSGOLFUNLIMITEDINC_03_29_2000-EX-10.13-ENDORSEMENT AGREEMENT - Intellectual Property Rights                 Confidentiality and Non-Use Obligations Agreement",
+   "company": "WOMENSGOLFUNLIMITEDINC",
+   "contract_type": "Marketing/Reseller/Sponsorship",
+   "department": "Sales",
+   "owner": "Hector Salinas",
+   "date": "2000-04-19",
+   "date_source": "filing_year"
+  },
+  "HAL-2005-0019": {
+   "cuad_title": "WORLDWIDESTRATEGIESINC_11_02_2005-EX-10-RESELLER AGREEMENT",
+   "company": "WORLDWIDESTRATEGIESINC",
+   "contract_type": "Marketing/Reseller/Sponsorship",
+   "department": "Sales",
+   "owner": "Tara Whitcomb",
+   "date": "2005-06-25",
+   "date_source": "filing_year"
+  },
+  "HAL-2019-0051": {
+   "cuad_title": "WPPPLC_04_30_2020-EX-4.28-SERVICE AGREEMENT",
+   "company": "WPPPLC",
+   "contract_type": "Services/Consulting",
+   "department": "Legal",
+   "owner": "Eva Lindgren",
+   "date": "2019-10-01",
+   "date_source": "agreement_date"
+  },
+  "HAL-2006-0017": {
+   "cuad_title": "WatchitMediaInc_20061201_8-K_EX-10.1_4148672_EX-10.1_Content License Agreement",
+   "company": "WATCHITMEDIAINC",
+   "contract_type": "License",
+   "department": "R&D",
+   "owner": "Stefan Weiss",
+   "date": "2006-09-01",
+   "date_source": "effective_date"
+  },
+  "HAL-2019-0052": {
+   "cuad_title": "WaterNowInc_20191120_10-Q_EX-10.12_11900227_EX-10.12_Distributor Agreement",
+   "company": "WATERNOWINC",
+   "contract_type": "Distribution",
+   "department": "Sales",
+   "owner": "Felix Brandt",
+   "date": "2019-11-12",
+   "date_source": "agreement_date"
+  },
+  "HAL-2005-0020": {
+   "cuad_title": "WebmdHealthCorp_20050908_S-1A_EX-10.7_1027007_EX-10.7_Content License Agreement",
+   "company": "WEBMDHEALTHCORP",
+   "contract_type": "License",
+   "department": "R&D",
+   "owner": "Amara Obi",
+   "date": "2005-10-01",
+   "date_source": "agreement_date"
+  },
+  "HAL-2020-0057": {
+   "cuad_title": "WestPharmaceuticalServicesInc_20200116_8-K_EX-10.1_11947529_EX-10.1_Supply Agreement",
+   "company": "WESTPHARMACEUTICALSERVICESINC",
+   "contract_type": "Supply/Manufacturing",
+   "department": "Procurement",
+   "owner": "Lena Fischer",
+   "date": "2020-01-10",
+   "date_source": "agreement_date"
+  },
+  "HAL-2005-0021": {
+   "cuad_title": "XACCT Technologies, Inc.SUPPORT AND MAINTENANCE AGREEMENT",
+   "company": "XACCTTECHNOLOGIESINCSUPPORTANDMAINTENANCEAGREEMENT",
+   "contract_type": "Services/Consulting",
+   "department": "Legal",
+   "owner": "Iris Vandenberg",
+   "date": "2005-10-11",
+   "date_source": "simulated"
+  },
+  "HAL-2012-0013": {
+   "cuad_title": "XENCORINC_10_25_2013-EX-10.24-COLLABORATION AGREEMENT (3)",
+   "company": "XENCORINC",
+   "contract_type": "Joint Venture/Collaboration",
+   "department": "Legal",
+   "owner": "Nils Andersen",
+   "date": "2012-02-10",
+   "date_source": "agreement_date"
+  },
+  "HAL-2015-0028": {
+   "cuad_title": "XLITECHNOLOGIES,INC_12_02_2015-EX-10.02-STRATEGIC ALLIANCE AGREEMENT",
+   "company": "XLITECHNOLOGIESINC",
+   "contract_type": "Joint Venture/Collaboration",
+   "department": "R&D",
+   "owner": "Camille Laurent",
+   "date": "2015-12-01",
+   "date_source": "agreement_date"
+  },
+  "HAL-2015-0029": {
+   "cuad_title": "XLITECHNOLOGIES,INC_12_11_2015-EX-10.1-Sponsorship Agreement",
+   "company": "XLITECHNOLOGIESINC",
+   "contract_type": "Marketing/Reseller/Sponsorship",
+   "department": "Sales",
+   "owner": "Liam O'Connell",
+   "date": "2015-12-01",
+   "date_source": "agreement_date"
+  },
+  "HAL-2002-0008": {
+   "cuad_title": "XYBERNAUTCORP_07_12_2002-EX-4-SPONSORSHIP AGREEMENT",
+   "company": "XYBERNAUTCORP",
+   "contract_type": "Marketing/Reseller/Sponsorship",
+   "department": "Sales",
+   "owner": "Daniel Okafor",
+   "date": "2002-05-01",
+   "date_source": "agreement_date"
+  },
+  "HAL-2001-0009": {
+   "cuad_title": "XinhuaSportsEntertainmentLtd_20070221_F-1_EX-99.4_645553_EX-99.4_Content License Agreement",
+   "company": "XINHUASPORTSENTERTAINMENTLTD",
+   "contract_type": "License",
+   "department": "R&D",
+   "owner": "Hiroshi Mori",
+   "date": "2001-12-15",
+   "date_source": "agreement_date"
+  },
+  "HAL-2018-0047": {
+   "cuad_title": "XpresspaGroupInc_20190401_10-K_EX-10.28_11599457_EX-10.28_Marketing Agreement",
+   "company": "XPRESSPAGROUPINC",
+   "contract_type": "Marketing/Reseller/Sponsorship",
+   "department": "Sales",
+   "owner": "Brian Castillo",
+   "date": "2018-11-12",
+   "date_source": "agreement_date"
+  },
+  "HAL-2014-0023": {
+   "cuad_title": "ZEBRATECHNOLOGIESCORP_04_16_2014-EX-10.1-INTELLECTUAL PROPERTY AGREEMENT",
+   "company": "ZEBRATECHNOLOGIESCORP",
+   "contract_type": "License",
+   "department": "R&D",
+   "owner": "Rhea Kapoor",
+   "date": "2014-04-14",
+   "date_source": "agreement_date"
+  },
+  "HAL-1990-0001": {
+   "cuad_title": "ZONDWINDSYSTEMPARTNERSLTDSERIES85-B_04_03_2006-EX-10-MANAGEMENT AND MAINTENANCE AGREEMENT",
+   "company": "ZONDWINDSYSTEMPARTNERSLTDSERIES85B",
+   "contract_type": "Services/Consulting",
+   "department": "Procurement",
+   "owner": "Aaron Pike",
+   "date": "1990-12-01",
+   "date_source": "agreement_date"
+  },
+  "HAL-2019-0053": {
+   "cuad_title": "ZogenixInc_20190509_10-Q_EX-10.2_11663313_EX-10.2_Distributor Agreement",
+   "company": "ZOGENIXINC",
+   "contract_type": "Distribution",
+   "department": "Legal",
+   "owner": "Pavel Kral",
+   "date": "2019-03-18",
+   "date_source": "agreement_date"
+  },
+  "HAL-2018-0048": {
+   "cuad_title": "Zounds Hearing, Inc. - MANUFACTURING DESIGN MARKETING AGREEMENT",
+   "company": "ZOUNDSHEARINGINC",
+   "contract_type": "Marketing/Reseller/Sponsorship",
+   "department": "Sales",
+   "owner": "Nadia Haddad",
+   "date": "2018-10-03",
+   "date_source": "agreement_date"
+  },
+  "HAL-2014-0024": {
+   "cuad_title": "ZtoExpressCaymanInc_20160930_F-1_EX-10.10_9752871_EX-10.10_Transportation Agreement",
+   "company": "ZTOEXPRESSCAYMANINC",
+   "contract_type": "Services/Consulting",
+   "department": "Procurement",
+   "owner": "Paula Greco",
+   "date": "2014-12-22",
+   "date_source": "agreement_date"
+  }
+ }
+}
