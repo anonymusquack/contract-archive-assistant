@@ -11,7 +11,7 @@ Before starting: read `PLAN.md` (source of truth) and `CLAUDE.md` (conventions).
 
 Rules:
 - Python only via the uv project env: `uv add`, `uv run ...`. Never use system Python, `pip install`, `sudo`, or system packages.
-- CPU-only machine (22 cores, 30 GB RAM). Size local runs for that; anything needing a GPU goes in the Kaggle notebook. For long jobs, start with a tiny run to check it works, and print progress.
+- Local machine is CPU-only (16 cores, 30 GB RAM). From Phase 4 on, model runs go to Google Colab (free T4): write the notebook in `notebooks/colab_*.ipynb`, keep library code device-agnostic, and prove the code path locally on a tiny CPU subset. You cannot run Colab; the owner does. For long jobs, start with a tiny run to check it works, and print progress.
 - Test contracts never enter training data. Use the split file from Phase 1; never build training examples, tune hyperparameters, or choose prompts on test contracts.
 - Report numbers honestly, including bad ones. Never tune on the test set.
 - No outward-facing actions: no git push, no HF Hub uploads, no Spaces, no logins. If one seems needed, stop and report.

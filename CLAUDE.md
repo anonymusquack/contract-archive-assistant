@@ -5,7 +5,7 @@ PLAN.md is the source of truth. Read it first. Learning project, not legal advic
 ## Stack
 Python 3.12 (uv), PyTorch CPU wheels, transformers, peft, trl, sentence-transformers,
 rank-bm25, FastAPI, SQLite. Front end later: React + TS + Vite + Tailwind (web/).
-Models: Qwen/Qwen3.5-0.8B (main), Qwen3.5-2B (Kaggle QLoRA), Qwen3-0.6B (fallback).
+Models: Qwen/Qwen3.5-0.8B (main), Qwen3.5-2B (Colab QLoRA), Qwen3-0.6B (fallback).
 
 ## Commands (uv only, never system python or pip)
 - `uv sync`
@@ -13,11 +13,11 @@ Models: Qwen/Qwen3.5-0.8B (main), Qwen3.5-2B (Kaggle QLoRA), Qwen3-0.6B (fallbac
 - `uv run ruff check`
 - `uv run pyright`
 - `uv run python scripts/<name>.py`
-- Add deps with `uv add`. bitsandbytes is GPU-only and lives only in the Kaggle notebook.
+- Add deps with `uv add`. bitsandbytes is GPU-only and lives only in the Colab notebooks.
 
 ## Layout
 - `src/archive_assistant/`: reusable code (ingest, index, extract, answer, evidence, ...)
-- `scripts/`: runnable one-off scripts; `configs/`: YAML; `notebooks/`: Kaggle notebook
+- `scripts/`: runnable one-off scripts; `configs/`: YAML; `notebooks/`: Colab notebooks (`colab_*.ipynb`)
 - `data/raw` (gitignored), `data/processed`, `data/eval`; `tests/`; `results/`
 
 ## Data rules
@@ -37,7 +37,14 @@ Models: Qwen/Qwen3.5-0.8B (main), Qwen3.5-2B (Kaggle QLoRA), Qwen3-0.6B (fallbac
 
 ## Compute
 - Local: CPU only (Core Ultra 7 155H: 16 cores = 6 P + 10 E, 22 threads; 30 GB RAM). Size jobs for it; run a tiny run first; print progress.
-- Kaggle free GPU for the 2B QLoRA run. Same code, different config in `configs/`.
+- The owner allows using as much CPU as needed. Scale by running SEVERAL PROCESSES in parallel
+  (e.g. 2-3 workers x 6-8 threads, each on a slice of the questions/configs), not more threads per
+  process (one Qwen process is slower above 8 threads). Keep total RAM under ~26 GB (~7 GB per Qwen worker).
+- From Phase 4 on, model runs (Qwen eval, training) execute on Google Colab, free T4 (16 GB): fp16, not bf16
+  (T4 has no fast bf16); sessions can drop after 1-3 h, so notebooks checkpoint to Drive and resume.
+  Notebooks clone the private GitHub repo, `uv sync`, rebuild data with `python -m archive_assistant.ingest`,
+  and write results files to download into `results/`. Library code stays device-agnostic (cuda if available).
+  The lead/owner runs the notebooks; agents write them and test the code path locally on a tiny CPU subset.
 
 ## Reproducibility
 - Seed everything (default seed 42): random, numpy, torch, split, simulated metadata.

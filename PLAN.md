@@ -23,7 +23,7 @@
 
 ## Models: Qwen
 - **Main:** `Qwen/Qwen3.5-0.8B` (Mar 2026, Apache 2.0). LoRA on the local CPU is feasible (expect a few hours), and inference is OK on CPU.
-- **Scale-up:** `Qwen/Qwen3.5-2B` with QLoRA on Kaggle's free GPU. Same code, different config.
+- **Scale-up:** `Qwen/Qwen3.5-2B` with QLoRA on Google Colab's free T4. Same code, different config.
 - **Fallback:** `Qwen3-0.6B` / `Qwen3-1.7B` if the transformers/peft support for 3.5 gives trouble. Verify in Phase 0.
 - **Embeddings:** `bge-small-en-v1.5`. **Reranker:** `bge-reranker-base` (cross-encoder, CPU-friendly).
 
@@ -72,7 +72,7 @@ Researched. Install the ones marked **install** before the phase that needs them
 | `huggingface-trackio` | `huggingface/skills` (**install**) | Free experiment tracking: loss curves, runs compared, dashboard link for the README | 5 |
 | `huggingface-datasets`, `hf-cli` | `huggingface/skills` (**install**) | Loading CUAD, pushing the adapter and processed dataset to the Hub | 1, 9 |
 | `huggingface-spaces` | `huggingface/skills` (**install**) | Deploying the Docker demo to a free Space | 9 |
-| `hf-mem` | `huggingface/skills` (**install**) | Memory estimates: does 2B QLoRA fit on Kaggle T4, which GGUF quant | 5, 8 |
+| `hf-mem` | `huggingface/skills` (**install**) | Memory estimates: does 2B QLoRA fit on a Colab T4, which GGUF quant | 5, 8 |
 | `pyright-lsp` | Anthropic official plugin (**install**) | Type checking Python while coding | all |
 | `dataviz` | already available | Results charts in the app and README | 5, 7 |
 | `claude-in-chrome` | already available | Screenshots and UI checks of the front end | 7 |
@@ -81,7 +81,7 @@ Researched. Install the ones marked **install** before the phase that needs them
 | `humanizer` | already available | README and model card prose that doesn't read as AI-written | 9 |
 | `claude-api` | already available | Only if Claude generates question paraphrases / acts as LLM judge | 2, 5 |
 
-**Skipped:** HF's `hugging-face-model-trainer` / HF Jobs (paid cloud GPUs, so Kaggle's free GPU is used instead); `deep-research` (not needed).
+**Skipped:** HF's `hugging-face-model-trainer` / HF Jobs (paid cloud GPUs, so Colab's free T4 is used instead); `deep-research` (not needed).
 
 ## Fine-tuning (LoRA / QLoRA), two skills in one adapter
 1. **Clause extraction:** (category definition, chunk) → `{"present": true/false, "quote": "...", "value": "..."}`. Positives come from CUAD spans; hard negatives are other spans and nearby chunks.
@@ -121,7 +121,7 @@ The README leads with this table and an honest error analysis (what fails and wh
 8. *(Stretch)* Compare-contracts view.
 
 ## Machine
-- CPU only (Intel Arc iGPU, 22 cores, 30 GB RAM). Kaggle free GPU for the 2B QLoRA run.
+- CPU only (Intel Arc iGPU, 22 cores, 30 GB RAM). **From Phase 4 on, model runs (eval, training, 2B scale-up) execute on Google Colab, free T4 16 GB** (owner decision 2026-12-08). Colab clones a private GitHub repo, rebuilds the data deterministically from CUAD, and writes results that come back to `results/`.
 - User-wide mise Python **3.12.16**; system Python untouched. The project pins 3.12 via `uv`.
 
 ## Repo layout
@@ -129,7 +129,7 @@ The README leads with this table and an honest error analysis (what fails and wh
 contract-archive-assistant/
 ├── README.md                # results first, architecture diagram, demo GIF, limitations
 ├── pyproject.toml
-├── configs/                 # model / training / eval YAMLs (0.8B-cpu, 2B-kaggle)
+├── configs/                 # model / training / eval YAMLs (0.8B-cpu, 0.8B-colab, 2B-colab)
 ├── data/                    # raw/ (gitignored), processed/, company_meta.json, eval/questions.jsonl
 ├── src/archive_assistant/
 │   ├── ingest.py            # load CUAD, simulate company metadata, chunk
@@ -145,7 +145,7 @@ contract-archive-assistant/
 ├── web/                     # React + TS + Vite + Tailwind front end
 │   └── src/{pages,components,lib}
 ├── Dockerfile               # builds web/, serves it from FastAPI (local + HF Space)
-├── notebooks/kaggle_qlora.ipynb
+├── notebooks/colab_*.ipynb    # Colab (T4) runs: eval, LoRA, 2B QLoRA
 ├── tests/                   # pytest (backend) + a few Playwright/visual checks (front end)
 └── results/
 ```
@@ -158,7 +158,7 @@ contract-archive-assistant/
 | 2 | Eval set | ~100 questions (filters, Q&A, obligations, unanswerable) with ground truth from CUAD labels | data-prep → reviewer |
 | 3 | Retrieval | BM25 + embeddings + RRF + reranker; recall@k results | implementer |
 | 4 | Baseline RAG | Router + base Qwen answering + evidence checker; configs A–C | implementer |
-| 5 | Fine-tune | SFT data built, LoRA 0.8B locally, QLoRA 2B on Kaggle; configs D–E | implementer → reviewer |
+| 5 | Fine-tune | SFT data built, LoRA 0.8B and QLoRA 2B on Colab T4; configs D–E | implementer → reviewer |
 | 6 | Clause table + obligations | Extraction over the archive → SQLite; obligations view | implementer |
 | 7a | API | FastAPI endpoints + streaming, tested with pytest | implementer |
 | 7b | Front end | Design token plan (reviewed by lead) → React app: Ask, Evidence panel, Deadlines, Archive, Results; screenshots checked in Chrome | frontend |
