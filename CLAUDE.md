@@ -50,7 +50,9 @@ Models: Qwen/Qwen3.5-0.8B (main), Qwen3.5-2B (Colab QLoRA), Qwen3-0.6B (fallback
 - Seed everything (default seed 42): random, numpy, torch, split, simulated metadata.
 
 ## Process
-- No outward-facing actions without asking: no git push, HF uploads, Spaces, logins.
+- Outward-facing actions need the owner's OK. Approved (2026-12-08): pushing commits to the PRIVATE repo
+  github.com/anonymusquack/contract-archive-assistant (lead pushes after each phase commit). Still ask before:
+  making it public, HF Hub uploads, Spaces, logins. Agents never push.
 - The lead commits at the end of each phase. Implementers do not commit.
 - Keep code small and typed; add pytest tests for logic.
 
