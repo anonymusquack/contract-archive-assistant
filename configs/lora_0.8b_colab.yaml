@@ -22,7 +22,7 @@ weight_decay: 0.0
 max_grad_norm: 1.0
 seed: 42
 fp16: auto                          # auto = fp16 on cuda (T4 has no fast bf16), fp32 on CPU
-gradient_checkpointing: true        # trades ~30% speed for much lower activation memory
+gradient_checkpointing: false       # off: peak was 3.2 GB of 15 with it on; recomputing activations cost ~30% speed (see the notebook for the memory estimate)
 
 # --- schedule, checkpoints, logging ---
 eval_steps: 100

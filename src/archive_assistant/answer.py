@@ -32,6 +32,7 @@ import torch
 
 from archive_assistant import index as ix
 from archive_assistant.evidence import NOT_FOUND, Citation, Claim, verify_answer
+from archive_assistant.modeling import attach_adapter, load_causal_lm
 from archive_assistant.router import Route
 
 MODEL_NAME = "Qwen/Qwen3.5-0.8B"
@@ -99,18 +100,6 @@ class ModelSanityError(RuntimeError):
     """The model produced NaN/inf logits (typical for fp16 overflow); reload in fp32."""
 
 
-def attach_adapter(model: Any, adapter_path: str, merge: bool = True) -> Any:
-    """Attach a LoRA adapter (Phase 5) saved by train_lora.py to the base model.
-
-    merge=True folds the low-rank update into the base weights (W + BA), so inference runs at base-model
-    speed with no extra matmuls. The result is numerically ~equal to the unmerged model (fp16 rounding aside).
-    """
-    from peft import PeftModel
-
-    peft_model = PeftModel.from_pretrained(model, adapter_path)
-    return peft_model.merge_and_unload() if merge else peft_model
-
-
 def load_model(name: str = MODEL_NAME, dtype: str | None = None, adapter_path: str | None = None,
                merge_adapter: bool = True) -> LM:
     """Load the causal LM on the best device. dtype: "fp16" | "fp32" | None (= fp16 on GPU, fp32 on CPU).
@@ -119,7 +108,7 @@ def load_model(name: str = MODEL_NAME, dtype: str | None = None, adapter_path: s
     no fast bf16. If fp16 overflows (NaN logits), `sanity_check` raises and the caller reloads with
     dtype="fp32": the 0.8B model needs only ~3.5 GB in fp32, so it fits the T4 anyway.
     """
-    from transformers import AutoModelForCausalLM, AutoTokenizer
+    from transformers import AutoTokenizer
 
     dev = "cuda" if torch.cuda.is_available() else "cpu"
     if dev == "cpu":
@@ -127,7 +116,9 @@ def load_model(name: str = MODEL_NAME, dtype: str | None = None, adapter_path: s
     dtype = dtype or ("fp16" if dev == "cuda" else "fp32")
     torch_dtype = {"fp16": torch.float16, "fp32": torch.float32}[dtype]
     tok = AutoTokenizer.from_pretrained(name)
-    model = AutoModelForCausalLM.from_pretrained(name, dtype=torch_dtype).to(dev)  # type: ignore[arg-type]
+    # The SAME loader as training (modeling.py), so adapter weight names match; reference kernels (no FLA)
+    # so numerics match the Phase 4 baselines. `attach_adapter` raises if the adapter does not fit.
+    model = load_causal_lm(name, torch_dtype)
     if adapter_path:
         model = attach_adapter(model, adapter_path, merge_adapter)
     model.eval()

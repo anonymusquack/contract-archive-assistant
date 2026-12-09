@@ -21,6 +21,7 @@ import argparse
 import dataclasses
 import importlib.metadata
 import importlib.util
+import itertools
 import json
 import math
 import time
@@ -30,6 +31,9 @@ from typing import Any
 
 import torch
 import yaml
+from transformers import TrainerCallback
+
+from archive_assistant.modeling import load_causal_lm
 
 # Qwen3.5 mixes two attention kinds (Phase 0): 6 full-attention layers (q/k/v/o_proj) and 18
 # linear-attention (Gated DeltaNet) layers whose linear maps are in_proj_qkv, in_proj_z and out_proj.
@@ -163,6 +167,35 @@ def versions() -> dict[str, str]:
     return out
 
 
+def count_skipped_steps(scales: list[float]) -> int:
+    """Optimizer steps the fp16 GradScaler skipped, from the loss scale recorded before/after each step.
+
+    The scaler multiplies the loss by `scale` (starts at 2**16) so tiny fp16 gradients do not underflow. If any
+    gradient overflows to inf/nan it SKIPS the optimizer step and halves the scale; after 2000 clean steps it
+    doubles it. So in a short run every drop in the scale is one skipped step (weights unchanged).
+    """
+    return sum(1 for before, after in itertools.pairwise(scales) if after < before)
+
+
+class LossScaleRecorder(TrainerCallback):
+    """Records the GradScaler's loss scale at the start and after every optimizer step (fp16 runs only)."""
+
+    def __init__(self) -> None:
+        self.trainer: Any = None  # set right after the Trainer is built: callbacks are not given the accelerator
+        self.scales: list[float] = []
+
+    def _record(self) -> None:
+        scaler = getattr(self.trainer.accelerator, "scaler", None)
+        if scaler is not None:
+            self.scales.append(float(scaler.get_scale()))
+
+    def on_train_begin(self, args: Any, state: Any, control: Any, **kwargs: Any) -> None:
+        self._record()
+
+    def on_step_end(self, args: Any, state: Any, control: Any, **kwargs: Any) -> None:
+        self._record()
+
+
 def count_params(model: Any) -> tuple[int, int]:
     trainable = sum(p.numel() for p in model.parameters() if p.requires_grad)
     return trainable, sum(p.numel() for p in model.parameters())
@@ -174,7 +207,7 @@ def train(cfg: TrainConfig, limit: int = 0) -> dict[str, Any]:
     from trl.trainer.sft_trainer import SFTTrainer
 
     cuda = torch.cuda.is_available()
-    use_fp16 = cuda if cfg.fp16 == "auto" else cfg.fp16 == "true"
+    use_fp16 = cuda if cfg.fp16 == "auto" else cfg.fp16 == "true"  # fp16 = AUTOCAST compute, see below
     tok = AutoTokenizer.from_pretrained(cfg.model_name)
     train_ds, n_dropped = load_sft_dataset(cfg.train_file, tok, cfg.max_seq_len, limit)
     dev_ds = None
@@ -187,27 +220,30 @@ def train(cfg: TrainConfig, limit: int = 0) -> dict[str, Any]:
     print(f"train examples {len(train_ds)} (dropped {n_dropped} longer than {cfg.max_seq_len} tokens), "
           f"dev {len(dev_ds) if dev_ds is not None else 0}, loss tokens {n_loss_tokens}", flush=True)
 
-    # Base weights: fp16 on a GPU (half the memory), fp32 on CPU. One T4 = one device, so device_map={"": 0}.
-    dtype = torch.float16 if use_fp16 else torch.float32
-    model_kwargs: dict[str, Any] = {"dtype": dtype}
-    if cuda:
-        model_kwargs["device_map"] = {"": 0}
-    model: Any = cfg.model_name  # a string lets TRL load it; QLoRA loads it here (see below)
+    # Base weights: ALWAYS fp32, even on the GPU (the standard mixed-precision recipe). fp16=True then makes
+    # the Trainer wrap forward/backward in torch.autocast(fp16): matmuls run in fp16 on the tensor cores, while
+    # norms, softmax, the linear-attention decay (A_log, dt_bias), the master weights and the LoRA params stay
+    # fp32. Loading the frozen base itself in fp16 (what we did first) left those sensitive pieces in fp16 and
+    # gave `grad_norm: nan` on every step of the first T4 smoke run. Cost: text-only 0.75B x 4 bytes = 3.0 GB.
+    # One shared loader (modeling.py) with inference: same module tree, so adapter keys match at inference.
+    # Training WANTS the flash-linear-attention kernels if installed (2.7x faster per step on the T4).
+    model: Any
     if cfg.qlora:
         from peft import prepare_model_for_kbit_training
-        from transformers import AutoModelForCausalLM
 
         # nf4 matches the normal distribution of trained weights; double quant saves ~0.4 bit/param more;
         # fp16 compute because a T4 has no fast bf16.
         bnb = BitsAndBytesConfig(load_in_4bit=True, bnb_4bit_quant_type="nf4",
                                  bnb_4bit_use_double_quant=True, bnb_4bit_compute_dtype=torch.float16)
-        model = AutoModelForCausalLM.from_pretrained(cfg.model_name, quantization_config=bnb, **model_kwargs)
+        model = load_causal_lm(cfg.model_name, torch.float32, quantization_config=bnb, use_fla=True)
         # TRL 1.19's SFTTrainer does NOT call this (only some experimental trainers do), so we do: it
         # upcasts the non-quantized params (norms, embeddings) to fp32 for stable training and sets up
         # gradient checkpointing for a frozen quantized base. Costs ~2-4 GB extra for the 2B embeddings.
         model = prepare_model_for_kbit_training(
             model, use_gradient_checkpointing=cfg.gradient_checkpointing,
             gradient_checkpointing_kwargs={"use_reentrant": False})
+    else:
+        model = load_causal_lm(cfg.model_name, torch.float32, use_fla=True)
     eff_batch = cfg.per_device_train_batch_size * cfg.gradient_accumulation_steps
     expected_steps = cfg.max_steps if cfg.max_steps > 0 else math.ceil(len(train_ds) * cfg.num_train_epochs / eff_batch)
     print(f"expected optimizer steps: {expected_steps} (= ceil({len(train_ds)} examples x {cfg.num_train_epochs} "
@@ -229,12 +265,14 @@ def train(cfg: TrainConfig, limit: int = 0) -> dict[str, Any]:
         eval_strategy="steps" if dev_ds is not None else "no", eval_steps=cfg.eval_steps,
         save_strategy="steps", save_steps=cfg.save_steps, save_total_limit=cfg.save_total_limit,
         logging_steps=cfg.logging_steps, report_to=cfg.report_to, seed=cfg.seed,
-        model_init_kwargs=None if cfg.qlora else model_kwargs,  # QLoRA: the model object is already built
         # Data is already tokenized with our own labels; TRL leaves such a dataset as it is.
         remove_unused_columns=False, disable_tqdm=True,
     )
     trainer = SFTTrainer(model=model, args=args, train_dataset=train_ds, eval_dataset=dev_ds,
                          processing_class=tok, peft_config=lora_config(cfg))
+    scale_log = LossScaleRecorder()
+    scale_log.trainer = trainer
+    trainer.add_callback(scale_log)
     # fp16 mixed precision needs fp32 trainable weights (the GradScaler refuses fp16 gradients). PEFT already
     # upcasts adapters on a fp16 base, but TRL turns QLoRA adapters into bf16: cast them back to fp32.
     peft_model = trainer.model
@@ -266,6 +304,8 @@ def train(cfg: TrainConfig, limit: int = 0) -> dict[str, Any]:
         "mean_train_loss_this_run": result.metrics.get("train_loss"),
         "final_dev_loss": eval_loss, "trainable_params": n_train, "total_params": n_total,
         "train_seconds_this_run": round(seconds, 1),  # a resumed run only counts its own session
+        "loss_scales": scale_log.scales, "skipped_optimizer_steps": count_skipped_steps(scale_log.scales),
+        "last_grad_norms": [h["grad_norm"] for h in history if "grad_norm" in h][-5:],
         "peak_cuda_mem_gb": round(torch.cuda.max_memory_allocated() / 1e9, 2) if cuda else None,
         "expected_steps": expected_steps, "dev_examples_used": len(dev_ds) if dev_ds is not None else 0,
         # flash-linear-attention speeds up Qwen3.5's linear-attention layers but changes kernels/numerics a bit
@@ -276,7 +316,8 @@ def train(cfg: TrainConfig, limit: int = 0) -> dict[str, Any]:
     (out / "training_summary.json").write_text(json.dumps(summary, indent=1))
     print(json.dumps({k: summary[k] for k in (
         "global_step", "first_logged_train_loss", "final_logged_train_loss", "final_dev_loss",
-        "trainable_params", "train_seconds_this_run", "peak_cuda_mem_gb")}, indent=1), flush=True)
+        "trainable_params", "skipped_optimizer_steps", "last_grad_norms", "train_seconds_this_run",
+        "peak_cuda_mem_gb")}, indent=1), flush=True)
     return summary
 
 
@@ -289,13 +330,14 @@ def main() -> None:
     ap.add_argument("--output-dir", default=None)
     ap.add_argument("--max-seq-len", type=int, default=None)
     ap.add_argument("--logging-steps", type=int, default=None)
+    ap.add_argument("--gradient-accumulation-steps", type=int, default=None)
     ap.add_argument("--eval-steps", type=int, default=None)
     ap.add_argument("--save-steps", type=int, default=None)
     ap.add_argument("--limit", type=int, default=0, help="use only the first N examples of each file")
     a = ap.parse_args()
     cfg = load_config(a.config)
     for field in ("max_steps", "train_file", "dev_file", "output_dir", "max_seq_len", "logging_steps",
-                  "eval_steps", "save_steps"):
+                  "eval_steps", "save_steps", "gradient_accumulation_steps"):
         if (v := getattr(a, field)) is not None:
             setattr(cfg, field, v)
     train(cfg, a.limit)
