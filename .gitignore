@@ -22,3 +22,7 @@ wandb/
 data/processed/*.jsonl
 data/processed/*.npy
 data/processed/embeddings_*.json
+# SFT data, rebuilt by `uv run python -m archive_assistant.build_sft` (~24 MB)
+data/sft/*.jsonl
+# local run outputs
+outputs/

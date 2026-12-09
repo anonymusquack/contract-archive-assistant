@@ -1,0 +1,189 @@
+{
+ "seed": 42,
+ "model_tokenizer": "Qwen/Qwen3.5-0.8B",
+ "excluded_sibling_contracts": {
+  "HAL-1996-0001": [
+   "HAL-2006-0001",
+   0.321
+  ],
+  "HAL-1997-0007": [
+   "HAL-1997-0006",
+   0.343
+  ],
+  "HAL-1998-0008": [
+   "HAL-1997-0006",
+   0.358
+  ],
+  "HAL-1999-0002": [
+   "HAL-2006-0001",
+   0.33
+  ],
+  "HAL-1999-0020": [
+   "HAL-1999-0021",
+   0.483
+  ],
+  "HAL-2000-0006": [
+   "HAL-2000-0009",
+   0.586
+  ],
+  "HAL-2000-0010": [
+   "HAL-2017-0007",
+   0.323
+  ],
+  "HAL-2000-0016": [
+   "HAL-1998-0018",
+   0.332
+  ],
+  "HAL-2007-0009": [
+   "HAL-1998-0020",
+   0.314
+  ],
+  "HAL-2009-0001": [
+   "HAL-2006-0001",
+   0.382
+  ],
+  "HAL-2014-0003": [
+   "HAL-2006-0001",
+   0.37
+  ],
+  "HAL-2020-0007": [
+   "HAL-2020-0016",
+   0.308
+  ],
+  "HAL-2020-0013": [
+   "HAL-2020-0048",
+   0.37
+  ]
+ },
+ "sibling_jaccard_threshold": 0.3,
+ "held_out_near_miss_categories": [
+  "Most Favored Nation",
+  "Liquidated Damages"
+ ],
+ "term_retrieval_miss_note": "abstention on Expiration Date / Renewal Term / Notice Period is NOT measured by the eval",
+ "n_train_contracts": 343,
+ "n_dev_contracts": 34,
+ "n_train_examples": 3483,
+ "n_dev_examples": 396,
+ "per_task": {
+  "verify": 2000,
+  "answer": 1879
+ },
+ "per_kind": {
+  "verify/near_miss_quote": 300,
+  "verify/gold_passage": 500,
+  "answer/near_miss": 300,
+  "answer/answerable": 830,
+  "answer/retrieval_miss": 349,
+  "verify/random_quote": 300,
+  "verify/near_miss_passage": 150,
+  "verify/gold_quote": 500,
+  "answer/off_topic": 100,
+  "verify/no_clause_passage": 250,
+  "answer/absent_clause": 300
+ },
+ "per_category": {
+  "answer": {
+   "Anti-Assignment": 93,
+   "Audit Rights": 67,
+   "Cap On Liability": 89,
+   "Change Of Control": 69,
+   "Covenant Not To Sue": 63,
+   "Exclusivity": 64,
+   "Expiration Date": 80,
+   "Governing Law": 89,
+   "Insurance": 108,
+   "Ip Ownership Assignment": 55,
+   "License Grant": 91,
+   "Liquidated Damages": 31,
+   "Minimum Commitment": 58,
+   "Most Favored Nation": 26,
+   "No-Solicit Of Customers": 28,
+   "No-Solicit Of Employees": 40,
+   "Non-Compete": 68,
+   "Non-Transferable License": 80,
+   "Notice Period To Terminate Renewal": 33,
+   "Post-Termination Services": 97,
+   "Renewal Term": 69,
+   "Revenue/Profit Sharing": 69,
+   "Rofr/Rofo/Rofn": 51,
+   "Source Code Escrow": 49,
+   "Termination For Convenience": 107,
+   "Uncapped Liability": 77,
+   "Warranty Duration": 28,
+   "off_topic": 100
+  },
+  "verify": {
+   "Anti-Assignment": 98,
+   "Audit Rights": 77,
+   "Cap On Liability": 92,
+   "Change Of Control": 104,
+   "Covenant Not To Sue": 88,
+   "Exclusivity": 86,
+   "Expiration Date": 80,
+   "Governing Law": 98,
+   "Insurance": 97,
+   "Ip Ownership Assignment": 71,
+   "License Grant": 75,
+   "Liquidated Damages": 27,
+   "Minimum Commitment": 81,
+   "Most Favored Nation": 36,
+   "No-Solicit Of Customers": 41,
+   "No-Solicit Of Employees": 52,
+   "Non-Compete": 82,
+   "Non-Transferable License": 116,
+   "Notice Period To Terminate Renewal": 27,
+   "Post-Termination Services": 108,
+   "Renewal Term": 41,
+   "Revenue/Profit Sharing": 70,
+   "Rofr/Rofo/Rofn": 58,
+   "Source Code Escrow": 79,
+   "Termination For Convenience": 104,
+   "Uncapped Liability": 72,
+   "Warranty Duration": 40
+  }
+ },
+ "answer_refusal_share": 0.558,
+ "verify_no_share": 0.5,
+ "prompt_tokens": {
+  "verify": {
+   "n": 2000,
+   "mean": 210.5,
+   "p95": 416,
+   "max": 591
+  },
+  "answer": {
+   "n": 1879,
+   "mean": 2495.4,
+   "p95": 3050,
+   "max": 3485
+  }
+ },
+ "max_prompt_tokens_allowed": 3500,
+ "passages_dropped_for_length": 13,
+ "examples_per_contract": {
+  "mean": 11.34,
+  "max": 19
+ },
+ "targets": {
+  "answer": {
+   "answerable": 1000,
+   "absent_clause": 300,
+   "near_miss": 300,
+   "retrieval_miss": 300,
+   "off_topic": 100
+  },
+  "verify": {
+   "gold_quote": 500,
+   "gold_passage": 500,
+   "near_miss_quote": 300,
+   "near_miss_passage": 150,
+   "random_quote": 300,
+   "no_clause_passage": 250
+  }
+ },
+ "file_bytes": {
+  "train.jsonl": 21427302,
+  "dev.jsonl": 2505919
+ }
+}

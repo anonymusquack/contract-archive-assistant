@@ -99,7 +99,20 @@ class ModelSanityError(RuntimeError):
     """The model produced NaN/inf logits (typical for fp16 overflow); reload in fp32."""
 
 
-def load_model(name: str = MODEL_NAME, dtype: str | None = None) -> LM:
+def attach_adapter(model: Any, adapter_path: str, merge: bool = True) -> Any:
+    """Attach a LoRA adapter (Phase 5) saved by train_lora.py to the base model.
+
+    merge=True folds the low-rank update into the base weights (W + BA), so inference runs at base-model
+    speed with no extra matmuls. The result is numerically ~equal to the unmerged model (fp16 rounding aside).
+    """
+    from peft import PeftModel
+
+    peft_model = PeftModel.from_pretrained(model, adapter_path)
+    return peft_model.merge_and_unload() if merge else peft_model
+
+
+def load_model(name: str = MODEL_NAME, dtype: str | None = None, adapter_path: str | None = None,
+               merge_adapter: bool = True) -> LM:
     """Load the causal LM on the best device. dtype: "fp16" | "fp32" | None (= fp16 on GPU, fp32 on CPU).
 
     Why fp32 on CPU: bf16/fp16 are ~18x slower there (Phase 0). Why fp16 (not bf16) on a T4: it has
@@ -115,6 +128,8 @@ def load_model(name: str = MODEL_NAME, dtype: str | None = None) -> LM:
     torch_dtype = {"fp16": torch.float16, "fp32": torch.float32}[dtype]
     tok = AutoTokenizer.from_pretrained(name)
     model = AutoModelForCausalLM.from_pretrained(name, dtype=torch_dtype).to(dev)  # type: ignore[arg-type]
+    if adapter_path:
+        model = attach_adapter(model, adapter_path, merge_adapter)
     model.eval()
     return LM(model, tok, name, dev, dtype)
 
@@ -146,16 +161,39 @@ def format_passages(passages: list[dict]) -> str:
     return "\n\n".join(blocks)
 
 
-def chat_text(tok: Any, system: str | None, user: str) -> str:
+def build_answer_messages(question: str, passages: list[dict]) -> list[dict]:
+    """System + user chat messages of the ANSWER task. Public so the SFT builder (build_sft.py) uses
+    the exact same function as inference: any format drift between training and runtime would hurt."""
+    return [{"role": "system", "content": SYSTEM_PROMPT},
+            {"role": "user", "content": f"Passages:\n\n{format_passages(passages)}\n\nQuestion: {question}"}]
+
+
+def build_verify_messages(question: str, quote: str) -> list[dict]:
+    """User-only chat messages of the L4 yes/no check (the quote is cut like at runtime)."""
+    return [{"role": "user", "content": VERIFIER_PROMPT.format(
+        question=question, quote=quote[:MAX_QUOTE_CHARS_FOR_VERIFIER])}]
+
+
+def build_filter_messages(question: str, passage: str) -> list[dict]:
+    """User-only chat messages of the filter-question yes/no check (the passage is capped like at runtime)."""
+    return [{"role": "user", "content": FILTER_PROMPT.format(
+        question=question, passage=passage[:FILTER_CHUNK_CHARS])}]
+
+
+def messages_text(tok: Any, messages: list[dict]) -> str:
     """Chat template as text. enable_thinking=False: Qwen3.5 would otherwise open a <think> block."""
-    messages = ([{"role": "system", "content": system}] if system else []) + [
-        {"role": "user", "content": user}]
     return tok.apply_chat_template(
         messages, add_generation_prompt=True, enable_thinking=False, tokenize=False)
 
 
+def chat_text(tok: Any, system: str | None, user: str) -> str:
+    messages = ([{"role": "system", "content": system}] if system else []) + [
+        {"role": "user", "content": user}]
+    return messages_text(tok, messages)
+
+
 def answer_prompt(tok: Any, question: str, passages: list[dict]) -> str:
-    return chat_text(tok, SYSTEM_PROMPT, f"Passages:\n\n{format_passages(passages)}\n\nQuestion: {question}")
+    return messages_text(tok, build_answer_messages(question, passages))
 
 
 def generate_text(lm: LM, prompt: str, max_new_tokens: int = MAX_NEW_TOKENS) -> tuple[str, int, float]:
@@ -348,8 +386,7 @@ def yes_probability(lm: LM, user_prompt: str) -> float:
 
 def p_supports(lm: LM, question: str, quote: str) -> float:
     """L4: does this quote directly state what the question asks about?"""
-    return yes_probability(lm, VERIFIER_PROMPT.format(
-        question=question, quote=quote[:MAX_QUOTE_CHARS_FOR_VERIFIER]))
+    return yes_probability(lm, build_verify_messages(question, quote)[0]["content"])
 
 
 # ---------------------------------------------------------------- retrieval for configs A / B / C
@@ -505,8 +542,7 @@ def filter_question(question: str, route: Route, archive: ix.Archive, lm: LM,
         res = ix.search(archive, question, {doc_id}, k=FILTER_TOP_CHUNKS, candidates=0)
         scored = []
         for h in res.hybrid[:FILTER_TOP_CHUNKS]:
-            p_yes = yes_probability(lm, FILTER_PROMPT.format(
-                question=question, passage=h.text[:FILTER_CHUNK_CHARS]))
+            p_yes = yes_probability(lm, build_filter_messages(question, h.text)[0]["content"])
             scored.append((p_yes, h))
         if not scored:
             continue

@@ -37,6 +37,9 @@ Models: Qwen/Qwen3.5-0.8B (main), Qwen3.5-2B (Colab QLoRA), Qwen3-0.6B (fallback
 
 ## Compute
 - Local: CPU only (Core Ultra 7 155H: 16 cores = 6 P + 10 E, 22 threads; 30 GB RAM). Size jobs for it; run a tiny run first; print progress.
+- Owner rule (2026-12-09): never run model work (training, generation, model dry runs) on the CPU when the
+  Colab GPU is a viable option; it's wasted time. Prove model code paths in the notebook's smoke cell on the T4.
+  Local CPU is for model-free work: unit tests, tokenizer-only checks, data building, lint/types.
 - The owner allows using as much CPU as needed. Scale by running SEVERAL PROCESSES in parallel
   (e.g. 2-3 workers x 6-8 threads, each on a slice of the questions/configs), not more threads per
   process (one Qwen process is slower above 8 threads). Keep total RAM under ~26 GB (~7 GB per Qwen worker).

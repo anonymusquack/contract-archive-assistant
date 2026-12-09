@@ -16,7 +16,12 @@ Two phases, so the slow model part runs once and everything else is offline:
 
 Configs: A = no retrieval (first ~6k tokens of the routed contract; doc-scoped questions only);
 B = BM25 top-8; C = hybrid + rerank top-8 (brief questions: hybrid without rerank). Filter questions
-("which contracts ...") run in C only. L0 (router) is rules, not a model, so it is on in BOTH modes.
+("which contracts ...") run in C only. D (Phase 5) = C retrieval + the fine-tuned LoRA adapter:
+    generate --configs C --adapter outputs/lora_0.8b/adapter --config-name D
+`score` applies layers off AND on to every config it finds, so "D layers off" is the fine-tuned model alone
+(the "D" of the plan) and "D layers on" is the plan's "E" (D + all abstention layers). No separate E run
+exists because E differs from D only in the offline `decide` step. Thresholds for D are re-tuned on val.
+L0 (router) is rules, not a model, so it is on in BOTH modes.
 """
 
 from __future__ import annotations
@@ -36,7 +41,7 @@ from archive_assistant import answer_metrics as am
 from archive_assistant import index as ix
 from archive_assistant.router import Route, route
 
-CONFIGS = ("A", "B", "C")
+CONFIGS = ("A", "B", "C", "D")  # D = config C retrieval + the fine-tuned adapter (Phase 5)
 SPLIT_PATH = Path("data/processed/split.json")
 META_PATH = Path("data/company_meta.json")
 CONTRACTS_PATH = Path("data/processed/contracts.jsonl")
@@ -123,7 +128,7 @@ def generate(args: argparse.Namespace) -> None:
 
     results = Path(args.results_dir)
     (results / "phase4").mkdir(parents=True, exist_ok=True)
-    lm = ans.load_model(args.model, args.dtype)
+    lm = ans.load_model(args.model, args.dtype, adapter_path=args.adapter)
     ans.sanity_check(lm.model, lm.tok)  # fail early (NaN logits in fp16) instead of 2 hours in
     print(f"model {lm.name} on {lm.device} ({lm.dtype})", flush=True)
     wanted = set(args.qids.split(",")) if args.qids else None
@@ -132,7 +137,10 @@ def generate(args: argparse.Namespace) -> None:
         routes = {q["qid"]: route(q["question"], meta) for q in questions}
         ix.search(archive, "warm up", None, k=5)  # load embedder + reranker once, before timing
         for config in args.configs.split(","):
-            path = raw_path(results, split, config)
+            # `config` picks the retrieval/eligibility rules; `name` is how the run is stored and scored.
+            # Fine-tuned run: --configs C --adapter PATH --config-name D (D = C retrieval + adapter).
+            name = args.config_name or config
+            path = raw_path(results, split, name)
             done = {r["qid"] for r in read_records(path, repair=True)}  # repair BEFORE appending
             todo = [q for q in questions if eligible(config, routes[q["qid"]])
                     and (wanted is None or q["qid"] in wanted) and q["qid"] not in done]
@@ -151,7 +159,8 @@ def generate(args: argparse.Namespace) -> None:
                                  "records written so far are kept and the run resumes from them.")
                     if lm.device == "cuda":
                         rec["cuda_max_mem_gb"] = round(torch.cuda.max_memory_allocated() / 1e9, 2)
-                    f.write(json.dumps({"split": split, "config": config, "qid": q["qid"], **rec}) + "\n")
+                    rec = {**rec, "config": name, "adapter": args.adapter}
+                    f.write(json.dumps({"split": split, "config": name, "qid": q["qid"], **rec}) + "\n")
                     f.flush()  # a disconnect loses at most the current question
                     avg = (time.time() - t0) / i
                     print(f"  [{split} {config}] {i}/{len(todo)} {q['qid']} "
@@ -426,6 +435,9 @@ def main() -> None:
     g.add_argument("--qids", default="", help="comma-separated qids to run")
     g.add_argument("--results-dir", default=str(DEFAULT_RESULTS))
     g.add_argument("--model", default=ans.MODEL_NAME)
+    g.add_argument("--adapter", default=None, help="LoRA adapter dir (Phase 5); merged into the base model")
+    g.add_argument("--config-name", default=None,
+                   help="store/score the run under this name (e.g. D); needs exactly one entry in --configs")
     g.add_argument("--dtype", choices=["fp16", "fp32"], default=None, help="default: fp16 on GPU, fp32 on CPU")
     s = sub.add_parser("score", help="offline: tune on val, score val + test")
     s.add_argument("--results-dir", default=str(DEFAULT_RESULTS))
@@ -434,6 +446,8 @@ def main() -> None:
                    help="score even if a config's records differ from the eligible questions (prints a warning)")
     args = ap.parse_args()
     if args.cmd == "generate":
+        if args.config_name and len(args.configs.split(",")) != 1:
+            sys.exit("--config-name needs exactly one config in --configs (e.g. --configs C --config-name D)")
         generate(args)
     else:
         score(args)

@@ -1,0 +1,35 @@
+# Phase 5 (scale-up) QLoRA fine-tune of Qwen3.5-2B on a Colab T4: base in 4-bit nf4, LoRA adapters in fp32.
+# Memory estimate for the T4 (15 GB usable); weights from `uvx hf-mem Qwen/Qwen3.5-2B` (bf16 = 4.4 GB, 2.21 B params):
+#   4-bit base ~2.2 GB (1.1 GB of it is the 248k x 2048 embedding/lm_head, which stays 16-bit, + ~1.1 GB nf4 body)
+#   LoRA r=16 params + grads + Adam (fp32) ~0.3 GB; activations with checkpointing at 2.5-4k tokens ~2-3 GB;
+#   prepare_model_for_kbit_training upcasts embeddings/norms to fp32: +2-4 GB
+#   chunked loss + CUDA context ~1-2 GB   => ~8-11 GB peak, should fit (UNTESTED: do a 2B smoke run first). Speed: ~1.5-2x slower than the 0.8B LoRA.
+model_name: Qwen/Qwen3.5-2B
+train_file: data/sft/train.jsonl
+dev_file: data/sft/dev.jsonl
+output_dir: outputs/qlora_2b
+
+qlora: true                         # bitsandbytes nf4 + double quant, fp16 compute (T4)
+lora_r: 16
+lora_alpha: 32
+lora_dropout: 0.05
+
+learning_rate: 2.0e-4
+num_train_epochs: 2
+per_device_train_batch_size: 1      # QLoRA is slower and tighter on memory: 1 x 16 = effective batch 16
+gradient_accumulation_steps: 16
+max_seq_len: 4096
+warmup_ratio: 0.03
+lr_scheduler_type: cosine
+weight_decay: 0.0
+max_grad_norm: 1.0
+seed: 42
+fp16: auto
+gradient_checkpointing: true
+
+eval_steps: 100
+dev_eval_limit: 120                 # seeded subsample of dev used during training (0 = all 370)
+save_steps: 50
+save_total_limit: 2
+logging_steps: 10
+report_to: none
