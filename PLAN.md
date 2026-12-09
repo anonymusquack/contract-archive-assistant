@@ -258,8 +258,10 @@ Design: teach the model the SAME runtime formats it is used with (`answer.py` bu
 - [ ] 5.4 **STOP: ask the owner before the real training run**
 - [ ] 5.5 Owner runs training on Colab; then the Phase 4 notebook with the adapter (configs D/E); reviewer; commit + push
 
-## Resume here (updated 2026-12-09)
+## Resume here (updated 2026-12-09, evening)
 Keep this section LAST in the file. Start with `cd ~/Work && claude --continue`.
-- Phases 0-4 code: committed and pushed. Phase 4 results pending (owner runs `notebooks/colab_phase4_eval.ipynb`).
-- Phase 5 prep: committed and pushed. SFT data (343 train contracts, 13 sibling contracts excluded): 3,483 train / 396 dev examples, answer 1,879 (55.8% refusals) + verify 2,000; `data/sft/*.jsonl.gz` (unzipped sha256 train dde2d02b…, dev ee671d73…). Reviewer: PASS WITH FIXES, all applied. **Waiting for the owner's go-ahead to train** (`notebooks/colab_phase5_train.ipynb`); 5.3 proof = its smoke cell.
+- Owner approved (2026-12-09) the Phase 5 LoRA training run and the lead operating both Colab notebooks overnight in Chrome (Claude in Chrome tab group); shut the laptop down when done.
+- Phase 4 Colab run STARTED 19:40: setup OK (T4, fp16 sanity OK, embeddings 225 s on GPU), smoke test OK (peak GPU 3.6 GB; s/question A 2.6, B 10.7, C 14.3; val filter 16 s, test filter 43 s; verified citations from B and C; L4 p_supports low on them, as expected for the base 0.8B). Val generation running, test queued, results on Drive (`MyDrive/contract-archive-assistant/results/phase4/`). Then: score cell; NOT the files.download cell.
+- Bug fixed on the way (a543b0c): the Colab kernel couldn't import the editable package (`.pth` read only at startup); notebooks now add `src/` to `sys.path`.
+- Next: Phase 5 training notebook (check unzip sha256 dde2d02b / ee671d73, smoke: finite loss, s/step), training, config-D eval.
 - Open items: router misses some general-legal off-topic questions; brief retrieval weak; L4 verifier weak at 0.8B (fine-tuning targets it); term/renewal abstention unmeasured by the eval; answerable SFT examples 830 (target ~1,000).
