@@ -258,3 +258,11 @@ Next steps, in order:
 4. Reviewer pass on Phase 4, commit + push. Then Phase 5: build SFT data (many refusals incl. near-miss), a tiny dry run, then **STOP and ask the owner before the real training run**.
 
 Known open items: router off_topic misses generic legal questions (the answer layers must abstain); single-word real party names (e.g. "CCGI") aren't matched by the router; brief questions retrieve poorly with the reranker; `eval_retrieval.py`'s new guards/metadata are not yet exercised by a full run.
+
+### Phase 5: Fine-tune (LoRA 0.8B on Colab T4; 2B QLoRA later)
+Design: teach the model the SAME runtime formats it is used with (`answer.py` builds the prompts, the SFT data reuses those exact functions), on **train contracts only**. Two tasks in one adapter: (1) **answer**: question + 8 retrieved passages → the strict JSON answer or `not_found`; (2) **verify**: question + quote/passage → yes/no (sharpens L4 and the filter check, the 0.8B base model's weakest point). Half the answer examples are refusals: absent clause, **near-miss** (a related clause is in the passages), and **retrieval miss** (the gold passage removed). Training question wording uses NEW paraphrase templates, not the eval templates, so test wording is never trained on. The fine-tuned model is then run through the unchanged Phase 4 eval (configs D = C + fine-tuned, E = D + all layers), thresholds re-tuned on val.
+- [ ] 5.1 `build_sft.py` → `data/sft/{train,dev}.jsonl` (chat messages + metadata), ~2,000 answer + ~2,000 verify examples, refusal share ~50%, dev slice from train contracts for loss monitoring; leakage test (no val/test doc, no eval question text) (data-prep)
+- [ ] 5.2 `train_lora.py` + `configs/lora_0.8b_colab.yaml`: TRL SFT, LoRA r=16 on attention + MLP + linear-attention projections, assistant-only loss, fp16 on T4, checkpoints to Drive, resumable; `notebooks/colab_phase5_train.ipynb` (implementer)
+- [ ] 5.3 Tiny local dry run on CPU (≈20 examples, a few steps) proving loss drops and the adapter loads into `answer.py` (implementer)
+- [ ] 5.4 **STOP: ask the owner before the real training run**
+- [ ] 5.5 Owner runs training on Colab; then the Phase 4 notebook with the adapter (configs D/E); reviewer; commit + push
