@@ -9,7 +9,7 @@ Models: Qwen/Qwen3.5-0.8B (main), Qwen3.5-2B (Colab QLoRA), Qwen3-0.6B (fallback
 
 ## Commands (uv only, never system python or pip)
 - `uv sync`
-- `uv run pytest -q`
+- `uv run pytest -q` (model-free; `uv run pytest -m model` also loads Qwen, slow)
 - `uv run ruff check`
 - `uv run pyright`
 - `uv run python scripts/<name>.py`

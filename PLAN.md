@@ -232,19 +232,19 @@ Phase 3 lesson: the reranker score **cannot** detect an absent clause: AUROC ans
 | Layer | What it does | Catches |
 |---|---|---|
 | L0 router | unknown doc ID / counterparty, off-topic → "not found" before any model call | unknown_contract, off_topic |
-| L1 prompt | strict JSON; "answer only if a passage explicitly contains it; a related clause (e.g. non-compete when asked about non-solicitation) does NOT count; otherwise `not_found`" | some absent / near-miss |
+| L1 prompt | strict JSON; "answer only if a passage explicitly contains it; a related but different clause does NOT count (prompt example: confidentiality when asked about non-disparagement, a pair deliberately absent from the eval set); otherwise `not_found`" | some absent / near-miss |
 | L2 calibrated abstention | P(model starts with the `not_found` answer) from token log-probs; abstain above a threshold tuned on **val** | low-confidence answers |
 | L3 quote check (code) | every citation quote must be in the cited chunk (exact after whitespace normalization, else rapidfuzz partial ratio ≥ 95 inside that doc); unverified claims dropped; none left → "not found" | fabricated quotes |
 | L4 relevance check | a second short model call: "Does this quote state <the asked clause>? yes/no", P(yes) threshold tuned on **val**; fails → "not found" | near-miss (real quote, wrong clause) |
 
 Rule: the system must NOT reuse the eval set's keyword guard regexes (that would leak how the eval was built). Any keyword cues used by the system are written independently and documented.
 
-- [ ] 4.1 `answer.py`: prompt + JSON parsing (robust to stray text; invalid JSON → "not found"), top-8 chunks after rerank (val hit@20 is 0.94 vs hit@5 0.72, so give the model more context), L2 log-prob score (implementer)
+- [x] 4.1 `answer.py`: prompt + JSON parsing (robust to stray text; invalid JSON → "not found"), top-8 chunks after rerank (val hit@20 is 0.94 vs hit@5 0.72, so give the model more context), L2 log-prob score (implementer)
 - [x] 4.2 `evidence.py`: L3 quote verification with exact char offsets of the match (feeds UI highlighting) + adversarial tests (paraphrased quote, quote from another doc, stitched quote, tiny quote like "the"), min quote length (implementer)
-- [ ] 4.3 L4 relevance verifier (same base model, short yes/no prompt, P(yes)) (implementer)
-- [ ] 4.4 Filter questions: metadata filter → candidate docs → per-doc "does this contract contain <clause>?" with L3+L4 → list of doc IDs (empty → "no contracts match"). A preview of the Phase 6 clause table (implementer)
-- [ ] 4.5 `scripts/eval_answers.py` + `notebooks/colab_phase4_eval.ipynb`: configs A (no retrieval, first ~6k tokens), B (BM25), C (hybrid+rerank), each with abstention layers off / on; plus an **always-not-found baseline**. Metrics, headline first: **hallucination rate** (answered when gold = not found, or answered with an unverified/wrong-clause quote), **abstention recall** (per unanswerable kind), **answer rate on answerable** (didn't wrongly abstain), answer token-F1 vs gold spans, citation validity, latency. Thresholds (L2, L4) tuned on val to minimize hallucination subject to answer rate ≥ a floor chosen on val; test run once (implementer)
-- [ ] 4.6 Local CPU dry run on 3 val questions to prove the code path; then the owner runs the Colab notebook (implementer → owner)
+- [x] 4.3 L4 relevance verifier (same base model, short yes/no prompt, P(yes)) (implementer)
+- [x] 4.4 Filter questions: metadata filter → candidate docs → per-doc "does this contract contain <clause>?" with L3+L4 → list of doc IDs (empty → "no contracts match"). A preview of the Phase 6 clause table (implementer)
+- [x] 4.5 `scripts/eval_answers.py` + `notebooks/colab_phase4_eval.ipynb`: configs A (no retrieval, first ~6k tokens), B (BM25), C (hybrid+rerank), each with abstention layers off / on; plus an **always-not-found baseline**. Metrics, headline first: **hallucination rate** (answered when gold = not found, or answered with an unverified/wrong-clause quote), **abstention recall** (per unanswerable kind), **answer rate on answerable** (didn't wrongly abstain), answer token-F1 vs gold spans, citation validity, latency. Thresholds (L2, L4) tuned on val to minimize hallucination subject to answer rate ≥ a floor chosen on val; test run once (implementer)
+- [x] 4.6 Local CPU dry run on 3 val questions to prove the code path; then the owner runs the Colab notebook (implementer → owner)
 - [ ] 4.7 Reviewer: abstention logic, no test tuning, evidence checker adversarial cases; commit + push (lead + reviewer)
 
 

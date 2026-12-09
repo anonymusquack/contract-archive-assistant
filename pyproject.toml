@@ -40,6 +40,7 @@ torch = { index = "pytorch-cpu" }
 
 [tool.ruff]
 line-length = 100
+extend-exclude = ["notebooks"]  # Colab cells use "!" shell lines; they are checked with nbformat instead
 src = ["src", "tests", "scripts"]
 
 [tool.pyright]
@@ -48,7 +49,13 @@ pythonVersion = "3.12"
 
 [dependency-groups]
 dev = [
+    "nbformat>=5.11.1",
     "pyright>=1.1.414",
     "pytest>=9.2.0",
     "ruff>=0.17.6",
 ]
+
+[tool.pytest.ini_options]
+# Tests that need the Qwen model/tokenizer from the HF cache are opt-in: `uv run pytest -m model`.
+markers = ["model: needs the Qwen model or tokenizer in the HF cache (opt in with -m model)"]
+addopts = "-m 'not model'"

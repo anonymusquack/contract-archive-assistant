@@ -91,11 +91,16 @@ def configure_threads(n: int = CPU_THREADS) -> None:
     torch.set_num_threads(n)
 
 
+def device() -> str:
+    """GPU when there is one (Colab T4: embedding all 26k chunks takes ~1 min instead of ~1 h), else CPU."""
+    return "cuda" if torch.cuda.is_available() else "cpu"
+
+
 def get_embedder() -> Any:
     if "embed" not in _models:
         from sentence_transformers import SentenceTransformer
 
-        _models["embed"] = SentenceTransformer(EMBED_MODEL, device="cpu")
+        _models["embed"] = SentenceTransformer(EMBED_MODEL, device=device())
     return _models["embed"]
 
 
@@ -103,7 +108,7 @@ def get_reranker() -> Any:
     if "rerank" not in _models:
         from sentence_transformers import CrossEncoder
 
-        _models["rerank"] = CrossEncoder(RERANK_MODEL, device="cpu", max_length=512)
+        _models["rerank"] = CrossEncoder(RERANK_MODEL, device=device(), max_length=512)
     return _models["rerank"]
 
 
