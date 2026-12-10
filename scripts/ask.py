@@ -13,32 +13,7 @@ docs/HOW_IT_WORKS.md. The answers come from a 0.8B model: expect mistakes, and r
 import argparse
 import time
 
-from archive_assistant.assistant import Assistant, ask, load_assistant
-
-# Showcase questions, all from the TEST split (never used for training or tuning). What the
-# fine-tuned model (config D, layers on) did on each in the Phase 5 eval is in the note.
-# Contract ids are HAL-YEAR-NUMBER; counterparty names come from the real CUAD contracts.
-PRESETS: list[tuple[str, str]] = [
-    ("How much notice is needed to stop HAL-2017-0017 (our joint venture agreement) from renewing?",
-     "answerable: eval answer was correct (90 days, verified quote)"),
-    ("What is the governing law of HAL-2011-0007 (our distribution agreement)?",
-     "answerable: eval answer was correct (New York)"),
-    ("What insurance must a party maintain under HAL-1998-0001 (our marketing agreement)?",
-     "answerable: eval answer was correct"),
-    ("Is there a minimum purchase or volume commitment in HAL-2018-0008 (our supply agreement)?",
-     "answerable: eval answer was correct"),
-    ("Does HAL-1998-0021 (our services agreement) allow termination for convenience?",
-     "unanswerable: the contract has no such clause -> should say not found"),
-    ("Does HAL-2017-0013 (our supply agreement) give any party most-favored-nation pricing?",
-     "unanswerable near-miss: a related clause exists, but not this one -> should say not found"),
-    ("Does our agreement with Sandoval Wire & Cable Co. assign ownership of IP to a party?",
-     "unanswerable: no contract with this company -> the router (L0) says not found, no model call"),
-    ("Who is the CEO of Halcyon?",
-     "off-topic: not about contracts -> the router (L0) says not found"),
-    ("What is the standard notice period for terminating a commercial lease in California?",
-     ("general legal question (should be not found): in the test eval the model answered from an "
-      "unrelated contract; on the whole archive L2 catches it, barely. Try --layers-off")),
-]
+from archive_assistant.assistant import PRESETS, Assistant, ask, load_assistant
 
 
 def show(a: Assistant, question: str, layers_on: bool, details: bool) -> None:
@@ -107,7 +82,7 @@ def main() -> None:
         return
     while True:
         print("\nShowcase questions (from the held-out test split):")
-        for i, (q, note) in enumerate(PRESETS, start=1):
+        for i, (q, _expect, note) in enumerate(PRESETS, start=1):
             print(f"  {i}. {q}\n     [{note}]")
         choice = input("\nNumber, your own question, or q to quit: ").strip()
         if choice.lower() in ("q", "quit", "exit", ""):

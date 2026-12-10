@@ -271,7 +271,11 @@ Keep this section LAST in the file. Start with `cd ~/Work && claude --continue`.
   `ingest` (byte-identical chunks, cache reused) -> `ask.py` answered correctly in ~30-60 s on CPU.
 - Phase 4 Drive files imported; A-D scored together (`results/phase4_answers.md`); A-C reproduce the Colab run exactly.
 - The repo is PUBLIC since 2026-12-10 (owner OK): https://github.com/anonymusquack/contract-archive-assistant
-- Optional next steps (owner to pick): a simple web UI over `assistant.ask`; router fix for general-legal questions;
+- **Web UI done (2026-12-10, owner request):** `uv run python -m archive_assistant.web` -> http://127.0.0.1:8000. FastAPI
+  (`web.py`: archive API, job queue + progress, answer cache) + plain HTML/CSS/JS in `web/` (no build step). Views: Ask
+  (showcase questions, live check-by-check trace, raw answer without checks), Archive (509 contracts, filters, labelled
+  clauses, suggested answer/refuse questions), How it works (pipeline + results). Screenshots in `docs/img/`, README leads with it.
+- Optional next steps (owner to pick): router fix for general-legal questions;
   re-tune layers for D on val; brief task in SFT; Phases 6-9 of the original plan are now optional.
 - Open items: router misses some general-legal off-topic questions; brief answers lost after fine-tuning; filter path
   off (t_filter 1.01); L4 verifier weak at 0.8B; term/renewal abstention unmeasured by the eval.

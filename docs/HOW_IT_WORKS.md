@@ -96,7 +96,8 @@ ANSWER + the verified quote (the contract's own text, never the model's wording)
 ```
 
 On a laptop CPU this takes about 25-45 s: most of it is the model reading ~2,500 tokens of passages and
-the cross-encoder scoring 50 chunks. Run it yourself with `uv run python scripts/ask.py --details`.
+the cross-encoder scoring 50 chunks. The web page shows exactly this trace next to every answer
+(`uv run python -m archive_assistant.web`), and `uv run python scripts/ask.py --details` prints it in the terminal.
 
 ## 4. The five abstention layers (L0-L4)
 
@@ -266,8 +267,10 @@ contract-archive-assistant/
 │   ├── modeling.py           one loader for model + adapter                        (Phase 5)
 │   ├── build_sft.py          fine-tuning data                                      (Phase 5)
 │   ├── train_lora.py         LoRA training                                         (Phase 5)
-│   └── assistant.py          the whole pipeline behind one ask() call              (demo)
-├── scripts/                  runnable entry points: ask.py (demo), eval_answers.py, eval_retrieval.py, ...
+│   ├── assistant.py          the whole pipeline behind one ask() call              (demo)
+│   └── web.py                the web page's API (FastAPI) and its job queue        (demo)
+├── web/                      the web page: index.html, style.css, app.js (no build step)
+├── scripts/                  runnable entry points: ask.py (terminal demo), eval_answers.py, eval_retrieval.py, ...
 ├── notebooks/                GPU runs (Colab / Kaggle): phase 4 eval, phase 5 training
 ├── tests/                    pytest, model-free by default
 └── results/                  every measured number, as JSON/Markdown, per phase
@@ -294,6 +297,23 @@ contract-archive-assistant/
   router rules, metrics, the SFT builder, the eval-question file hash. Tests that need the model are opt-in
   (`-m model`).
 
+**The web page** (`web/` + `web.py`) is kept deliberately simple:
+- **No build step.** Plain HTML, CSS and JavaScript, no React or npm. A fresh clone needs nothing beyond `uv sync`, and
+  the code reads top to bottom. All text from the server is inserted with `textContent`, never as HTML, so contract
+  text or model output can never inject markup into the page.
+- **Questions are jobs.** An answer takes 20-60 s on a CPU, too long for one silent HTTP request. `POST /api/ask` returns
+  a job id. One worker thread answers jobs in order (there is one model and one CPU), and the page polls
+  `GET /api/jobs/{id}`, which reports the step in progress (retrieve, generate, verify, supports). `answer_question`
+  has an optional `progress` callback for exactly this; the evaluation does not use it.
+- **The model loads in the background**, so the archive can be browsed straight away. Answers are cached per
+  question for the session: decoding is greedy, so the same question always gets the same answer.
+- **Both decisions from one run.** `ask()` returns the decision with the checks on *and* off from the same stored
+  record (that is the point of scoring offline, section 4). That is how the page can show
+  "without the checks, the model would have answered ...".
+- **The archive view** shows CUAD's labelled clauses and turns them into questions: clauses the contract has
+  (it should answer) and askable clauses it lacks (it should refuse). They use the same question templates as the
+  eval set (`eval_questions.py`), so they are exactly the kind of question the system was measured on.
+
 ## 11. Rebuilding everything yourself
 
 | step | command | time / where |
@@ -306,7 +326,8 @@ contract-archive-assistant/
 | scoring | `uv run python scripts/eval_answers.py score` | seconds, CPU |
 | SFT data (Phase 5) | `uv run python -m archive_assistant.build_sft` | minutes, CPU (committed already) |
 | training (Phase 5) | `notebooks/kaggle_phase5_train.ipynb` | ~5 h on a free Kaggle T4 |
-| demo | `uv run python scripts/ask.py` | ~30 s per question, CPU |
+| web demo | `uv run python -m archive_assistant.web` → http://127.0.0.1:8000 | ~30 s per question, CPU |
+| terminal demo | `uv run python scripts/ask.py` | ~30 s per question, CPU |
 | tests | `uv run pytest -q` | ~1 min |
 
 Everything is seeded (seed 42), so the same inputs give the same files.
@@ -326,8 +347,7 @@ Everything is seeded (seed 42), so the same inputs give the same files.
 - **"Correct" means the right clause was quoted.** It does not check that the one-sentence answer is right.
 - **Synthetic company layer**: the departments, owners and dates are invented. The contract texts and their
   clause labels are real.
-- Not built yet (see PLAN.md): the clause table and deadlines view (Phase 6), the web app (Phase 7), the
-  2B QLoRA model (config E).
+- Not built (see PLAN.md, now optional): the clause table and deadlines view (Phase 6), the 2B QLoRA model (config E).
 
 ## 13. Glossary
 

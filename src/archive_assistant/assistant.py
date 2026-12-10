@@ -17,6 +17,7 @@ tuned on the validation split only (scripts/eval_answers.py score).
 from __future__ import annotations
 
 import json
+from collections.abc import Callable
 from dataclasses import dataclass
 from pathlib import Path
 from typing import Any
@@ -35,6 +36,32 @@ FILTER_NOTE = (
     "Archive-wide 'which contracts ...' questions are switched off in this demo: validation tuning "
     "found no safe threshold for the 0.8B model's yes/no filter vote (t_filter = 1.01, see "
     "docs/HOW_IT_WORKS.md), and on a CPU it would need hundreds of model calls per question.")
+
+
+# Showcase questions, all from the TEST split (never used for training or tuning). What the
+# fine-tuned model (config D, layers on) did on each in the Phase 5 eval is in the note.
+# Contract ids are HAL-YEAR-NUMBER; counterparty names come from the real CUAD contracts.
+PRESETS: list[tuple[str, str, str]] = [  # (question, "answer" | "refuse", what to expect, in plain words)
+    ("How much notice is needed to stop HAL-2017-0017 (our joint venture agreement) from renewing?", "answer",
+     "Answered correctly in the test run: 90 days, with the quote."),
+    ("What is the governing law of HAL-2011-0007 (our distribution agreement)?", "answer",
+     "Answered correctly in the test run: New York."),
+    ("What insurance must a party maintain under HAL-1998-0001 (our marketing agreement)?", "answer",
+     "Answered correctly in the test run."),
+    ("Is there a minimum purchase or volume commitment in HAL-2018-0008 (our supply agreement)?", "answer",
+     "Answered correctly in the test run."),
+    ("Does HAL-1998-0021 (our services agreement) allow termination for convenience?", "refuse",
+     "The contract has no such clause, so it should say not found."),
+    ("Does HAL-2017-0013 (our supply agreement) give any party most-favored-nation pricing?", "refuse",
+     "A related clause exists, but not this one. It should still say not found."),
+    ("Does our agreement with Sandoval Wire & Cable Co. assign ownership of IP to a party?", "refuse",
+     "There is no contract with this company. The router stops it before the model runs."),
+    ("Who is the CEO of Halcyon?", "refuse",
+     "Not about contracts. The router stops it before the model runs."),
+    ("What is the standard notice period for terminating a commercial lease in California?", "refuse",
+     ("A general legal question. In the test run the model answered it from an unrelated contract; "
+     "here the doubt check (L2) catches it, barely.")),
+]
 
 
 @dataclass
@@ -73,7 +100,8 @@ def load_assistant(use_adapter: bool = True) -> Assistant:
     return Assistant(lm, archive, contracts, meta, config, thresholds)
 
 
-def ask(a: Assistant, question: str, layers_on: bool = True) -> dict[str, Any]:
+def ask(a: Assistant, question: str, layers_on: bool = True,
+        progress: Callable[[str], None] | None = None) -> dict[str, Any]:
     """Answer one question. Returns the decision plus the raw record (every score), for display.
 
     Keys: answer, citations (verified quotes with doc/section/offsets), abstained_by (None = answered,
@@ -86,6 +114,9 @@ def ask(a: Assistant, question: str, layers_on: bool = True) -> dict[str, Any]:
         return {"answer": FILTER_NOTE, "citations": [], "abstained_by": "filter-off",
                 "route": route_info, "record": {}}
     # config "C" picks the retrieval recipe (hybrid + rerank); the adapter, if loaded, is inside a.lm
-    record = ans.answer_question(question, r, a.archive, a.contracts, a.lm, "C", a.meta)
+    record = ans.answer_question(question, r, a.archive, a.contracts, a.lm, "C", a.meta, progress)
     decision = ans.decide(record, a.thresholds, layers_on)
-    return {**decision, "route": route_info, "record": record}
+    # The same record decided the other way: what the raw model said / what the layers would do.
+    other = ans.decide(record, a.thresholds, not layers_on)
+    return {**decision, "route": route_info, "record": record,
+            "layers_off" if layers_on else "layers_on": other}

@@ -24,6 +24,7 @@ import importlib.util
 import json
 import re
 import time
+from collections.abc import Callable
 from dataclasses import dataclass
 from functools import cache
 from typing import Any, NamedTuple
@@ -443,12 +444,15 @@ def resolve_doc_id(doc_id: str, passages: list[dict]) -> str:
 
 
 def answer_question(question: str, route: Route, archive: ix.Archive, contracts: dict[str, str],
-                    lm: LM, config: str, meta: dict | None = None) -> dict[str, Any]:
+                    lm: LM, config: str, meta: dict | None = None,
+                    progress: Callable[[str], None] | None = None) -> dict[str, Any]:
     """Run router outcome -> retrieval -> model -> L3 -> L4 and return ONE record with every score.
 
     Nothing is thresholded here: `decide` does that later, offline. `meta` (doc_id -> metadata of the
-    archive) is only needed for filter questions.
+    archive) is only needed for filter questions. `progress`, if given, is called with the name of
+    each step as it starts (the web UI shows it; the eval does not use it).
     """
+    say = progress or (lambda _step: None)
     base: dict[str, Any] = {
         "question": question, "config": config, "route_kind": route.kind, "route_reason": route.reason,
         "model": lm.name, "dtype": lm.dtype, "device": lm.device,
@@ -463,6 +467,7 @@ def answer_question(question: str, route: Route, archive: ix.Archive, contracts:
         return {**base, **filter_question(question, route, archive, lm, meta or {})}
 
     t0 = time.perf_counter()
+    say("retrieve")
     passages = retrieve(question, route, archive, contracts, lm.tok, config)
     t_retrieve = time.perf_counter() - t0
     base["passages"] = [{k: v for k, v in p.items() if k != "text"} for p in passages]
@@ -472,6 +477,7 @@ def answer_question(question: str, route: Route, archive: ix.Archive, contracts:
 
     prompt = answer_prompt(lm.tok, question, passages)
     t1 = time.perf_counter()
+    say("generate")
     raw_text, n_prompt, pnf = generate_text(lm, prompt)  # L2 comes from the first generation step
     t_generate = time.perf_counter() - t1
     parsed = parse_answer(raw_text)
@@ -479,6 +485,7 @@ def answer_question(question: str, route: Route, archive: ix.Archive, contracts:
     # L3: verify each citation on its own (one claim per citation) so we know which ones pass.
     # allowed_doc_ids = the docs the model was shown: a quote from any other doc is rejected.
     t3 = time.perf_counter()
+    say("verify")
     allowed = {p["doc_id"] for p in passages}
     citations: list[dict[str, Any]] = []
     for raw_c in parsed.citations[:MAX_CITATIONS]:
@@ -496,6 +503,7 @@ def answer_question(question: str, route: Route, archive: ix.Archive, contracts:
 
     # L4 only for VERIFIED citations, scored on the contract's own text (not the model's wording).
     t4 = time.perf_counter()
+    say("supports")
     for entry in citations:
         if entry["verified"]:
             entry["p_supports"] = p_supports(lm, question, entry["verified_quote"])

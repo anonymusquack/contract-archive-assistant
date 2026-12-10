@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contract Archive Assistant</title>
+  <meta name="description" content="Ask questions about 509 real contracts. A small Qwen model answers with an exact quote that code checks, or says 'not found in the archive'.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Public+Sans:ital,wght@0,400;0,500;0,600;0,800;1,400&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/static/style.css">
+  <script src="/static/app.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="bar">
+    <a class="wordmark" href="#ask">Contract Archive Assistant</a>
+    <nav aria-label="Main">
+      <a href="#ask" data-view="ask">Ask</a>
+      <a href="#archive" data-view="archive">Archive</a>
+      <a href="#how" data-view="how">How it works</a>
+    </nav>
+    <p class="model-status" id="model-status" role="status">Starting…</p>
+  </header>
+
+  <main id="main">
+    <!-- ============================================================ ASK -->
+    <section class="view" id="view-ask" aria-labelledby="ask-title">
+      <div class="intro">
+        <h1 id="ask-title">Ask 509 real contracts. Get the exact clause, or “not found in the archive”.</h1>
+        <p class="lede">A small language model (Qwen3.5, 0.8 billion parameters) searches the archive and answers with a quote.
+          Plain code then checks that the quote really is in the contract. When the answer cannot be proven, the assistant says so
+          instead of guessing. It is a learning project: the model is small on purpose, it runs on a laptop, and you can see every step it takes.</p>
+      </div>
+
+      <form class="ask-form" id="ask-form">
+        <label for="question" class="visually-hidden">Your question</label>
+        <textarea id="question" name="question" rows="2" maxlength="500"
+          placeholder="For example: What is the governing law of HAL-2011-0007 (our distribution agreement)?"></textarea>
+        <button type="submit" id="ask-button">Ask the archive</button>
+      </form>
+      <p class="hint">Name a contract by its id (HAL-2011-0007) or by the other party (“our agreement with Emerson HealthCare, LLC”).
+        Find ids and ready-made questions in the <a href="#archive">archive</a>. Each answer takes 20–60 seconds on a CPU.</p>
+
+      <div class="presets" id="presets">
+        <div>
+          <h2>Questions it should answer</h2>
+          <ul id="presets-answer"></ul>
+        </div>
+        <div>
+          <h2>Questions it should refuse</h2>
+          <ul id="presets-refuse"></ul>
+        </div>
+      </div>
+
+      <div class="result" id="result" hidden>
+        <article class="sheet answer-sheet" id="answer-sheet" aria-live="polite"></article>
+        <aside class="trace" id="trace" aria-label="How the answer was checked"></aside>
+      </div>
+    </section>
+
+    <!-- ============================================================ ARCHIVE -->
+    <section class="view" id="view-archive" aria-labelledby="archive-title" hidden>
+      <div class="archive">
+        <div class="archive-list">
+          <h1 id="archive-title">The archive</h1>
+          <p class="small">509 commercial contracts filed with the US SEC (from the CUAD dataset), filed here as Halcyon Industries' archive.
+            Lawyers labelled the clauses in each one, so you can see what a correct answer looks like.</p>
+          <div class="filters">
+            <label>Search <input type="search" id="f-text" placeholder="id, company or title"></label>
+            <label>Department <select id="f-dept"><option value="">All</option></select></label>
+            <label>Type <select id="f-type"><option value="">All</option></select></label>
+            <label>Has clause <select id="f-clause"><option value="">Any</option></select></label>
+          </div>
+          <p class="small" id="f-count"></p>
+          <ol class="contract-list" id="contract-list"></ol>
+        </div>
+        <div class="archive-detail" id="contract-detail">
+          <div class="empty-detail">
+            <p>Pick a contract to read it, see its labelled clauses and try questions about it.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================ HOW -->
+    <section class="view prose" id="view-how" aria-labelledby="how-title" hidden>
+      <h1 id="how-title">How it works</h1>
+      <p class="lede">Every question goes through the same chain. Each step can stop it with “not found in the archive”,
+        because for an archive assistant a confident wrong answer is worse than no answer.</p>
+
+      <ol class="pipeline">
+        <li><h3>Route</h3><p>Rules read the question: which contract does it name, is it about contracts at all? Unknown contracts and off-topic
+          questions stop here (layer L0), before any model runs.</p></li>
+        <li><h3>Retrieve</h3><p>The contracts are cut into 25,913 passages. Keyword search (BM25) and meaning search (embeddings) each rank them,
+          the two rankings are merged, and a reranker model rereads the best 50. The top 8 go to the language model.</p></li>
+        <li><h3>Answer</h3><p>Qwen3.5-0.8B, fine-tuned with LoRA on 3,483 examples, reads the 8 passages and writes a JSON answer with exact
+          quotes, or “not_found” (L1: the instructions). How likely its first word was “not_found” is recorded too (L2).</p></li>
+        <li><h3>Check</h3><p>Code looks for each quote, word for word, in the contract (L3). A second short model call asks whether the quote
+          really answers the question (L4). Only answers that pass every check are shown.</p></li>
+      </ol>
+
+      <h2>Results on questions it never saw</h2>
+      <p>Test questions about 110 contracts that were kept out of training and tuning. Hallucination counts answers given to questions whose
+        answer is not in the archive. Correct means it quoted the right clause.</p>
+      <div class="table-wrap"><table class="results" id="results-table"></table></div>
+      <p class="small" id="results-note"></p>
+
+      <h2>Where it goes wrong</h2>
+      <ul>
+        <li>Summaries (“Summarize HAL-…”) almost always come back “not found”: the fine-tuning data had no summary task.</li>
+        <li>“Which of our contracts…” questions across the whole archive are switched off: no setting of the filter was safe enough on the validation questions.</li>
+        <li>General legal questions (“standard notice period for a lease in California?”) are searched as if they were about our contracts, and can come back with an unrelated quote.</li>
+        <li>With 40 unanswerable test questions, one mistake moves the hallucination rate by 2.5 points.</li>
+      </ul>
+
+      <h2>Read more</h2>
+      <p>The full explanation, from the data to the training run and every design decision, is in
+        <a href="https://github.com/anonymusquack/contract-archive-assistant/blob/main/docs/HOW_IT_WORKS.md">docs/HOW_IT_WORKS.md</a>.
+        The code is on <a href="https://github.com/anonymusquack/contract-archive-assistant">GitHub</a>.
+        Contracts and labels: CUAD by The Atticus Project (CC BY 4.0). Not legal advice.</p>
+    </section>
+  </main>
+
+  <!-- contract reader, opened from a citation -->
+  <dialog class="reader" id="reader" aria-labelledby="reader-title">
+    <div class="reader-head">
+      <h2 id="reader-title"></h2>
+      <button type="button" class="ghost" id="reader-close">Close</button>
+    </div>
+    <p class="small" id="reader-meta"></p>
+    <div class="contract-text" id="reader-text"></div>
+  </dialog>
+</body>
+</html>
