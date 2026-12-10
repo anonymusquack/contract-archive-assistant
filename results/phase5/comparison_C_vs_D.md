@@ -3,8 +3,8 @@
 Both configs use the same retrieval (config C: hybrid BM25 + embeddings, RRF) and the same router (L0).
 D = C + a LoRA adapter on Qwen3.5-0.8B: r=16, 2 epochs, 436 steps, 3,483 SFT examples from train contracts only.
 It was trained on a Kaggle T4 in 14,753 s of training, seed 42, with no hyperparameter search, and the last step is used.
-The adapter weights (`results/phase5/0.8b/adapter/adapter_model.safetensors`, 41 MB) are gitignored. They live
-on the Kaggle notebook output until a Hub upload, which needs the owner's OK.
+The adapter weights (`results/phase5/0.8b/adapter/adapter_model.safetensors`, 41 MB, sha256 82103137...) are committed
+(force-added past the `*.safetensors` ignore rule); the base-model tokenizer.json is not, because it is identical to the HF one.
 Abstention thresholds were tuned on **val only**, separately per config. C's are in Phase 4 `configs/answer.yaml` on Drive;
 D's are in `configs/answer_phase5_D.yaml` (t_nf 0.05, t_sup 0.1, t_filter 1.01). Test rows are the honest numbers.
 
