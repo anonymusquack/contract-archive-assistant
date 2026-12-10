@@ -1,0 +1,4 @@
+val layers_off n=61 halluc 0.0% unsup 12.1% correct 54.5% answered 66.7%
+val layers_on n=61 halluc 0.0% unsup 3.0% correct 51.5% answered 54.5%
+test layers_off n=100 halluc 0.0% unsup 5.5% correct 54.5% answered 60.0%
+test layers_on n=100 halluc 0.0% unsup 0.0% correct 45.5% answered 45.5%

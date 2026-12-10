@@ -1,0 +1,12 @@
+tuned_on: val
+objective: 'correct_answer_rate_on_answerable - 2 x hallucination_rate_on_unanswerable
+  (the 2x weight encodes the owner''s top priority: abstain rather than hallucinate)'
+thresholds:
+  D:
+    t_nf: 0.05
+    t_sup: 0.1
+    qa_objective_val: 0.5151515151515151
+    qa_hallucination_rate_val: 0.0
+    t_filter: 1.01
+    filter_objective_val: 0.0
+    filter_false_positive_docs_val: 0.0

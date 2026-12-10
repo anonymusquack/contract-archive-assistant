@@ -26,3 +26,6 @@ data/processed/embeddings_*.json
 data/sft/*.jsonl
 # local run outputs
 outputs/
+
+# base-model tokenizer copied into the adapter dir by save_pretrained (20 MB, identical to the HF one)
+results/phase5/*/adapter/tokenizer.json
