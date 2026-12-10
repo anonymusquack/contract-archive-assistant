@@ -22,7 +22,7 @@ weight_decay: 0.0
 max_grad_norm: 1.0
 seed: 42
 fp16: auto                          # auto = fp16 on cuda (T4 has no fast bf16), fp32 on CPU
-gradient_checkpointing: false       # off: peak was 3.2 GB of 15 with it on; recomputing activations cost ~30% speed (see the notebook for the memory estimate)
+gradient_checkpointing: true        # ON: off ran out of memory on the T4 (Kaggle smoke 2026-12-10: OOM on the 40 longest examples at batch 2 AND batch 1); on = 3.2 GB peak, ~44.6 s/step
 
 # --- schedule, checkpoints, logging ---
 eval_steps: 100
