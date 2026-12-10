@@ -270,7 +270,7 @@ Keep this section LAST in the file. Start with `cd ~/Work && claude --continue`.
   embedding cache (40 MB) and the adapter (41 MB) are committed. Verified from a fresh GitHub clone: `uv sync` ->
   `ingest` (byte-identical chunks, cache reused) -> `ask.py` answered correctly in ~30-60 s on CPU.
 - Phase 4 Drive files imported; A-D scored together (`results/phase4_answers.md`); A-C reproduce the Colab run exactly.
-- The repo is still PRIVATE: making it public needs the owner's OK (README's clone URL assumes it).
+- The repo is PUBLIC since 2026-12-10 (owner OK): https://github.com/anonymusquack/contract-archive-assistant
 - Optional next steps (owner to pick): a simple web UI over `assistant.ask`; router fix for general-legal questions;
   re-tune layers for D on val; brief task in SFT; Phases 6-9 of the original plan are now optional.
 - Open items: router misses some general-legal off-topic questions; brief answers lost after fine-tuning; filter path
