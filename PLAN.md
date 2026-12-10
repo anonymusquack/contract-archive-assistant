@@ -259,9 +259,19 @@ Design: teach the model the SAME runtime formats it is used with (`answer.py` bu
 - [x] 5.4 **STOP: ask the owner before the real training run**
 - [x] 5.5 Training run on Kaggle T4 (2026-12-10, 2 epochs, 4.8 h total), config D generated on val+test, scored (thresholds tuned on val only), reviewer PASS WITH FIXES (fixes applied; leakage clean). Results: `results/phase5/comparison_C_vs_D.md`. Config E (2B QLoRA) not run.
 
-## Resume here (updated 2026-12-09, ~22:45)
+## Resume here (updated 2026-12-10, ~17:00)
 Keep this section LAST in the file. Start with `cd ~/Work && claude --continue`.
-- **Phase 4 Colab run DONE.** Printout: `results/phase4_answers_colab_printout.md`; full files on Drive `MyDrive/contract-archive-assistant/results/` (copy into `results/` + `configs/answer.yaml`, then review + Status). Test, common subset n=100: C layers on = hallucination 10.0%, unsupported 10.9%, correct 43.6%, answer rate 54.5% (layers off: 42.5% / 52.7%). Filter path switched off by val tuning (t_filter 1.01).
-- **Phase 5 DONE (2026-12-10).** Kaggle full run finished (Successfully ran in 17,417 s; 436 steps; dev loss 0.0854 -> 0.0441). Test, Phase 4 headline subset (n=100, 40 unans / 55 ans): D layers off = hallucination 0/40, unsupported 5.5%, correct 54.5% (C base: 42.5% / 36.4% / 52.7%); D layers on = 0/40, 0.0%, 45.5% (C: 10.0% / 10.9% / 43.6%). D full test set (n=127): hallucination 2.4% (1/42, a general-legal off-topic question = router gap). Regressions: briefs almost never answered (no brief task in SFT), raw filter vote worse on empty filters (filter path is off with layers on anyway). Layers now look too strict for D (cost 5/55 correct). D scores are saved under Phase 5 names (`results/phase5/answers_D_*`, `configs/answer_phase5_D.yaml`) so they don't clash with the Phase 4 Drive files. Adapter weights are committed (force-added, 41 MB) in `results/phase5/0.8b/adapter`. Next: copy the Phase 4 Drive files into `results/` + `configs/answer.yaml`, then re-run `eval_answers.py score` for one A-D table; consider re-tuning layers for D on val; add a brief task to SFT; router fix for general legal questions.
-- **Compute: Kaggle (decided 2026-12-10).** UPV `kahan` (CPA course cluster, CPU/MPI, account not active) and `tensor` (no access) ruled out. Owner has a verified Kaggle account. `notebooks/kaggle_phase5_train.ipynb` = the Colab notebook with Kaggle plumbing (Kaggle Secret `GH_TOKEN`, `/kaggle/working` output, 1 of 2 T4s, `FULL_RUN` and `EPOCHS` flags). Next: owner runs it with `FULL_RUN = False` (smoke, must print ALL GUARDS PASSED), then after OK `FULL_RUN = True` as a "Save & Run All" commit (12 h limit, browser can close). Owner chose 2 epochs (2026-12-10, the notebook default).
-- Open items: router misses some general-legal off-topic questions; brief retrieval weak; L4 verifier weak at 0.8B; filter path off at base model; term/renewal abstention unmeasured by the eval; answerable SFT examples 830 (target ~1,000).
+- **Owner decision (2026-12-10): the end goal is a repo people can clone and try**, not a polished product. It must let
+  a user ask Qwen questions (with preset showcase questions), and have one central doc explaining how everything works
+  and why the repo is structured as it is. Quality of answers is secondary: small model on purpose, for learning.
+- **Done for that goal:** `scripts/ask.py` (CPU demo: 9 test-split showcase questions + free questions, whole archive,
+  config D by default, `--base`, `--layers-off`, `--details`), `src/archive_assistant/assistant.py` (one `ask()` call),
+  `README.md` (quickstart), `docs/HOW_IT_WORKS.md` (central explainer). `ingest` now downloads CUAD itself; the bge
+  embedding cache (40 MB) and the adapter (41 MB) are committed. Verified from a fresh GitHub clone: `uv sync` ->
+  `ingest` (byte-identical chunks, cache reused) -> `ask.py` answered correctly in ~30-60 s on CPU.
+- Phase 4 Drive files imported; A-D scored together (`results/phase4_answers.md`); A-C reproduce the Colab run exactly.
+- The repo is still PRIVATE: making it public needs the owner's OK (README's clone URL assumes it).
+- Optional next steps (owner to pick): a simple web UI over `assistant.ask`; router fix for general-legal questions;
+  re-tune layers for D on val; brief task in SFT; Phases 6-9 of the original plan are now optional.
+- Open items: router misses some general-legal off-topic questions; brief answers lost after fine-tuning; filter path
+  off (t_filter 1.01); L4 verifier weak at 0.8B; term/renewal abstention unmeasured by the eval.
