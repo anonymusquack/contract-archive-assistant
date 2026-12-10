@@ -28,6 +28,9 @@ from archive_assistant.chunking import chunk_contract
 
 SEED = 42
 RAW = Path("data/raw/cuad/CUAD_v1/CUAD_v1.json")
+# Pinned dataset revision (Phase 0): the same bytes everywhere, so every derived file is identical.
+CUAD_REPO = "theatticusproject/cuad"
+CUAD_REVISION = "a3c393f5d103fd0c516374e4fdff676c8176dcb1"
 PROCESSED = Path("data/processed")
 META_PATH = Path("data/company_meta.json")
 STATS_PATH = Path("results/phase1_data_stats.json")
@@ -60,6 +63,17 @@ Record = dict[str, Any]
 
 
 # ---------------------------------------------------------------- 1. contracts and spans
+
+
+def ensure_raw() -> None:
+    """Download CUAD_v1.json (~40 MB) from the Hugging Face Hub on a fresh clone; no-op if present."""
+    if RAW.exists():
+        return
+    from huggingface_hub import hf_hub_download
+
+    print(f"downloading {CUAD_REPO} @ {CUAD_REVISION[:8]} ...", flush=True)
+    hf_hub_download(CUAD_REPO, "CUAD_v1/CUAD_v1.json", repo_type="dataset", revision=CUAD_REVISION,
+                    local_dir="data/raw/cuad")
 
 
 def load_raw(path: Path = RAW) -> list[Record]:
@@ -642,6 +656,7 @@ def span_coverage(chunks: list[Record], stats: Record) -> None:
 
 def main() -> None:
     force = "--force" in sys.argv[1:]
+    ensure_raw()
     stats: Record = {}
     records = build_contracts(stats)
     split = make_split(records, stats, force)

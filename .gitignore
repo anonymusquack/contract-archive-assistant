@@ -22,6 +22,9 @@ wandb/
 data/processed/*.jsonl
 data/processed/*.npy
 data/processed/embeddings_*.json
+# ...except the bge-small embedding cache: ~1 h of CPU to rebuild, so it is committed (40 MB)
+!data/processed/embeddings_bge-small.npy
+!data/processed/embeddings_bge-small.json
 # SFT data, rebuilt by `uv run python -m archive_assistant.build_sft` (~24 MB)
 data/sft/*.jsonl
 # local run outputs
